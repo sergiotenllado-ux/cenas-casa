@@ -23,7 +23,7 @@ h1{margin:0;font-size:1.6rem}
 .sub{color:var(--muted);font-size:.9rem}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{max-width:760px;margin:0 auto;display:flex;gap:4px;padding:8px 16px}
-nav button{flex:1;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:600;padding:10px 6px;border-radius:10px;cursor:pointer}
+nav button{flex:1;white-space:nowrap;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:600;padding:10px 6px;border-radius:10px;cursor:pointer}
 nav button.on{background:var(--accent-soft);color:var(--accent)}
 main{max-width:760px;margin:0 auto;padding:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
@@ -66,6 +66,7 @@ footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);fo
   <button data-tab="hoy" class="on">Hoy</button>
   <button data-tab="semana">Semana</button>
   <button data-tab="compra">Compra</button>
+  <button data-tab="prep">Especiales</button>
 </div></nav>
 <main id="app"><div class="empty">Cargando menú…</div></main>
 <footer>Las casillas marcadas se guardan en cada móvil. Con la lista compartida activada, lo que añades lo ve toda la familia.</footer>
@@ -158,8 +159,11 @@ function render(){
   }else if(tab==="semana"){
     app.innerHTML=weekSelector()+`<div class="card"><b>${esc(w.titulo)}</b><div class="meta">⚖️ ${esc(w.balance)}</div></div>`+
       w.dias.map(d=>`<div class="card ${d.fecha===today?"today":""}">${receta(d,false)}</div>`).join("")+
-      ((w.extras||[]).length?`<h3>Otras recetas de la semana</h3>`+w.extras.map(d=>`<div class="card">${receta(d,false)}</div>`).join(""):"")+
       `<div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
+  }else if(tab==="prep"){
+    const ps=data.preparaciones||[];
+    app.innerHTML=`<div class="card"><b>⭐ Preparaciones especiales</b><div class="meta">Conservas, marinados y aperitivos para hacer cuando os apetezca. No dependen del menú de la semana.</div></div>`+
+      (ps.length?ps.map(d=>`<div class="card">${receta(d,false)}</div>`).join(""):`<div class="empty">Todavía no hay preparaciones.</div>`);
   }else{
     const key="compra2-"+w.lunes, marks=store.get(key)||{};
     const xkey="extra-"+w.lunes, extras=store.get(xkey)||[];

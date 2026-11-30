@@ -414,7 +414,7 @@
     {
       "lunes": "2026-11-30",
       "titulo": "Semana del 30 de noviembre al 6 de diciembre (sin viernes ni sábado)",
-      "balance": "5 cenas · 3 pescados (bonito azul, lubina, dorada) + langostinos · 1 pollo · 1 cerdo · verdura en todas · 2 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
+      "balance": "5 cenas · 2 pollo · 1 cerdo · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 3 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
       "postre": "Fruta de temporada (mandarina, naranja, manzana, pera, kiwi) o yogur natural",
       "dias": [
         {
@@ -457,157 +457,106 @@
         },
         {
           "fecha": "2026-12-02",
-          "plato": "Bonito con tomate casero (TM31) + patatas al vapor",
-          "proteina": "Pescado azul",
-          "tiempo": "15 min activos · 45 min total",
-          "porque": "El bonito con tomate de toda la vida: pescado azul (omega-3) en una salsa de tomate casera suave, con las patatas hechas a la vez en el Varoma.",
+          "plato": "Huevos al horno en salsa de tomate y pimiento (shakshuka suave) + pan",
+          "proteina": "Huevo",
+          "tiempo": "15 min activos · 40 min total",
+          "porque": "Huevo con mucha verdura (tomate, pimiento, cebolla) en una salsa suave sin picante. Se hace la salsa en la TM31 y los huevos se cuajan en el horno.",
           "ingredientes": [
-            "~600 g bonito en tacos sin piel ni espinas (de la pescadería)",
-            "1 cebolla, 1 pimiento verde, 2 dientes de ajo",
-            "50 g aceite de oliva virgen extra",
+            "8 huevos",
+            "1 cebolla, 1 pimiento rojo, 1 pimiento verde, 1 diente de ajo",
+            "40 g aceite de oliva virgen extra",
             "800 g tomate triturado",
-            "1 cdta azúcar (quita la acidez), sal",
-            "500 g patatas en dados (Varoma)",
-            "Pan"
+            "1 cdta azúcar, 1 cdta pimentón dulce, ½ cdta comino molido (opcional), sal",
+            "Perejil (opcional)",
+            "Pan para mojar"
           ],
           "pasos": [
-            "Cebolla, pimiento y ajo en trozos: 5 s / vel 5. Añadir el aceite: 10 min / Varoma / vel 1 sin cubilete.",
-            "Añadir el tomate, el azúcar y la sal. Poner el Varoma con las patatas saladas: 30 min / Varoma / vel 1 (la salsa reduce mientras se hacen las patatas).",
-            "Quitar el Varoma. Triturar la salsa 20 s / vel 5 si la queréis fina.",
-            "Añadir el bonito salado: 5 min / 100° / giro izquierda / vel cuchara. Reposar 5 min tapado (se termina de hacer sin secarse)."
+            "Cebolla, pimientos y ajo en trozos: 5 s / vel 4. Añadir el aceite: 10 min / Varoma / vel 1, sin cubilete.",
+            "Añadir el tomate, el azúcar, el pimentón, el comino y la sal: 15 min / Varoma / vel 1, con el cestillo encima en lugar del cubilete, para que espese.",
+            "Precalentar el horno a 200°. Verter la salsa en una fuente de horno, hacer 8 huecos con una cuchara y cascar un huevo en cada uno. Sal por encima.",
+            "Horno 200° · 10-12 min, hasta que la clara esté cuajada. Perejil picado por encima."
           ],
-          "truco": "Mojar pan en el tomate. Si sobra, al día siguiente está aún mejor, y también vale para la comida."
+          "truco": "Los huevos de los niños, 2-3 min más para que la yema quede hecha. Mojar pan en la salsa es lo mejor."
         },
         {
           "fecha": "2026-12-03",
-          "plato": "Lubina a la espalda en freidora de aire con ajada + ensalada de langostinos con salsa rosa",
-          "proteina": "Pescado blanco / marisco",
-          "tiempo": "15 min activos · 25 min total",
-          "porque": "Pescado blanco a la espalda, listo en 12 minutos y sin olores en casa, con los langostinos cocidos en una ensalada que gusta a todos.",
+          "plato": "Alitas de pollo adobadas en freidora de aire + crema de calabacín",
+          "proteina": "Pollo",
+          "tiempo": "15 min activos · 50 min total",
+          "porque": "Usa la mitad de las alitas congeladas, crujientes sin freír, con una crema de verdura suave para equilibrar.",
           "ingredientes": [
-            "2 lubinas grandes (~1 kg en total) abiertas a la espalda, sin espina central",
-            "Ajada: 3 dientes de ajo, 50 g aceite, 1 cda vinagre, perejil",
-            "~300 g langostinos cocidos pelados",
-            "1 lechuga, 2 tomates",
-            "Salsa rosa: 1 huevo, 200 g aceite de girasol, sal, zumo de ½ limón, 2 cdas kétchup"
+            "~1 kg alitas de pollo (de casa). Sacarlas del congelador a la nevera el miércoles por la mañana.",
+            "Adobo: 2 cdas aceite, 1 cda miel, zumo de ½ limón, 1 cdta pimentón dulce, ½ cdta ajo en polvo, sal",
+            "Crema: 2 calabacines (~600 g), 1 cebolla, 1 patata pequeña (150 g, de casa), 30 g aceite, 400 g agua, sal, 1 quesito (opcional)"
           ],
           "pasos": [
-            "Salsa rosa (TM31, vaso limpio y seco): huevo, sal y limón. Programar 1 min / vel 4 e ir echando el aceite en hilo sobre la tapa. Añadir el kétchup 5 s / vel 3. Reservar en la nevera.",
-            "Ensalada: lechuga, tomate y los langostinos pelados. La salsa rosa aparte.",
-            "Lubinas: salar, piel hacia abajo con papel de horno perforado. Freidora 190° · 12-14 min (una lubina por tanda si no caben).",
-            "Ajada: dorar el ajo laminado en el aceite en una sartén, apagar y añadir el vinagre y el perejil. Echar por encima del pescado."
+            "Mezclar las alitas con el adobo y dejarlas mientras se hace la crema.",
+            "Crema: cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10 progresivo.",
+            "Alitas: freidora 190° · 22-25 min por tanda (2 tandas), girándolas a la mitad, hasta que estén doradas."
           ],
-          "truco": "Para los niños, la lubina sin piel y desmigada con un poco de ajada sin ajos; los langostinos, a «dipear» en la salsa rosa."
+          "truco": "Las alitas se comen con las manos y, a cambio, la crema en taza. El quesito hace que el calabacín «no se note»."
         },
         {
           "fecha": "2026-12-06",
-          "plato": "Doradas al horno con patatas panaderas",
-          "proteina": "Pescado blanco",
-          "tiempo": "15 min activos · 50 min total",
-          "porque": "Cena de domingo sencilla y muy completa: pescado blanco al horno sobre una cama de patata y cebolla.",
+          "plato": "Crema de calabaza y zanahoria + quesadillas de jamón york y queso en freidora",
+          "proteina": "York / queso",
+          "tiempo": "15 min activos · 40 min total",
+          "porque": "Cena de domingo ligera después del arroz de mediodía: crema de verdura naranja y unas quesadillas rápidas que encantan a los niños.",
           "ingredientes": [
-            "2 doradas grandes (~1,2 kg) o 4 pequeñas, limpias",
-            "800 g patatas en rodajas finas",
-            "1 cebolla en juliana, 1 pimiento verde en tiras",
-            "Aceite de oliva, sal, 1 limón",
-            "Perejil y 1 diente de ajo",
-            "½ vaso de vino blanco o agua"
+            "Crema: 700 g calabaza, 2 zanahorias, 1 cebolla, 1 patata pequeña (150 g, de casa), 30 g aceite, 600 g agua, sal",
+            "Quesadillas: 8 tortillas de trigo, 200 g jamón york, 200 g queso rallado para fundir"
           ],
           "pasos": [
-            "Precalentar el horno a 200°.",
-            "Bandeja: patata, cebolla y pimiento con sal y un buen chorro de aceite, mezclar. Horno 200° · 25 min.",
-            "Majado en la TM31: ajo y perejil con 2 cdas de aceite, 5 s / vel 7.",
-            "Doradas saladas encima de las patatas, con rodajas de limón en el corte y el majado por encima; el vino o agua al fondo. Horno 200° · 18-20 min."
+            "Crema: cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir la calabaza, la zanahoria y la patata en trozos, el agua y la sal: 25 min / 100° / vel 1. Triturar 1 min / vel 5-10 progresivo.",
+            "Quesadillas: sobre una tortilla, queso, york y más queso; tapar con otra tortilla.",
+            "Freidora 180° · 4-5 min por quesadilla, girándola a la mitad (si se levanta, ponle encima la rejilla). Cortar en triángulos."
           ],
-          "truco": "Sacar los lomos sin espinas para el de 4 años en la mesa: se separan solos."
-        }
-      ],
-      "extras": [
-        {
-          "etiqueta": "📌 Boquerones en vinagre",
-          "plato": "Boquerones en vinagre caseros",
-          "proteina": "Pescado azul",
-          "tiempo": "30 min de limpieza · 5 días de congelación · 4-6 h de marinado",
-          "porque": "Aperitivo o cena fría clásica. IMPORTANTE: el boquerón crudo tiene que estar congelado al menos 5 días a −18 °C o menos antes de marinarlo, para eliminar el anisakis. Si se congeló el sábado 28, estará listo para marinar a partir del jueves 3.",
-          "ingredientes": [
-            "~500 g boquerones (los de casa)",
-            "Vinagre de vino blanco: unos 300 ml",
-            "150 ml agua y 1 cdta de sal",
-            "Para aliñar: aceite de oliva virgen extra, 2-3 dientes de ajo y perejil fresco"
-          ],
-          "pasos": [
-            "Limpieza (mejor medio descongelados): quitar la cabeza tirando hacia abajo para que salga la tripa, abrir en lomos con el dedo y quitar la espina central. Lavar en agua muy fría.",
-            "Si no estaban congelados, congélalos ahora ya limpios, extendidos y en un táper, al menos 5 días. Después, descongélalos en la nevera.",
-            "Marinado: colocar los lomos en un recipiente de cristal, piel hacia abajo, y cubrir con el vinagre, el agua y la sal. Nevera 4-6 h, hasta que estén blancos (no más de 10 h o se ponen duros).",
-            "Escurrir bien y colocarlos en una fuente.",
-            "TM31: ajo y perejil 4 s / vel 7. Repartir por encima y cubrir con aceite. Reposar 1 h en la nevera.",
-            "Se conservan 3-4 días en la nevera, siempre cubiertos de aceite."
-          ],
-          "truco": "Al de 4 años seguramente no le guste el vinagre: es más una receta para los mayores (y al de 9, a probar)."
-        },
-        {
-          "etiqueta": "📌 Salmón marinado en sal y azúcar (gravlax)",
-          "plato": "Salmón marinado en sal y azúcar",
-          "proteina": "Pescado azul",
-          "tiempo": "10 min · 36-48 h de marinado en la nevera",
-          "porque": "Aperitivo o cena fría elegante, sin cocinar, con una parte del salmón. IMPORTANTE: igual que el boquerón, el salmón tiene que haber estado congelado al menos 5 días a −18 °C o menos (o comprarlo ya ultracongelado); después se descongela en la nevera.",
-          "ingredientes": [
-            "~500 g lomo de salmón con piel, sin espinas (una parte del de casa)",
-            "100 g sal gruesa",
-            "100 g azúcar",
-            "1 cdta pimienta negra en grano",
-            "1 manojo de eneldo fresco (o 2 cdas de eneldo seco)",
-            "Ralladura de 1 limón (opcional)",
-            "Salsa: 2 cdas mostaza, 1 cda miel, 1 cda vinagre, 4 cdas aceite, eneldo"
-          ],
-          "pasos": [
-            "TM31: pimienta 5 s / vel 7; añadir la sal, el azúcar y la ralladura 3 s / vel 4 (sin pulverizar). Picar el eneldo aparte 3 s / vel 7.",
-            "Film transparente en una fuente: la mitad de la mezcla, el eneldo, el salmón con la piel hacia abajo y el resto de la mezcla por encima, cubriéndolo bien.",
-            "Envolver apretado en el film, poner un peso encima (un táper con algo) y dejarlo en la nevera 36 h si el lomo es fino o 48 h si es grueso, dándole la vuelta cada 12 h. Soltará líquido: es normal, tíralo.",
-            "Lavarlo con agua fría, secarlo muy bien con papel y, si quieres, cubrirlo con más eneldo picado.",
-            "Cortarlo en láminas muy finas, en diagonal y sin la piel. Salsa: batir todo junto.",
-            "Se conserva 4-5 días en la nevera, bien envuelto. También se puede congelar en porciones."
-          ],
-          "truco": "Para preparar el miércoles por la noche y comerlo el viernes o el sábado. Para los niños, en tostas con queso crema."
+          "truco": "Que cada niño monte su quesadilla. Los triángulos se mojan en la crema."
         }
       ],
       "compra": [
         {
           "seccion": "🥬 Frutería",
           "items": [
-            "Patatas: bolsa de 2 kg (usas ~1,9 kg; tienes ~1,4 kg en casa)",
-            "Cebollas: malla de 1 kg (usas 3)",
-            "Pimientos verdes 2",
+            "Cebollas: malla de 1 kg (usas 4; tienes 1)",
+            "Pimiento rojo 1 y pimiento verde 1 · miércoles",
+            "Calabacines 2 · jueves",
+            "Calabaza 700 g · domingo",
+            "Zanahorias: bolsa de 1 kg (usas 2 el domingo; las 3 de casa van el martes)",
             "Ajos 1 cabeza",
-            "Limones 3",
-            "Lechuga 1",
-            "Tomates 2",
-            "Perejil 1 manojo",
-            "Eneldo fresco 1 manojo (salmón marinado)",
+            "Limones 2",
+            "Perejil 1 manojo (opcional)",
             "Fruta para postres ~2 kg"
+          ]
+        },
+        {
+          "seccion": "🍗 Charcutería",
+          "items": [
+            "Jamón york 200 g · domingo"
           ]
         },
         {
           "seccion": "🥚 Huevos y lácteos",
           "items": [
-            "Leche: 1 l si no tenéis (usas 300 ml)",
+            "Huevos: 1 docena (usas 8; tienes ~8)",
+            "Queso rallado para fundir 200 g · domingo",
+            "Quesitos (opcional) · jueves",
+            "Leche: 1 l si no tenéis (usas 300 ml el lunes)",
             "Yogures naturales para postres"
           ]
         },
         {
           "seccion": "🥫 Despensa",
           "items": [
-            "Tomate triturado: 2 botes de 400 g (bonito); el del martes sale del bote abierto de casa si está bien, si no, 1 bote más",
-            "Vinagre de vino blanco: 1 botella (boquerones)",
-            "Sal gruesa: 1 paquete (salmón)",
-            "Aceite de girasol (salsa rosa), si no tenéis",
-            "Kétchup y mostaza, si no tenéis"
+            "Tomate triturado: 2 botes de 400 g · miércoles (el del martes sale del bote abierto de casa si está bien; si no, 1 bote más)",
+            "Tortillas de trigo: 1 paquete de 8 · domingo",
+            "Comino molido (opcional)"
           ]
         },
         {
           "seccion": "🍞 Panadería",
           "items": [
-            "Pan para el miércoles y el domingo"
+            "Pan para el miércoles"
           ]
         },
         {
@@ -615,16 +564,10 @@
           "items": [
             "Pechuga de pollo descongelada ~600 g · lunes (gastar hoy)",
             "Costillar de cerdo ~1 kg · martes",
-            "Bonito ~600 g · miércoles",
-            "Lubinas 2 · jueves",
-            "Langostinos cocidos ~300 g · jueves",
-            "Doradas · domingo",
-            "Boquerones · en vinagre (receta aparte)",
-            "Salmón · una parte marinado (receta aparte)",
+            "Alitas de pollo ~1 kg (de las 2 kg congeladas) · jueves",
             "Guisantes 300 g · lunes",
-            "Patatas ~1,4 kg",
+            "Patatas ~900 g de las ~1,4 kg (no hace falta comprar)",
             "Zanahorias 3 y pimiento rojo 1 · martes",
-            "Huevos (1 para la salsa rosa)",
             "Miel, vinagre de manzana, pimentón, laurel"
           ]
         },
@@ -633,7 +576,58 @@
           "items": []
         }
       ],
-      "revisa": "Aceite de oliva virgen extra (~300 ml esta semana), sal, azúcar, pimienta en grano, papel de horno."
+      "revisa": "Aceite de oliva virgen extra (~250 ml), sal, azúcar, ajo en polvo, papel de horno."
+    }
+  ],
+  "preparaciones": [
+    {
+      "etiqueta": "⭐ Boquerones en vinagre",
+      "plato": "Boquerones en vinagre caseros",
+      "proteina": "Pescado azul",
+      "tiempo": "30 min de limpieza · 1-2 h de blanqueo en hielo · 5 días de congelación · 4-6 h de marinado",
+      "porque": "Aperitivo o cena fría clásica. IMPORTANTE: el boquerón crudo tiene que estar congelado al menos 5 días a −18 °C o menos antes de marinarlo, para eliminar el anisakis. Si se congeló el sábado 28, estará listo para marinar a partir del jueves 3.",
+      "ingredientes": [
+        "~500 g boquerones (los de casa, congelados)",
+        "Hielo abundante y un puñado de sal (para blanquear)",
+        "Vinagre de vino blanco: unos 300 ml",
+        "150 ml agua y 1 cdta de sal",
+        "Para aliñar: aceite de oliva virgen extra, 2-3 dientes de ajo y perejil fresco"
+      ],
+      "pasos": [
+        "Limpieza (mejor medio descongelados): quitar la cabeza tirando hacia abajo para que salga la tripa, abrir en lomos con el dedo y quitar la espina central.",
+        "Blanqueo (imprescindible): meter los lomos en un bol con agua muy fría, mucho hielo y un puñado de sal, en la nevera, entre 1 y 2 horas. Cambiar el agua y el hielo cada vez que se tiña de rojo, hasta que suelten toda la sangre y la carne quede blanca. Escurrir bien.",
+        "Si no estaban congelados, congélalos ahora ya limpios, extendidos y en un táper, al menos 5 días. Después, descongélalos en la nevera.",
+        "Marinado: colocar los lomos en un recipiente de cristal, piel hacia abajo, y cubrir con el vinagre, el agua y la sal. Nevera 4-6 h, hasta que estén blancos (no más de 10 h o se ponen duros).",
+        "Escurrir bien y colocarlos en una fuente.",
+        "TM31: ajo y perejil 4 s / vel 7. Repartir por encima y cubrir con aceite. Reposar 1 h en la nevera.",
+        "Se conservan 3-4 días en la nevera, siempre cubiertos de aceite."
+      ],
+      "truco": "Al de 4 años seguramente no le guste el vinagre: es más una receta para los mayores (y al de 9, a probar)."
+    },
+    {
+      "etiqueta": "⭐ Salmón marinado en sal y azúcar (gravlax)",
+      "plato": "Salmón marinado en sal y azúcar",
+      "proteina": "Pescado azul",
+      "tiempo": "10 min · 36-48 h de marinado en la nevera",
+      "porque": "Aperitivo o cena fría elegante, sin cocinar, con una parte del salmón. IMPORTANTE: igual que el boquerón, el salmón tiene que haber estado congelado al menos 5 días a −18 °C o menos (o comprarlo ya ultracongelado); después se descongela en la nevera.",
+      "ingredientes": [
+        "~500 g lomo de salmón con piel, sin espinas (una parte del de casa, congelado)",
+        "100 g sal gruesa",
+        "100 g azúcar",
+        "1 cdta pimienta negra en grano",
+        "1 manojo de eneldo fresco (o 2 cdas de eneldo seco)",
+        "Ralladura de 1 limón (opcional)",
+        "Salsa: 2 cdas mostaza, 1 cda miel, 1 cda vinagre, 4 cdas aceite, eneldo"
+      ],
+      "pasos": [
+        "TM31: pimienta 5 s / vel 7; añadir la sal, el azúcar y la ralladura 3 s / vel 4 (sin pulverizar). Picar el eneldo aparte 3 s / vel 7.",
+        "Film transparente en una fuente: la mitad de la mezcla, el eneldo, el salmón con la piel hacia abajo y el resto de la mezcla por encima, cubriéndolo bien.",
+        "Envolver apretado en el film, poner un peso encima (un táper con algo) y dejarlo en la nevera 36 h si el lomo es fino o 48 h si es grueso, dándole la vuelta cada 12 h. Soltará líquido: es normal, tíralo.",
+        "Lavarlo con agua fría, secarlo muy bien con papel y, si quieres, cubrirlo con más eneldo picado.",
+        "Cortarlo en láminas muy finas, en diagonal y sin la piel. Salsa: batir todo junto.",
+        "Se conserva 4-5 días en la nevera, bien envuelto. También se puede congelar en porciones."
+      ],
+      "truco": "Para preparar el miércoles por la noche y comerlo el viernes o el sábado. Para los niños, en tostas con queso crema."
     }
   ]
 }
