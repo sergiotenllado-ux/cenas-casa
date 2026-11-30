@@ -414,7 +414,7 @@
     {
       "lunes": "2026-11-30",
       "titulo": "Semana del 30 de noviembre al 6 de diciembre (sin viernes ni sábado)",
-      "balance": "5 cenas · 2 pollo · 1 cerdo · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 3 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
+      "balance": "5 cenas · 1 pollo · 1 cerdo · 1 ternera · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 3 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
       "postre": "Fruta de temporada (mandarina, naranja, manzana, pera, kiwi) o yogur natural",
       "dias": [
         {
@@ -480,21 +480,24 @@
         },
         {
           "fecha": "2026-12-03",
-          "plato": "Alitas de pollo adobadas en freidora de aire + crema de calabacín",
-          "proteina": "Pollo",
-          "tiempo": "15 min activos · 50 min total",
-          "porque": "Usa la mitad de las alitas congeladas, crujientes sin freír, con una crema de verdura suave para equilibrar.",
+          "plato": "Entraña en freidora de aire con chimichurri suave + crema de calabacín",
+          "proteina": "Ternera",
+          "tiempo": "15 min activos · 40 min total",
+          "porque": "La entraña de casa: un corte jugoso y rápido de hacer. Con un chimichurri casero sin picante y una crema de verdura para que la cena quede equilibrada.",
           "ingredientes": [
-            "~1 kg alitas de pollo (de casa). Sacarlas del congelador a la nevera el miércoles por la mañana.",
-            "Adobo: 2 cdas aceite, 1 cda miel, zumo de ½ limón, 1 cdta pimentón dulce, ½ cdta ajo en polvo, sal",
+            "~700-800 g entraña (de casa). Si está congelada, pasarla a la nevera el miércoles por la mañana.",
+            "Sal gruesa",
+            "Chimichurri: 20 g hojas de perejil, 2 dientes de ajo, 1 cdta orégano seco, ½ cdta pimentón dulce, 60 g aceite de oliva virgen extra, 20 g vinagre (de vino o de manzana), sal",
             "Crema: 2 calabacines (~600 g), 1 cebolla, 1 patata pequeña (150 g, de casa), 30 g aceite, 400 g agua, sal, 1 quesito (opcional)"
           ],
           "pasos": [
-            "Mezclar las alitas con el adobo y dejarlas mientras se hace la crema.",
-            "Crema: cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10 progresivo.",
-            "Alitas: freidora 190° · 22-25 min por tanda (2 tandas), girándolas a la mitad, hasta que estén doradas."
+            "Sacar la entraña de la nevera 20-30 min antes para que no esté fría. Si tiene la telilla blanca, quitarla con un cuchillo (si no, se encoge y queda dura). Secarla bien con papel.",
+            "Chimichurri (TM31, vaso seco): ajo 3 s / vel 7. Añadir el perejil 3 s / vel 6. Añadir el orégano, el pimentón, el aceite, el vinagre y la sal: 5 s / vel 3. Pasar a un cuenco y dejarlo reposar mientras se hace todo lo demás.",
+            "Crema (sin lavar el vaso, basta un enjuague): cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10 progresivo.",
+            "Entraña: freidora precalentada a 200°. Untarla con un poco de aceite y cocinarla en una pieza o en 2 trozos: 8-10 min para que quede al punto (girarla a la mitad); 2-3 min más para la parte de los niños. También vale una sartén o plancha muy caliente, 3-4 min por cada lado.",
+            "Dejarla reposar 5 min tapada con papel de aluminio, cortar en tiras finas en contra de la fibra y poner sal gruesa por encima. Servir con el chimichurri aparte."
           ],
-          "truco": "Las alitas se comen con las manos y, a cambio, la crema en taza. El quesito hace que el calabacín «no se note»."
+          "truco": "Cortada en tiras finas se mastica fácil; la del pequeño, bien hecha y en trocitos. El chimichurri, solo para quien quiera."
         },
         {
           "fecha": "2026-12-06",
@@ -525,7 +528,7 @@
             "Zanahorias: bolsa de 1 kg (usas 2 el domingo; las 3 de casa van el martes)",
             "Ajos 1 cabeza",
             "Limones 2",
-            "Perejil 1 manojo (opcional)",
+            "Perejil 1 manojo · jueves (chimichurri)",
             "Fruta para postres ~2 kg"
           ]
         },
@@ -564,7 +567,7 @@
           "items": [
             "Pechuga de pollo descongelada ~600 g · lunes (gastar hoy)",
             "Costillar de cerdo ~1 kg · martes",
-            "Alitas de pollo ~1 kg (de las 2 kg congeladas) · jueves",
+            "Entraña ~700-800 g · jueves (pasar a la nevera el miércoles)",
             "Guisantes 300 g · lunes",
             "Patatas ~900 g de las ~1,4 kg (no hace falta comprar)",
             "Zanahorias 3 y pimiento rojo 1 · martes",
