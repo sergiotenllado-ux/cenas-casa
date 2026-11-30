@@ -318,7 +318,7 @@
         },
         {
           "fecha": "2026-11-29",
-          "plato": "Costillas de cerdo glaseadas al horno con zanahoria y pimiento asados",
+          "plato": "Costillas de cerdo glaseadas al horno con zanahoria y pimiento asados (no se hizo → pasa al martes 1 de diciembre)",
           "proteina": "Cerdo",
           "tiempo": "20 min activos · 1 h 10 min total",
           "porque": "Cena de domingo con el costillar de casa: primero al vapor en la TM31 para que quede tierno y desgrasado, y después glaseado al horno. Única carne roja de la semana.",
@@ -410,6 +410,230 @@
         }
       ],
       "revisa": "Aceite de oliva virgen extra (~250 ml), sal, pimentón dulce, orégano, laurel, miel, vinagre de manzana, papel de horno."
+    },
+    {
+      "lunes": "2026-11-30",
+      "titulo": "Semana del 30 de noviembre al 6 de diciembre (sin viernes ni sábado)",
+      "balance": "5 cenas · 3 pescados (bonito azul, lubina, dorada) + langostinos · 1 pollo · 1 cerdo · verdura en todas · 2 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
+      "postre": "Fruta de temporada (mandarina, naranja, manzana, pera, kiwi) o yogur natural",
+      "dias": [
+        {
+          "fecha": "2026-11-30",
+          "plato": "Tiras de pechuga al limón en freidora de aire + puré verde de patata y guisantes",
+          "proteina": "Pollo",
+          "tiempo": "15 min activos · 35 min total",
+          "porque": "Aprovecha la pechuga que ya está descongelada (hay que gastarla hoy) y los guisantes de casa. Proteína magra con un puré que gusta a los niños.",
+          "ingredientes": [
+            "~600 g pechuga de pollo descongelada, en tiras",
+            "Zumo de 1 limón, 2 dientes de ajo, 2 cdas aceite de oliva, 1 cdta pimentón dulce, sal",
+            "Puré: 600 g patata (de casa), 300 g guisantes congelados (de casa), 300 g leche, 200 g agua, 20 g aceite, sal"
+          ],
+          "pasos": [
+            "Adobo: ajo 3 s / vel 7 en la TM31; mezclar en un bol con el zumo de limón, el aceite, el pimentón, sal y el pollo. Dejar 10 min.",
+            "Puré: poner la mariposa. Patata en trozos, guisantes, leche, agua y sal: 25 min / 100° / vel 1. Quitar la mariposa, añadir el aceite y triturar 20 s / vel 5.",
+            "Mientras: freidora 200° · 10-12 min por tanda (2 tandas), agitando a la mitad."
+          ],
+          "truco": "El puré verde «de Hulk» y las tiras de pollo para mojar en él."
+        },
+        {
+          "fecha": "2026-12-01",
+          "plato": "Costillas de cerdo glaseadas al horno con zanahoria y pimiento asados",
+          "proteina": "Cerdo",
+          "tiempo": "20 min activos · 1 h 10 min total",
+          "porque": "Las costillas que no se hicieron el domingo. Primero al vapor en la TM31 para que queden tiernas y suelten grasa, y después glaseadas al horno. Única carne roja de la semana.",
+          "ingredientes": [
+            "~1 kg costillar de cerdo (de casa) en porciones de 2-3 costillas",
+            "1 l agua, 1 hoja de laurel, sal",
+            "Salsa barbacoa: 1 cebolla, 1 diente de ajo, 20 g aceite, 200 g tomate triturado, 30 g miel, 15 g vinagre de manzana, 1 cdta pimentón dulce, sal",
+            "3 zanahorias y 1 pimiento rojo en tiras (los que se compraron para el domingo)"
+          ],
+          "pasos": [
+            "Si el costillar sigue congelado, sácalo HOY a la nevera. Si ya se descongeló el sábado, el martes es el último día para cocinarlo: si estaba entero, haz todo el costillar y las sobras para la comida del miércoles.",
+            "TM31: agua, laurel y sal en el vaso. Costillas en el Varoma (y bandeja): 40 min / Varoma / vel 1. Reservar y vaciar el vaso.",
+            "Salsa: cebolla y ajo 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el resto: 10 min / 100° / vel 2. Triturar 30 s / vel 7.",
+            "Bandeja: costillas pinceladas con salsa, zanahoria y pimiento alrededor con aceite y sal. Horno 200° · 20 min (ventilador), pincelando otra vez a mitad."
+          ],
+          "truco": "Para el de 4 años, carne deshuesada en tiras con un poco de salsa."
+        },
+        {
+          "fecha": "2026-12-02",
+          "plato": "Bonito con tomate casero (TM31) + patatas al vapor",
+          "proteina": "Pescado azul",
+          "tiempo": "15 min activos · 45 min total",
+          "porque": "El bonito con tomate de toda la vida: pescado azul (omega-3) en una salsa de tomate casera suave, con las patatas hechas a la vez en el Varoma.",
+          "ingredientes": [
+            "~600 g bonito en tacos sin piel ni espinas (de la pescadería)",
+            "1 cebolla, 1 pimiento verde, 2 dientes de ajo",
+            "50 g aceite de oliva virgen extra",
+            "800 g tomate triturado",
+            "1 cdta azúcar (quita la acidez), sal",
+            "500 g patatas en dados (Varoma)",
+            "Pan"
+          ],
+          "pasos": [
+            "Cebolla, pimiento y ajo en trozos: 5 s / vel 5. Añadir el aceite: 10 min / Varoma / vel 1 sin cubilete.",
+            "Añadir el tomate, el azúcar y la sal. Poner el Varoma con las patatas saladas: 30 min / Varoma / vel 1 (la salsa reduce mientras se hacen las patatas).",
+            "Quitar el Varoma. Triturar la salsa 20 s / vel 5 si la queréis fina.",
+            "Añadir el bonito salado: 5 min / 100° / giro izquierda / vel cuchara. Reposar 5 min tapado (se termina de hacer sin secarse)."
+          ],
+          "truco": "Mojar pan en el tomate. Si sobra, al día siguiente está aún mejor, y también vale para la comida."
+        },
+        {
+          "fecha": "2026-12-03",
+          "plato": "Lubina a la espalda en freidora de aire con ajada + ensalada de langostinos con salsa rosa",
+          "proteina": "Pescado blanco / marisco",
+          "tiempo": "15 min activos · 25 min total",
+          "porque": "Pescado blanco a la espalda, listo en 12 minutos y sin olores en casa, con los langostinos cocidos en una ensalada que gusta a todos.",
+          "ingredientes": [
+            "2 lubinas grandes (~1 kg en total) abiertas a la espalda, sin espina central",
+            "Ajada: 3 dientes de ajo, 50 g aceite, 1 cda vinagre, perejil",
+            "~300 g langostinos cocidos pelados",
+            "1 lechuga, 2 tomates",
+            "Salsa rosa: 1 huevo, 200 g aceite de girasol, sal, zumo de ½ limón, 2 cdas kétchup"
+          ],
+          "pasos": [
+            "Salsa rosa (TM31, vaso limpio y seco): huevo, sal y limón. Programar 1 min / vel 4 e ir echando el aceite en hilo sobre la tapa. Añadir el kétchup 5 s / vel 3. Reservar en la nevera.",
+            "Ensalada: lechuga, tomate y los langostinos pelados. La salsa rosa aparte.",
+            "Lubinas: salar, piel hacia abajo con papel de horno perforado. Freidora 190° · 12-14 min (una lubina por tanda si no caben).",
+            "Ajada: dorar el ajo laminado en el aceite en una sartén, apagar y añadir el vinagre y el perejil. Echar por encima del pescado."
+          ],
+          "truco": "Para los niños, la lubina sin piel y desmigada con un poco de ajada sin ajos; los langostinos, a «dipear» en la salsa rosa."
+        },
+        {
+          "fecha": "2026-12-06",
+          "plato": "Doradas al horno con patatas panaderas",
+          "proteina": "Pescado blanco",
+          "tiempo": "15 min activos · 50 min total",
+          "porque": "Cena de domingo sencilla y muy completa: pescado blanco al horno sobre una cama de patata y cebolla.",
+          "ingredientes": [
+            "2 doradas grandes (~1,2 kg) o 4 pequeñas, limpias",
+            "800 g patatas en rodajas finas",
+            "1 cebolla en juliana, 1 pimiento verde en tiras",
+            "Aceite de oliva, sal, 1 limón",
+            "Perejil y 1 diente de ajo",
+            "½ vaso de vino blanco o agua"
+          ],
+          "pasos": [
+            "Precalentar el horno a 200°.",
+            "Bandeja: patata, cebolla y pimiento con sal y un buen chorro de aceite, mezclar. Horno 200° · 25 min.",
+            "Majado en la TM31: ajo y perejil con 2 cdas de aceite, 5 s / vel 7.",
+            "Doradas saladas encima de las patatas, con rodajas de limón en el corte y el majado por encima; el vino o agua al fondo. Horno 200° · 18-20 min."
+          ],
+          "truco": "Sacar los lomos sin espinas para el de 4 años en la mesa: se separan solos."
+        }
+      ],
+      "extras": [
+        {
+          "etiqueta": "📌 Boquerones en vinagre",
+          "plato": "Boquerones en vinagre caseros",
+          "proteina": "Pescado azul",
+          "tiempo": "30 min de limpieza · 5 días de congelación · 4-6 h de marinado",
+          "porque": "Aperitivo o cena fría clásica. IMPORTANTE: el boquerón crudo tiene que estar congelado al menos 5 días a −18 °C o menos antes de marinarlo, para eliminar el anisakis. Si se congeló el sábado 28, estará listo para marinar a partir del jueves 3.",
+          "ingredientes": [
+            "~500 g boquerones (los de casa)",
+            "Vinagre de vino blanco: unos 300 ml",
+            "150 ml agua y 1 cdta de sal",
+            "Para aliñar: aceite de oliva virgen extra, 2-3 dientes de ajo y perejil fresco"
+          ],
+          "pasos": [
+            "Limpieza (mejor medio descongelados): quitar la cabeza tirando hacia abajo para que salga la tripa, abrir en lomos con el dedo y quitar la espina central. Lavar en agua muy fría.",
+            "Si no estaban congelados, congélalos ahora ya limpios, extendidos y en un táper, al menos 5 días. Después, descongélalos en la nevera.",
+            "Marinado: colocar los lomos en un recipiente de cristal, piel hacia abajo, y cubrir con el vinagre, el agua y la sal. Nevera 4-6 h, hasta que estén blancos (no más de 10 h o se ponen duros).",
+            "Escurrir bien y colocarlos en una fuente.",
+            "TM31: ajo y perejil 4 s / vel 7. Repartir por encima y cubrir con aceite. Reposar 1 h en la nevera.",
+            "Se conservan 3-4 días en la nevera, siempre cubiertos de aceite."
+          ],
+          "truco": "Al de 4 años seguramente no le guste el vinagre: es más una receta para los mayores (y al de 9, a probar)."
+        },
+        {
+          "etiqueta": "📌 Salmón marinado en sal y azúcar (gravlax)",
+          "plato": "Salmón marinado en sal y azúcar",
+          "proteina": "Pescado azul",
+          "tiempo": "10 min · 36-48 h de marinado en la nevera",
+          "porque": "Aperitivo o cena fría elegante, sin cocinar, con una parte del salmón. IMPORTANTE: igual que el boquerón, el salmón tiene que haber estado congelado al menos 5 días a −18 °C o menos (o comprarlo ya ultracongelado); después se descongela en la nevera.",
+          "ingredientes": [
+            "~500 g lomo de salmón con piel, sin espinas (una parte del de casa)",
+            "100 g sal gruesa",
+            "100 g azúcar",
+            "1 cdta pimienta negra en grano",
+            "1 manojo de eneldo fresco (o 2 cdas de eneldo seco)",
+            "Ralladura de 1 limón (opcional)",
+            "Salsa: 2 cdas mostaza, 1 cda miel, 1 cda vinagre, 4 cdas aceite, eneldo"
+          ],
+          "pasos": [
+            "TM31: pimienta 5 s / vel 7; añadir la sal, el azúcar y la ralladura 3 s / vel 4 (sin pulverizar). Picar el eneldo aparte 3 s / vel 7.",
+            "Film transparente en una fuente: la mitad de la mezcla, el eneldo, el salmón con la piel hacia abajo y el resto de la mezcla por encima, cubriéndolo bien.",
+            "Envolver apretado en el film, poner un peso encima (un táper con algo) y dejarlo en la nevera 36 h si el lomo es fino o 48 h si es grueso, dándole la vuelta cada 12 h. Soltará líquido: es normal, tíralo.",
+            "Lavarlo con agua fría, secarlo muy bien con papel y, si quieres, cubrirlo con más eneldo picado.",
+            "Cortarlo en láminas muy finas, en diagonal y sin la piel. Salsa: batir todo junto.",
+            "Se conserva 4-5 días en la nevera, bien envuelto. También se puede congelar en porciones."
+          ],
+          "truco": "Para preparar el miércoles por la noche y comerlo el viernes o el sábado. Para los niños, en tostas con queso crema."
+        }
+      ],
+      "compra": [
+        {
+          "seccion": "🥬 Frutería",
+          "items": [
+            "Patatas: bolsa de 2 kg (usas ~1,9 kg; tienes ~1,4 kg en casa)",
+            "Cebollas: malla de 1 kg (usas 3)",
+            "Pimientos verdes 2",
+            "Ajos 1 cabeza",
+            "Limones 3",
+            "Lechuga 1",
+            "Tomates 2",
+            "Perejil 1 manojo",
+            "Eneldo fresco 1 manojo (salmón marinado)",
+            "Fruta para postres ~2 kg"
+          ]
+        },
+        {
+          "seccion": "🥚 Huevos y lácteos",
+          "items": [
+            "Leche: 1 l si no tenéis (usas 300 ml)",
+            "Yogures naturales para postres"
+          ]
+        },
+        {
+          "seccion": "🥫 Despensa",
+          "items": [
+            "Tomate triturado: 2 botes de 400 g (bonito); el del martes sale del bote abierto de casa si está bien, si no, 1 bote más",
+            "Vinagre de vino blanco: 1 botella (boquerones)",
+            "Sal gruesa: 1 paquete (salmón)",
+            "Aceite de girasol (salsa rosa), si no tenéis",
+            "Kétchup y mostaza, si no tenéis"
+          ]
+        },
+        {
+          "seccion": "🍞 Panadería",
+          "items": [
+            "Pan para el miércoles y el domingo"
+          ]
+        },
+        {
+          "seccion": "🏠 Ya lo tienes en casa (no comprar)",
+          "items": [
+            "Pechuga de pollo descongelada ~600 g · lunes (gastar hoy)",
+            "Costillar de cerdo ~1 kg · martes",
+            "Bonito ~600 g · miércoles",
+            "Lubinas 2 · jueves",
+            "Langostinos cocidos ~300 g · jueves",
+            "Doradas · domingo",
+            "Boquerones · en vinagre (receta aparte)",
+            "Salmón · una parte marinado (receta aparte)",
+            "Guisantes 300 g · lunes",
+            "Patatas ~1,4 kg",
+            "Zanahorias 3 y pimiento rojo 1 · martes",
+            "Huevos (1 para la salsa rosa)",
+            "Miel, vinagre de manzana, pimentón, laurel"
+          ]
+        },
+        {
+          "seccion": "🧻 Otros",
+          "items": []
+        }
+      ],
+      "revisa": "Aceite de oliva virgen extra (~300 ml esta semana), sal, azúcar, pimienta en grano, papel de horno."
     }
   ]
 }

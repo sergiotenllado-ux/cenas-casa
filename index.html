@@ -95,7 +95,7 @@ function pickWeek(){
 
 function receta(d,open){
   return `<details ${open?"open":""}><summary>
-    <div class="day">${esc(nice(d.fecha))}${d.fecha===today?" · hoy":""}</div>
+    <div class="day">${d.fecha?esc(nice(d.fecha))+(d.fecha===today?" · hoy":""):esc(d.etiqueta||"Receta extra")}</div>
     <h2>${esc(d.plato)}</h2>
     <span class="tag">${esc(d.proteina)}</span><span class="meta">⏱ ${esc(d.tiempo)}</span>
     <div><span class="more">Ver receta ▾</span></div>
@@ -158,6 +158,7 @@ function render(){
   }else if(tab==="semana"){
     app.innerHTML=weekSelector()+`<div class="card"><b>${esc(w.titulo)}</b><div class="meta">⚖️ ${esc(w.balance)}</div></div>`+
       w.dias.map(d=>`<div class="card ${d.fecha===today?"today":""}">${receta(d,false)}</div>`).join("")+
+      ((w.extras||[]).length?`<h3>Otras recetas de la semana</h3>`+w.extras.map(d=>`<div class="card">${receta(d,false)}</div>`).join(""):"")+
       `<div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
   }else{
     const key="compra2-"+w.lunes, marks=store.get(key)||{};
