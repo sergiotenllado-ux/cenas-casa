@@ -414,7 +414,7 @@
     {
       "lunes": "2026-11-30",
       "titulo": "Semana del 30 de noviembre al 6 de diciembre (sin viernes ni sábado)",
-      "balance": "5 cenas · 1 pollo · 1 cerdo · 1 ternera · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 3 freidora de aire · 2 horno · sin pasta ni arroz · 0 fritos",
+      "balance": "5 cenas · 1 pollo · 1 cerdo · 1 ternera · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 2 freidora de aire · 2 horno · 1 guiso en vitro · sin pasta ni arroz · 0 fritos",
       "postre": "Fruta de temporada (mandarina, naranja, manzana, pera, kiwi) o yogur natural",
       "dias": [
         {
@@ -480,24 +480,31 @@
         },
         {
           "fecha": "2026-12-03",
-          "plato": "Entraña en freidora de aire con chimichurri suave + crema de calabacín",
+          "plato": "Guiso de entraña con patatas y verduras (vitro + TM31)",
           "proteina": "Ternera",
-          "tiempo": "15 min activos · 40 min total",
-          "porque": "La entraña de casa: un corte jugoso y rápido de hacer. Con un chimichurri casero sin picante y una crema de verdura para que la cena quede equilibrada.",
+          "tiempo": "20 min activos · 1 h 20 min total",
+          "porque": "La entraña de casa en un guiso casero de cuchara: la carne se dora en la vitro, el sofrito se hace en la TM31 y se tritura para que la salsa quede fina y los niños no vean la verdura. Lleva patata, zanahoria, pimiento y calabacín: plato único.",
           "ingredientes": [
-            "~700-800 g entraña (de casa). Si está congelada, pasarla a la nevera el miércoles por la mañana.",
-            "Sal gruesa",
-            "Chimichurri: 20 g hojas de perejil, 2 dientes de ajo, 1 cdta orégano seco, ½ cdta pimentón dulce, 60 g aceite de oliva virgen extra, 20 g vinagre (de vino o de manzana), sal",
-            "Crema: 2 calabacines (~600 g), 1 cebolla, 1 patata pequeña (150 g, de casa), 30 g aceite, 400 g agua, sal, 1 quesito (opcional)"
+            "~700-800 g entraña (de casa) en dados de 3 cm, sin la telilla blanca. Si está congelada, pasarla a la nevera el miércoles por la mañana.",
+            "3 cdas aceite de oliva para dorar + 40 g para el sofrito",
+            "1 cebolla, 1 pimiento verde, 2 zanahorias, 2 dientes de ajo",
+            "200 g tomate triturado",
+            "1 cdta pimentón dulce, 1 hoja de laurel, sal y pimienta",
+            "100 ml vino tinto (opcional; si no, más caldo)",
+            "400 ml caldo de pollo o agua",
+            "600 g patatas (de casa), chascadas en trozos",
+            "1 calabacín en dados grandes",
+            "Pan para mojar"
           ],
           "pasos": [
-            "Sacar la entraña de la nevera 20-30 min antes para que no esté fría. Si tiene la telilla blanca, quitarla con un cuchillo (si no, se encoge y queda dura). Secarla bien con papel.",
-            "Chimichurri (TM31, vaso seco): ajo 3 s / vel 7. Añadir el perejil 3 s / vel 6. Añadir el orégano, el pimentón, el aceite, el vinagre y la sal: 5 s / vel 3. Pasar a un cuenco y dejarlo reposar mientras se hace todo lo demás.",
-            "Crema (sin lavar el vaso, basta un enjuague): cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10 progresivo.",
-            "Entraña: freidora precalentada a 200°. Untarla con un poco de aceite y cocinarla en una pieza o en 2 trozos: 8-10 min para que quede al punto (girarla a la mitad); 2-3 min más para la parte de los niños. También vale una sartén o plancha muy caliente, 3-4 min por cada lado.",
-            "Dejarla reposar 5 min tapada con papel de aluminio, cortar en tiras finas en contra de la fibra y poner sal gruesa por encima. Servir con el chimichurri aparte."
+            "Vitro: salpimentar la carne. Cazuela u olla con 3 cdas de aceite a fuego fuerte (8-9 de 9). Dorar la carne en 2 tandas, 3-4 min por tanda, sin moverla mucho para que se tueste. Reservar en un plato.",
+            "TM31 sofrito: cebolla, pimiento, zanahoria y ajo en trozos: 4 s / vel 4. Añadir 40 g de aceite: 10 min / Varoma / vel 1, sin cubilete. Añadir el tomate y el pimentón: 5 min / 100° / vel 1. Triturar 20 s / vel 7.",
+            "Vitro: en la misma cazuela (sin lavar, ese fondo da sabor), añadir el vino y dejar 2 min a fuego fuerte raspando el fondo. Añadir la carne con su jugo, el sofrito, el caldo y el laurel.",
+            "Tapar y cocer a fuego medio-bajo (4-5 de 9) 45 min, removiendo de vez en cuando. Si se queda seco, un chorrito de caldo o agua.",
+            "Añadir las patatas y sal: 20 min más tapado, hasta que estén tiernas. En los últimos 10 min, el calabacín.",
+            "Apagar y dejar reposar 5-10 min antes de servir. Probar de sal."
           ],
-          "truco": "Cortada en tiras finas se mastica fácil; la del pequeño, bien hecha y en trocitos. El chimichurri, solo para quien quiera."
+          "truco": "Los guisos están mejores de un día para otro: si el jueves vas justo, hazlo el miércoles por la noche y solo hay que calentarlo. Para el pequeño, la carne en trocitos con patata chafada en la salsa."
         },
         {
           "fecha": "2026-12-06",
@@ -522,13 +529,13 @@
           "seccion": "🥬 Frutería",
           "items": [
             "Cebollas: malla de 1 kg (usas 4; tienes 1)",
-            "Pimiento rojo 1 y pimiento verde 1 · miércoles",
-            "Calabacines 2 · jueves",
+            "Pimiento rojo 1 · miércoles; pimientos verdes 2 · miércoles y jueves",
+            "Calabacín 1 · jueves (si ya compraste 2, el otro queda para otra cena)",
             "Calabaza 700 g · domingo",
-            "Zanahorias: bolsa de 1 kg (usas 2 el domingo; las 3 de casa van el martes)",
+            "Zanahorias: bolsa de 1 kg (usas 2 el jueves y 2 el domingo; las 3 de casa van el martes)",
             "Ajos 1 cabeza",
             "Limones 2",
-            "Perejil 1 manojo · jueves (chimichurri)",
+            "Perejil 1 manojo (opcional)",
             "Fruta para postres ~2 kg"
           ]
         },
@@ -543,7 +550,6 @@
           "items": [
             "Huevos: 1 docena (usas 8; tienes ~8)",
             "Queso rallado para fundir 200 g · domingo",
-            "Quesitos (opcional) · jueves",
             "Leche: 1 l si no tenéis (usas 300 ml el lunes)",
             "Yogures naturales para postres"
           ]
@@ -551,7 +557,7 @@
         {
           "seccion": "🥫 Despensa",
           "items": [
-            "Tomate triturado: 2 botes de 400 g · miércoles (el del martes sale del bote abierto de casa si está bien; si no, 1 bote más)",
+            "Tomate triturado: 3 botes de 400 g (2 el miércoles y 200 g el jueves; el del martes sale del bote abierto de casa si está bien, si no, 1 bote más)",
             "Tortillas de trigo: 1 paquete de 8 · domingo",
             "Comino molido (opcional)"
           ]
@@ -579,7 +585,7 @@
           "items": []
         }
       ],
-      "revisa": "Aceite de oliva virgen extra (~250 ml), sal, azúcar, ajo en polvo, papel de horno."
+      "revisa": "Aceite de oliva virgen extra (~300 ml), sal, azúcar, pimienta, laurel, vino tinto (opcional), caldo de pollo o agua, papel de horno."
     }
   ],
   "preparaciones": [
