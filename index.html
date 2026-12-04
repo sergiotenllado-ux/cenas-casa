@@ -96,14 +96,14 @@ function pickWeek(){
 
 function receta(d,open){
   return `<details ${open?"open":""}><summary>
-    <div class="day">${d.fecha?esc(nice(d.fecha))+(d.fecha===today?" · hoy":""):esc(d.etiqueta||"Receta extra")}</div>
+    <div class="day">${d.fecha?esc(nice(d.fecha))+(d.fecha===today?" · hoy":"")+(d.etiqueta?" · "+esc(d.etiqueta):""):esc(d.etiqueta||"Receta extra")}</div>
     <h2>${esc(d.plato)}</h2>
     <span class="tag">${esc(d.proteina)}</span><span class="meta">⏱ ${esc(d.tiempo)}</span>
     <div><span class="more">Ver receta ▾</span></div>
   </summary>
     <p class="meta">${esc(d.porque)}</p>
     <h3>Ingredientes</h3><ul>${d.ingredientes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-    <h3>Pasos Thermomix TM31</h3><ol>${d.pasos.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
+    <h3>Elaboración</h3><ol>${d.pasos.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
     ${d.truco?`<div class="tip">👧 <b>Truco niños:</b> ${esc(d.truco)}</div>`:""}
   </details>`;
 }
@@ -148,10 +148,10 @@ function render(){
   document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
   const w=data.semanas[semIdx], app=$("#app");
   if(tab==="hoy"){
-    const d=w.dias.find(x=>x.fecha===today);
-    if(d){
-      app.innerHTML=`<div class="card today">${receta(d,true)}</div>
-        <div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
+    const hoy=w.dias.filter(x=>x.fecha===today);
+    if(hoy.length){
+      app.innerHTML=hoy.map((d,i)=>`<div class="card today">${receta(d,i===0)}</div>`).join("")+
+        `<div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
     }else{
       const next=w.dias.find(x=>x.fecha>today);
       app.innerHTML=`<div class="card"><p>No hay cena planificada para hoy.</p>${next?`<p class="meta">Próxima cena planificada:</p>${receta(next,false)}`:`<p class="meta">Pídele a Claude el menú de la semana que viene.</p>`}</div>`;

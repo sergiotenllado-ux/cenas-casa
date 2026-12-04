@@ -413,7 +413,7 @@
     },
     {
       "lunes": "2026-11-30",
-      "titulo": "Semana del 30 de noviembre al 6 de diciembre (sin viernes ni sábado)",
+      "titulo": "Semana del 30 de noviembre al 6 de diciembre · fin de semana con invitados",
       "balance": "5 cenas · 1 pollo · 1 cerdo · 1 ternera · 1 huevo · 1 york/queso · sin pescado esta semana (el pescado está congelado para más adelante) · verdura en todas · 2 freidora de aire · 2 horno · 1 guiso en vitro · sin pasta ni arroz · 0 fritos",
       "postre": "Fruta de temporada (mandarina, naranja, manzana, pera, kiwi) o yogur natural",
       "dias": [
@@ -507,6 +507,133 @@
           "truco": "Los guisos están mejores de un día para otro: si el jueves vas justo, hazlo el miércoles por la noche y solo hay que calentarlo. Para el pequeño, la carne en trocitos con patata chafada en la salsa."
         },
         {
+          "finde": 1,
+          "fecha": "2026-12-05",
+          "etiqueta": "📋 Plan del fin de semana",
+          "plato": "Plan del fin de semana con invitados (7 adultos + 2 niños)",
+          "proteina": "Organización",
+          "tiempo": "Viernes, sábado y domingo",
+          "porque": "Qué hacer cada día para que el domingo solo haya que hacer la paella. El sábado cena de pizzas caseras; el domingo aperitivo, paella y tiramisú.",
+          "ingredientes": [
+            "Ver la lista de la compra: sección «🎉 Fin de semana»"
+          ],
+          "pasos": [
+            "VIERNES por la noche: pasar del congelador a la nevera ~1,2 kg de alitas (caldo), ~1,3 kg de contramuslos (paella), ~400 g de pechuga (pizza), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
+            "SÁBADO por la mañana: compra. Boquerones: limpiar, blanquear en agua con hielo 1-2 h y marinar en vinagre 4-6 h (receta en «Especiales»); por la noche, escurrir y aliñar.",
+            "SÁBADO al mediodía: caldo de pollo para la paella en la TM31 (2 tandas, receta en la paella). Guardarlo en la nevera.",
+            "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Masa de pizza 1 h antes de cenar.",
+            "DOMINGO por la mañana: salmorejo (2 h de nevera), huevos duros, salsa rosa y pelar los langostinos.",
+            "DOMINGO 1 h antes de comer: paellas (20 min de sofrito + 18 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
+          ],
+          "truco": "Los niños pueden decorar sus pizzas el sábado y espolvorear el cacao del tiramisú."
+        },
+        {
+          "finde": 1,
+          "fecha": "2026-12-05",
+          "etiqueta": "Cena · 9 personas",
+          "plato": "Pizzas caseras (masa TM31) + ensalada",
+          "proteina": "York / pollo / queso",
+          "tiempo": "25 min activos · 1 h 45 min total (45 min de levado)",
+          "porque": "Cena informal para 9 en la que los niños participan. Masa casera en la TM31 en 2 tandas, salen 5 pizzas grandes.",
+          "ingredientes": [
+            "Masa (2 tandas, cada una): 300 g agua, 35 g aceite, 25 g levadura fresca, 500 g harina de trigo, 10 g sal",
+            "Base: 400 g tomate triturado con orégano y sal",
+            "600 g mozzarella rallada",
+            "250 g jamón york",
+            "250 g champiñones laminados",
+            "1 lata de maíz",
+            "~400 g pechuga de pollo (de casa) en tiras + 1 cebolla + salsa barbacoa",
+            "Ensalada: 2 lechugas, 4 tomates, aceitunas, aceite y sal"
+          ],
+          "pasos": [
+            "Masa, tanda 1: agua, aceite y levadura 1 min / 37° / vel 2. Harina y sal 15 s / vel 6 y 2 min / vaso cerrado / espiga. Sacar a un bol enharinado y tapar. Repetir la tanda 2.",
+            "Dejar levar 45 min tapadas en un sitio templado.",
+            "Vitro: saltear el pollo en tiras con la cebolla 6-8 min a fuego fuerte y mezclar con 3-4 cdas de salsa barbacoa.",
+            "Dividir la masa en 5 bolas y estirarlas finas sobre papel de horno.",
+            "Cubrir: tomate, mozzarella y los ingredientes (2 de york y queso para los niños, 1 de champiñón y york, 2 de pollo barbacoa).",
+            "Horno a la máxima temperatura (230-250°), con ventilador, 10-12 min por bandeja (2 bandejas a la vez, cambiándolas de altura a mitad)."
+          ],
+          "truco": "Que cada niño decore la suya. Cortarlas en porciones pequeñas para que todos prueben de todas."
+        },
+        {
+          "finde": 1,
+          "fecha": "2026-12-06",
+          "etiqueta": "Aperitivo · 9 personas",
+          "plato": "Aperitivo: salmorejo en vasitos, boquerones en vinagre y langostinos con salsa rosa",
+          "proteina": "Pescado / marisco / huevo",
+          "tiempo": "30 min activos el domingo (los boquerones, el sábado)",
+          "porque": "Tres cosas frías que se preparan antes y no estorban mientras se hace la paella. Los boquerones y los langostinos salen del congelador de casa.",
+          "ingredientes": [
+            "Salmorejo: 1 kg tomates pera muy maduros, 100 g pan del día anterior, 1 diente de ajo pequeño, 100 g aceite de oliva virgen extra, 1 cdta vinagre, sal",
+            "Para encima: 2 huevos duros (de casa) y 100 g taquitos de jamón serrano",
+            "Boquerones en vinagre: ~500 g (de casa, receta en «Especiales»), preparados el sábado",
+            "Langostinos cocidos: 1 kg (de casa), descongelados en la nevera desde el viernes",
+            "Salsa rosa: 1 huevo (de casa), 250 g aceite de girasol, zumo de ½ limón, sal, 3 cdas kétchup",
+            "Patatas fritas de bolsa y aceitunas"
+          ],
+          "pasos": [
+            "Salmorejo (TM31): tomates en cuartos 30 s / vel 5-10 progresivo. Añadir el pan troceado, el ajo, el vinagre y la sal, y dejar 10 min que el pan se empape. Programar 1 min / vel 10 echando el aceite en hilo por el bocal. Colar si lo queréis muy fino y meterlo 2 h en la nevera.",
+            "Huevos duros: 10 min en agua hirviendo (o 15 min en el Varoma), enfriar en agua fría y picar.",
+            "Salsa rosa (TM31, vaso limpio y seco): huevo, sal y limón; 1 min / vel 4 echando el aceite en hilo sobre la tapa. Añadir el kétchup 5 s / vel 3. Nevera.",
+            "Langostinos: pelarlos dejando la cola (o servirlos enteros para pelar en la mesa) con la salsa rosa al lado.",
+            "Servir el salmorejo en vasitos con huevo picado, jamón y un hilo de aceite. Los boquerones, en una fuente con su aceite, ajo y perejil."
+          ],
+          "truco": "Los niños, salmorejo con huevo y langostinos con salsa rosa; los boquerones en vinagre, mejor para los mayores."
+        },
+        {
+          "finde": 1,
+          "fecha": "2026-12-06",
+          "etiqueta": "Comida · paella",
+          "plato": "Paella de pollo y verduras para 9 (2 paelleras en la vitro)",
+          "proteina": "Pollo",
+          "tiempo": "40 min activos · 1 h (más el caldo del sábado)",
+          "porque": "Paella de pollo y verduras, la que gusta a todos, con los contramuslos de casa y un caldo casero de alitas hecho en la TM31. Para 9 personas, en 2 paelleras de 34-36 cm en 2 fuegos de la vitro (si tenéis paellero de gas, una sola de 55 cm con el doble de todo).",
+          "ingredientes": [
+            "Caldo (el sábado, 2 tandas en la TM31; cada tanda): ~600 g alitas (de casa), 1 puerro, 1 zanahoria, 1 hoja de laurel, 1.200 g agua, sal. Salen ~2,2 l en total.",
+            "Para CADA paellera (x2): 400 g arroz bomba, 1,1 l caldo caliente, ~650 g contramuslos (de casa) troceados, 150 g judía verde plana, 100 g garrofón cocido (opcional), ½ pimiento rojo en tiras, 1 tomate maduro rallado, 2 dientes de ajo, 1 cdta pimentón dulce, unas hebras de azafrán o 1 sobre de colorante, 60 g aceite de oliva, sal",
+            "Limones para servir"
+          ],
+          "pasos": [
+            "CALDO (sábado): alitas, puerro y zanahoria troceados, laurel, sal y el agua en la TM31 (sin pasar de 1,5 l en total): 40 min / 100° / giro izquierda / vel cuchara. Colar y repetir la segunda tanda. Guardar en la nevera.",
+            "Domingo: calentar el caldo en una olla con el azafrán. Debe quedar algo salado, porque el arroz lo absorbe.",
+            "TM31: tomates y ajos 5 s / vel 5 (rallado). Reservar.",
+            "En cada paellera, fuego 7-8: el aceite y el pollo salado, 10-12 min hasta que esté bien dorado. Añadir la judía, el garrofón y el pimiento, 5 min.",
+            "Añadir el tomate rallado con ajo, 3 min. Apartar del fuego, añadir el pimentón (que no se queme) y enseguida el caldo. Hervir 5 min y probar de sal.",
+            "Echar el arroz repartido por toda la paellera y moverlo una sola vez para extenderlo. A partir de aquí NO se remueve.",
+            "Fuego fuerte (8-9) 8 min, después medio (5-6) 9-10 min. Si un fuego calienta menos, cambiar las paelleras de fuego a mitad. El último minuto a fuego fuerte para el socarrat (se oye crepitar).",
+            "Apagar, tapar con un paño limpio y reposar 5 min. Servir con limón."
+          ],
+          "truco": "Para los niños, la parte del centro, que queda más melosa, y el pollo sin hueso. La receta vale con 1 l de caldo de brick por paellera si el sábado no da tiempo a hacer el caldo."
+        },
+        {
+          "finde": 1,
+          "fecha": "2026-12-06",
+          "etiqueta": "Postre · tiramisú",
+          "plato": "Tiramisú (TM31) para 9-10",
+          "proteina": "Postre",
+          "tiempo": "30 min activos · mínimo 6 h de nevera (hacerlo el sábado)",
+          "porque": "Con el mascarpone, los bizcochos de soletilla, el café, el cacao y el amaretto de casa. Las yemas se cuecen a 70° en la TM31 y lleva nata montada en lugar de claras crudas: más seguro con niños e invitados y más estable.",
+          "ingredientes": [
+            "500 g mascarpone (de casa), frío",
+            "4 yemas de huevo (de casa)",
+            "100 g azúcar",
+            "200 g nata para montar (35% grasa), muy fría",
+            "~30-36 bizcochos de soletilla (de casa)",
+            "300 ml café fuerte frío + 50 ml amaretto (de casa)",
+            "Cacao puro en polvo (de casa)",
+            "Para la bandeja de los niños: 200 ml leche con cacao soluble, sin café ni alcohol"
+          ],
+          "pasos": [
+            "Nata: vaso de la TM31 limpio, seco y frío, con la mariposa. Nata muy fría: vel 3,5 sin programar tiempo, vigilando por el bocal, hasta que esté montada (1-2 min). Sacar y reservar en la nevera. Lavar el vaso.",
+            "Crema: poner la mariposa. Yemas y azúcar: 6 min / 70° / vel 3. Seguir 5 min / vel 3 sin temperatura para que se enfríe y quede espumosa.",
+            "Añadir el mascarpone: 20 s / vel 3, solo hasta que se mezcle (si se bate de más, se corta). Mezclar a mano con la nata montada, con movimientos suaves de abajo arriba.",
+            "Mezclar el café con el amaretto. Mojar rápido cada bizcocho (1 segundo por cada lado) y hacer una capa en una fuente de unos 30 × 20 cm. Cubrir con la mitad de la crema. Repetir: otra capa de bizcochos y el resto de la crema.",
+            "Bandeja pequeña para los niños igual, mojando los bizcochos en la leche con cacao.",
+            "Tapar con film y nevera mínimo 6 h (mejor toda la noche). Espolvorear el cacao con un colador justo antes de servir."
+          ],
+          "truco": "Las 4 claras que sobran se congelan en un táper o se usan en una tortilla. Que los niños espolvoreen el cacao."
+        },
+        {
           "fecha": "2026-12-06",
           "plato": "Crema de calabaza y zanahoria + quesadillas de jamón york y queso en freidora",
           "proteina": "York / queso",
@@ -521,7 +648,8 @@
             "Quesadillas: sobre una tortilla, queso, york y más queso; tapar con otra tortilla.",
             "Freidora 180° · 4-5 min por quesadilla, girándola a la mitad (si se levanta, ponle encima la rejilla). Cortar en triángulos."
           ],
-          "truco": "Que cada niño monte su quesadilla. Los triángulos se mojan en la crema."
+          "truco": "Que cada niño monte su quesadilla. Los triángulos se mojan en la crema.",
+          "etiqueta": "Cena (familia)"
         }
       ],
       "compra": [
@@ -578,6 +706,54 @@
             "Patatas ~900 g de las ~1,4 kg (no hace falta comprar)",
             "Zanahorias 3 y pimiento rojo 1 · martes",
             "Miel, vinagre de manzana, pimentón, laurel"
+          ]
+        },
+        {
+          "seccion": "🎉 Fin de semana (9 personas): comprar",
+          "items": [
+            "Harina de trigo 1 kg · pizzas",
+            "Levadura fresca 2 pastillas de 25 g · pizzas",
+            "Mozzarella rallada 600 g · pizzas",
+            "Jamón york 250 g · pizzas",
+            "Champiñones laminados 250 g · pizzas",
+            "Maíz dulce 1 lata · pizzas",
+            "Salsa barbacoa 1 bote (si no queda de la del martes) · pizzas",
+            "Tomate triturado 1 bote de 400 g · pizzas",
+            "Lechugas 2 y tomates 4 · ensalada del sábado",
+            "Aceitunas 2 botes · ensalada y aperitivo",
+            "Patatas fritas de bolsa 2 · aperitivo",
+            "Tomates pera muy maduros 1 kg · salmorejo",
+            "Pan del sábado (sobra para el salmorejo del domingo)",
+            "Jamón serrano en taquitos 100 g · salmorejo",
+            "Aceite de girasol 1 botella · salsa rosa",
+            "Kétchup · salsa rosa",
+            "Vinagre de vino blanco 1 botella · boquerones",
+            "Perejil 1 manojo · boquerones",
+            "Limones 4 · salsa rosa y paella",
+            "Arroz bomba 1 kg (usas 800 g) · paella",
+            "Judía verde plana 300 g · paella",
+            "Garrofón cocido 1 bote (opcional) · paella",
+            "Pimiento rojo 1 · paella",
+            "Tomates maduros 2 · paella",
+            "Puerros 2 · caldo",
+            "Azafrán o colorante alimentario · paella",
+            "Nata para montar 35% 200 ml · tiramisú",
+            "Cacao soluble (si no tenéis) · tiramisú de los niños"
+          ]
+        },
+        {
+          "seccion": "🎉 Fin de semana: ya lo tienes en casa",
+          "items": [
+            "Alitas ~1,2 kg · caldo de la paella (pasar a la nevera el viernes)",
+            "Contramuslos ~1,3 kg · paella (pasar a la nevera el viernes)",
+            "Pechuga ~400 g · pizza de pollo (pasar a la nevera el viernes)",
+            "Langostinos cocidos 1 kg · aperitivo (pasar a la nevera el viernes)",
+            "Boquerones ~500 g · aperitivo (pasar a la nevera el viernes)",
+            "Mascarpone, bizcochos de soletilla, café, cacao y amaretto · tiramisú",
+            "Huevos 7 (4 yemas tiramisú, 1 salsa rosa, 2 duros)",
+            "Zanahorias 2 · caldo",
+            "Cebolla 1 · pizza de pollo",
+            "Azúcar, ajos, laurel, pimentón, aceite de oliva"
           ]
         },
         {
