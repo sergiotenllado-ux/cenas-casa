@@ -513,15 +513,15 @@
           "plato": "Plan del fin de semana con invitados (7 adultos + 2 niños)",
           "proteina": "Organización",
           "tiempo": "Viernes, sábado y domingo",
-          "porque": "Qué hacer cada día para que el domingo solo haya que hacer la paella. El sábado cena ligera (crema y brochetas); el domingo aperitivo, paella y tiramisú.",
+          "porque": "Qué hacer cada día para que el domingo solo haya que hacer la paella. El sábado cena ligera de fajitas; el domingo aperitivo, paella y tiramisú.",
           "ingredientes": [
             "Ver la lista de la compra: sección «🎉 Fin de semana»"
           ],
           "pasos": [
-            "VIERNES por la noche: pasar del congelador a la nevera ~1,2 kg de alitas (caldo), ~1,3 kg de contramuslos (paella), ~1 kg de pechuga (brochetas del sábado), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
+            "VIERNES por la noche: pasar del congelador a la nevera ~1,2 kg de alitas (caldo), ~1,3 kg de contramuslos (paella), ~1 kg de pechuga (fajitas del sábado), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
             "SÁBADO por la mañana: compra. Boquerones: limpiar, blanquear en agua con hielo 1-2 h y marinar en vinagre 4-6 h (receta en «Especiales»); por la noche, escurrir y aliñar.",
             "SÁBADO al mediodía: caldo de pollo para la paella en la TM31 (2 tandas, receta en la paella). Guardarlo en la nevera.",
-            "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Adobar el pollo y montar las brochetas; la crema, 45 min antes de cenar.",
+            "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Fajitas: por la mañana, el pollo con verduras y especias en la bandeja; 45 min antes de cenar, las salsas y el horno.",
             "DOMINGO por la mañana: salmorejo (2 h de nevera), huevos duros, salsa rosa y pelar los langostinos.",
             "DOMINGO 1 h antes de comer: paellas (20 min de sofrito + 18 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
           ],
@@ -531,24 +531,30 @@
           "finde": 1,
           "fecha": "2026-12-05",
           "etiqueta": "Cena · 9 personas",
-          "plato": "Crema de calabacín y puerro + brochetas de pechuga al limón al horno + ensalada",
+          "plato": "Fajitas de pollo al horno con guacamole, pico de gallo y salsa de yogur",
           "proteina": "Pollo",
-          "tiempo": "25 min activos · 50 min total",
-          "porque": "Cena ligera después de una comida contundente: crema de verdura suave, pollo magro a la plancha de horno y ensalada. Para 9, con la crema en 2 tandas de TM31 y todas las brochetas a la vez en el horno.",
+          "tiempo": "25 min activos · 45 min total",
+          "porque": "Cena vistosa y ligera para después de una comida contundente: pollo magro y muchas verduras de colores al horno (nada frito ni con nata), con salsas frescas hechas en la TM31. Todo al centro y cada uno monta sus fajitas.",
           "ingredientes": [
-            "Crema (2 tandas; cada una): 600 g calabacín, 1 puerro, 1 patata pequeña (150 g, de casa), 30 g aceite, 500 g agua, sal, 1 quesito (opcional)",
-            "Brochetas: ~1 kg pechuga de pollo (de casa) en dados de 3 cm, 1 pimiento rojo y 1 cebolla (de casa) en trozos, palillos de brocheta",
-            "Adobo: zumo de 2 limones, 4 cdas aceite, 2 dientes de ajo, 1 cdta orégano, 1 cdta pimentón dulce, sal",
-            "Ensalada: 2 lechugas, 4 tomates, aceitunas, aceite y sal"
+            "~1 kg pechuga de pollo (de casa) en tiras finas",
+            "4 pimientos (2 rojos, 1 verde y 1 amarillo) y 2 cebollas (de casa), en tiras",
+            "Especias: 2 cdtas pimentón dulce, 1 cdta comino, 1 cdta ajo en polvo, 1 cdta orégano, sal, 4 cdas aceite, zumo de 1 lima (sin picante)",
+            "18-20 tortillas de trigo",
+            "Guacamole: 3 aguacates maduros, zumo de 1 lima, ¼ cebolla morada, 1 tomate, sal (cilantro opcional)",
+            "Pico de gallo: 3 tomates, ¾ cebolla morada, zumo de ½ lima, sal (cilantro opcional)",
+            "Salsa de yogur: 2 yogures griegos, zumo de ½ lima, sal",
+            "1 lechuga en juliana y 150 g queso rallado (opcional)"
           ],
           "pasos": [
-            "Adobo (TM31): ajo 3 s / vel 7; añadir el limón, el aceite, el orégano, el pimentón y la sal 5 s / vel 3. Mezclar con el pollo en un bol y dejar 30 min en la nevera (o desde por la mañana).",
-            "Montar las brochetas alternando pollo, pimiento y cebolla (si los palillos son de madera, mojarlos antes en agua).",
-            "Crema, tanda 1: puerro 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10 progresivo. Pasar a una olla y repetir la tanda 2. Mantener caliente en la vitro a fuego 2.",
-            "Brochetas: horno 220° con ventilador, en 2 bandejas con papel, 15-18 min, girándolas a la mitad. Los últimos 2 min con grill para que se doren.",
-            "Servir la crema en tazas, las brochetas y la ensalada en el centro."
+            "Bandeja: mezclar el pollo, los pimientos y la cebolla con las especias, el aceite y la lima. Puede hacerse por la mañana y dejarlo en la nevera.",
+            "Pico de gallo (TM31): cebolla morada 3 s / vel 4; añadir los tomates en cuartos 2 s / vel 4 (que quede en trocitos, sin triturar). Lima y sal. A un cuenco.",
+            "Guacamole (TM31, sin lavar el vaso): la cebolla morada y el tomate 3 s / vel 4; añadir la carne de los aguacates, la lima y la sal 4 s / vel 4 con ayuda de la espátula (mejor con trozos). A un cuenco con el hueso dentro para que no se oscurezca.",
+            "Salsa de yogur: mezclar el yogur, la lima y la sal.",
+            "Horno 220° con ventilador, en 2 bandejas con papel, 15-18 min, removiendo a la mitad, hasta que el pollo esté hecho y los pimientos tostados en los bordes.",
+            "Tortillas: calentarlas en una sartén en la vitro 20 s por cada lado (o envueltas en un paño, 1 min en el microondas) y meterlas en un paño para que no se enfríen.",
+            "Todo al centro de la mesa: pollo con verduras, guacamole, pico de gallo, yogur, lechuga y queso."
           ],
-          "truco": "Para los niños, el pollo fuera del palillo y la crema en taza para «beber». Si sobra crema, se congela muy bien."
+          "truco": "Los niños montan las suyas con pollo, queso y lechuga; el guacamole les suele encantar. Sin picante en ninguna salsa."
         },
         {
           "finde": 1,
@@ -706,11 +712,17 @@
         {
           "seccion": "🎉 Fin de semana (9 personas): comprar",
           "items": [
-            "Calabacines 4 (~1,2 kg) · crema del sábado",
-            "Pimiento rojo 1 · brochetas",
-            "Palillos de brocheta · brochetas",
-            "Quesitos (opcional) · crema",
-            "Lechugas 2 y tomates 4 · ensalada del sábado",
+            "Pimientos: 2 rojos, 1 verde y 1 amarillo · fajitas",
+            "Tortillas de trigo 18-20 (2-3 paquetes) · fajitas",
+            "Aguacates maduros 3 · guacamole",
+            "Limas 3 · fajitas y salsas",
+            "Cebolla morada 1 · guacamole y pico de gallo",
+            "Tomates 4 · guacamole y pico de gallo",
+            "Yogures griegos naturales 2 · salsa de yogur",
+            "Queso rallado 150 g (opcional) · fajitas",
+            "Cilantro fresco (opcional) · salsas",
+            "Comino molido y ajo en polvo (si no tenéis) · fajitas",
+            "Lechuga 1 · fajitas",
             "Aceitunas 2 botes · ensalada y aperitivo",
             "Patatas fritas de bolsa 2 · aperitivo",
             "Tomates pera muy maduros 1 kg · salmorejo",
@@ -720,13 +732,13 @@
             "Kétchup · salsa rosa",
             "Vinagre de vino blanco 1 botella · boquerones",
             "Perejil 1 manojo · boquerones",
-            "Limones 6 · brochetas, salsa rosa y paella",
+            "Limones 4 · salsa rosa y paella",
             "Arroz bomba 1 kg (usas 800 g) · paella",
             "Judía verde plana 300 g · paella",
             "Garrofón cocido 1 bote (opcional) · paella",
             "Pimiento rojo 1 · paella",
             "Tomates maduros 2 · paella",
-            "Puerros 4 · caldo (2) y crema del sábado (2)",
+            "Puerros 2 · caldo",
             "Azafrán o colorante alimentario · paella",
             "Nata para montar 35% 200 ml · tiramisú",
             "Cacao soluble (si no tenéis) · tiramisú de los niños"
@@ -737,15 +749,14 @@
           "items": [
             "Alitas ~1,2 kg · caldo de la paella (pasar a la nevera el viernes)",
             "Contramuslos ~1,3 kg · paella (pasar a la nevera el viernes)",
-            "Pechuga ~1 kg · brochetas del sábado (pasar a la nevera el viernes)",
+            "Pechuga ~1 kg · fajitas del sábado (pasar a la nevera el viernes)",
             "Langostinos cocidos 1 kg · aperitivo (pasar a la nevera el viernes)",
             "Boquerones ~500 g · aperitivo (pasar a la nevera el viernes)",
             "Mascarpone, bizcochos de soletilla, café, cacao y amaretto · tiramisú",
             "Huevos 7 (4 yemas tiramisú, 1 salsa rosa, 2 duros)",
             "Zanahorias 2 · caldo",
-            "Cebolla 1 · brochetas",
-            "Azúcar, ajos, laurel, pimentón, aceite de oliva",
-            "Patatas pequeñas 2 · crema"
+            "Cebollas 2 · fajitas",
+            "Azúcar, ajos, laurel, pimentón, aceite de oliva"
           ]
         },
         {
