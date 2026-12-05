@@ -519,7 +519,7 @@
           ],
           "pasos": [
             "VIERNES por la noche: pasar del congelador a la nevera ~1,2 kg de alitas (caldo), ~1,3 kg de contramuslos (paella), ~1 kg de pechuga (fajitas del sábado), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
-            "SÁBADO por la mañana: compra. Boquerones: limpiar, blanquear en agua con hielo 1-2 h y marinar en vinagre 4-6 h (receta en «Especiales»); por la noche, escurrir y aliñar.",
+            "SÁBADO por la mañana: compra. Boquerones: limpiar, blanquear en agua con hielo 1-2 h y marinar en vinagre (4-6 h con el de vino, 6-8 h con el de manzana) (receta en «Especiales»); por la noche, escurrir y aliñar.",
             "SÁBADO al mediodía: caldo de pollo para la paella en la TM31 (2 tandas, receta en la paella). Guardarlo en la nevera.",
             "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Fajitas: por la mañana, el pollo con verduras y especias en la bandeja; 45 min antes de cenar, las salsas y el horno.",
             "DOMINGO por la mañana: salmorejo (2 h de nevera), huevos duros, salsa rosa y pelar los langostinos.",
@@ -567,7 +567,7 @@
           "ingredientes": [
             "Salmorejo: 1 kg tomates pera muy maduros, 100 g pan del día anterior, 1 diente de ajo pequeño, 100 g aceite de oliva virgen extra, 1 cdta vinagre, sal",
             "Para encima: 2 huevos duros (de casa) y 100 g taquitos de jamón serrano",
-            "Boquerones en vinagre: ~500 g (de casa, receta en «Especiales»), preparados el sábado",
+            "Boquerones en vinagre: ~500 g (de casa, receta en «Especiales», con vinagre de manzana o de vino blanco), preparados el sábado",
             "Langostinos cocidos: 1 kg (de casa), descongelados en la nevera desde el viernes",
             "Salsa rosa: 1 huevo (de casa), 250 g aceite de girasol, zumo de ½ limón, sal, 3 cdas kétchup",
             "Patatas fritas de bolsa y aceitunas"
@@ -730,7 +730,6 @@
             "Jamón serrano en taquitos 100 g · salmorejo",
             "Aceite de girasol 1 botella · salsa rosa",
             "Kétchup · salsa rosa",
-            "Vinagre de vino blanco 1 botella · boquerones",
             "Perejil 1 manojo · boquerones",
             "Limones 4 · salsa rosa y paella",
             "Arroz bomba 1 kg (usas 800 g) · paella",
@@ -756,7 +755,8 @@
             "Huevos 7 (4 yemas tiramisú, 1 salsa rosa, 2 duros)",
             "Zanahorias 2 · caldo",
             "Cebollas 2 · fajitas",
-            "Azúcar, ajos, laurel, pimentón, aceite de oliva"
+            "Azúcar, ajos, laurel, pimentón, aceite de oliva",
+            "Vinagre de manzana (el de Mercadona) · boquerones: ~375 ml + 75 ml de agua, 6-8 h. Si preferís el de vino blanco, 1 botella: 300 ml + 150 ml de agua, 4-6 h"
           ]
         },
         {
@@ -772,20 +772,20 @@
       "etiqueta": "⭐ Boquerones en vinagre",
       "plato": "Boquerones en vinagre caseros",
       "proteina": "Pescado azul",
-      "tiempo": "30 min de limpieza · 1-2 h de blanqueo en hielo · 5 días de congelación · 4-6 h de marinado",
-      "porque": "Aperitivo o cena fría clásica. IMPORTANTE: el boquerón crudo tiene que estar congelado al menos 5 días a −18 °C o menos antes de marinarlo, para eliminar el anisakis. Si se congeló el sábado 28, estará listo para marinar a partir del jueves 3.",
+      "tiempo": "30 min de limpieza · 1-2 h de blanqueo en hielo · 5 días de congelación · 4-6 h de marinado (vino) o 6-8 h (manzana)",
+      "porque": "Aperitivo o cena fría clásica. IMPORTANTE: el boquerón crudo tiene que estar congelado al menos 5 días a −18 °C o menos antes de marinarlo, para eliminar el anisakis. Si se congeló el sábado 28, estará listo para marinar a partir del jueves 3. Se pueden hacer con vinagre de vino blanco (más clásico y ácido) o de manzana (más suave y afrutado, gusta más a quien no le va mucho el vinagre).",
       "ingredientes": [
         "~500 g boquerones (los de casa, congelados)",
         "Hielo abundante y un puñado de sal (para blanquear)",
-        "Vinagre de vino blanco: unos 300 ml",
-        "150 ml agua y 1 cdta de sal",
+        "Opción A · vinagre de vino blanco (6 % de acidez): 300 ml de vinagre + 150 ml de agua + 1 cdta de sal",
+        "Opción B · vinagre de manzana (5 % de acidez): 375 ml de vinagre + 75 ml de agua + 1 cdta de sal (si la etiqueta dice menos del 5 %, 450 ml de vinagre y nada de agua)",
         "Para aliñar: aceite de oliva virgen extra, 2-3 dientes de ajo y perejil fresco"
       ],
       "pasos": [
         "Limpieza (mejor medio descongelados): quitar la cabeza tirando hacia abajo para que salga la tripa, abrir en lomos con el dedo y quitar la espina central.",
         "Blanqueo (imprescindible): meter los lomos en un bol con agua muy fría, mucho hielo y un puñado de sal, en la nevera, entre 1 y 2 horas. Cambiar el agua y el hielo cada vez que se tiña de rojo, hasta que suelten toda la sangre y la carne quede blanca. Escurrir bien.",
         "Si no estaban congelados, congélalos ahora ya limpios, extendidos y en un táper, al menos 5 días. Después, descongélalos en la nevera.",
-        "Marinado: colocar los lomos en un recipiente de cristal, piel hacia abajo, y cubrir con el vinagre, el agua y la sal. Nevera 4-6 h, hasta que estén blancos (no más de 10 h o se ponen duros).",
+        "Marinado: colocar los lomos en un recipiente de cristal, piel hacia abajo, y cubrirlos bien con la mezcla elegida. Nevera hasta que estén blancos por dentro: con vinagre de vino, 4-6 h; con vinagre de manzana, 6-8 h (es más suave y tarda algo más). No pasar de 10-12 h o se ponen duros. Para saber si están, abrir uno: debe estar blanco hasta el centro.",
         "Escurrir bien y colocarlos en una fuente.",
         "TM31: ajo y perejil 4 s / vel 7. Repartir por encima y cubrir con aceite. Reposar 1 h en la nevera.",
         "Se conservan 3-4 días en la nevera, siempre cubiertos de aceite."
