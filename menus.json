@@ -523,7 +523,7 @@
             "SÁBADO al mediodía: caldo de pollo para la paella en la TM31 (2 tandas, receta en la paella). Guardarlo en la nevera.",
             "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Fajitas: por la mañana, el pollo con verduras y especias en la bandeja; 45 min antes de cenar, las salsas y el horno.",
             "DOMINGO por la mañana: salmorejo (2 h de nevera), huevos duros, salsa rosa y pelar los langostinos.",
-            "DOMINGO 1 h antes de comer: paellas (20 min de sofrito + 18 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
+            "DOMINGO 1 h antes de comer: paellas (20 min de sofrito + 16-17 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
           ],
           "truco": "Los niños pueden decorar sus pizzas el sábado y espolvorear el cacao del tiramisú."
         },
@@ -588,10 +588,10 @@
           "plato": "Paella de pollo y verduras para 9 (2 paelleras en la vitro)",
           "proteina": "Pollo",
           "tiempo": "40 min activos · 1 h (más el caldo del sábado)",
-          "porque": "Paella de pollo y verduras, la que gusta a todos, con los contramuslos de casa y un caldo casero de alitas hecho en la TM31. Para 9 personas, en 2 paelleras de 34-36 cm en 2 fuegos de la vitro (si tenéis paellero de gas, una sola de 55 cm con el doble de todo).",
+          "porque": "Paella de pollo y verduras, la que gusta a todos, con los contramuslos de casa y un caldo casero de alitas hecho en la TM31 y arroz Sendra, el valenciano de toda la vida: absorbe muy bien el sabor, pero chupa algo menos de caldo que el bomba y se pasa antes, así que hay que vigilar el tiempo. Para 9 personas, en 2 paelleras de 34-36 cm en 2 fuegos de la vitro (si tenéis paellero de gas, una sola de 55 cm con el doble de todo).",
           "ingredientes": [
             "Caldo (el sábado, 2 tandas en la TM31; cada tanda): ~600 g alitas (de casa), 1 puerro, 1 zanahoria, 1 hoja de laurel, 1.200 g agua, sal. Salen ~2,2 l en total.",
-            "Para CADA paellera (x2): 400 g arroz bomba, 1,1 l caldo caliente, ~650 g contramuslos (de casa) troceados, 150 g judía verde plana, 100 g garrofón cocido (opcional), ½ pimiento rojo en tiras, 1 tomate maduro rallado, 2 dientes de ajo, 1 cdta pimentón dulce, unas hebras de azafrán o 1 sobre de colorante, 60 g aceite de oliva, sal",
+            "Para CADA paellera (x2): 400 g arroz Sendra, 1 l caldo caliente (+100 ml más a mano por si hace falta), ~650 g contramuslos (de casa) troceados, 150 g judía verde plana, 100 g garrofón cocido (opcional), ½ pimiento rojo en tiras, 1 tomate maduro rallado, 2 dientes de ajo, 1 cdta pimentón dulce, unas hebras de azafrán o 1 sobre de colorante, 60 g aceite de oliva, sal",
             "Limones para servir"
           ],
           "pasos": [
@@ -601,10 +601,10 @@
             "En cada paellera, fuego 7-8: el aceite y el pollo salado, 10-12 min hasta que esté bien dorado. Añadir la judía, el garrofón y el pimiento, 5 min.",
             "Añadir el tomate rallado con ajo, 3 min. Apartar del fuego, añadir el pimentón (que no se queme) y enseguida el caldo. Hervir 5 min y probar de sal.",
             "Echar el arroz repartido por toda la paellera y moverlo una sola vez para extenderlo. A partir de aquí NO se remueve.",
-            "Fuego fuerte (8-9) 8 min, después medio (5-6) 9-10 min. Si un fuego calienta menos, cambiar las paelleras de fuego a mitad. El último minuto a fuego fuerte para el socarrat (se oye crepitar).",
+            "Fuego fuerte (8-9) 7 min, después medio (5-6) 9 min: el Sendra está en unos 16-17 min, algo menos que el bomba. A los 14 min, probar un grano: si queda duro y ya no hay caldo, echar un poco del caldo de reserva por los bordes. Si un fuego calienta menos, cambiar las paelleras de fuego a mitad. El último minuto a fuego fuerte para el socarrat (se oye crepitar).",
             "Apagar, tapar con un paño limpio y reposar 5 min. Servir con limón."
           ],
-          "truco": "Para los niños, la parte del centro, que queda más melosa, y el pollo sin hueso. La receta vale con 1 l de caldo de brick por paellera si el sábado no da tiempo a hacer el caldo."
+          "truco": "Para los niños, la parte del centro, que queda más melosa, y el pollo sin hueso. La receta vale con 1 l de caldo de brick por paellera (también con el Sendra) si el sábado no da tiempo a hacer el caldo."
         },
         {
           "finde": 1,
@@ -732,7 +732,7 @@
             "Kétchup · salsa rosa",
             "Perejil 1 manojo · boquerones",
             "Limones 4 · salsa rosa y paella",
-            "Arroz bomba 1 kg (usas 800 g) · paella",
+            "Arroz Sendra 1 kg (usas 800 g) · paella",
             "Judía verde plana 300 g · paella",
             "Garrofón cocido 1 bote (opcional) · paella",
             "Pimiento rojo 1 · paella",
@@ -805,26 +805,27 @@
       "etiqueta": "⭐ Salmón marinado en sal y azúcar (gravlax)",
       "plato": "Salmón marinado en sal y azúcar",
       "proteina": "Pescado azul",
-      "tiempo": "10 min · 36-48 h de marinado en la nevera",
-      "porque": "Aperitivo o cena fría elegante, sin cocinar, con una parte del salmón. IMPORTANTE: igual que el boquerón, el salmón tiene que haber estado congelado al menos 5 días a −18 °C o menos (o comprarlo ya ultracongelado); después se descongela en la nevera.",
+      "tiempo": "15 min · 48 h de marinado en la nevera",
+      "porque": "Aperitivo o cena fría elegante, sin cocinar, con la pieza de salmón de casa (900 g). Salen unas 10-12 raciones de aperitivo. IMPORTANTE: igual que el boquerón, el salmón tiene que haber estado congelado al menos 5 días a −18 °C o menos (o comprarlo ya ultracongelado); después se descongela en la nevera.",
       "ingredientes": [
-        "~500 g lomo de salmón con piel, sin espinas (una parte del de casa, congelado)",
-        "100 g sal gruesa",
-        "100 g azúcar",
-        "1 cdta pimienta negra en grano",
-        "1 manojo de eneldo fresco (o 2 cdas de eneldo seco)",
-        "Ralladura de 1 limón (opcional)",
-        "Salsa: 2 cdas mostaza, 1 cda miel, 1 cda vinagre, 4 cdas aceite, eneldo"
+        "900 g de salmón con piel, sin espinas (la pieza de casa, descongelada en la nevera)",
+        "150 g sal gruesa",
+        "150 g azúcar",
+        "1½ cdtas pimienta negra en grano",
+        "1 manojo grande de eneldo fresco (o 3 cdas de eneldo seco)",
+        "Ralladura de 1-2 limones (opcional)",
+        "Salsa: 3 cdas mostaza, 1½ cdas miel, 1½ cdas vinagre, 6 cdas aceite, eneldo"
       ],
       "pasos": [
+        "Si la pieza es un lomo largo, cortarlo por la mitad a lo ancho: quedan 2 trozos de ~450 g que se marinan mejor.",
         "TM31: pimienta 5 s / vel 7; añadir la sal, el azúcar y la ralladura 3 s / vel 4 (sin pulverizar). Picar el eneldo aparte 3 s / vel 7.",
-        "Film transparente en una fuente: la mitad de la mezcla, el eneldo, el salmón con la piel hacia abajo y el resto de la mezcla por encima, cubriéndolo bien.",
-        "Envolver apretado en el film, poner un peso encima (un táper con algo) y dejarlo en la nevera 36 h si el lomo es fino o 48 h si es grueso, dándole la vuelta cada 12 h. Soltará líquido: es normal, tíralo.",
+        "Film transparente en una fuente: un tercio de la mezcla, la mitad del eneldo y un trozo con la piel hacia abajo. Cubrir la carne con otro tercio de la mezcla y el resto del eneldo, y poner encima el otro trozo con la piel hacia arriba (carne contra carne). El último tercio por fuera, sobre todo en las partes más gruesas.",
+        "Envolver apretado en el film, poner un peso encima (un táper con algo) y dejarlo en la nevera 48 h, dándole la vuelta cada 12 h. Si los trozos son finos (menos de 2 cm), con 36 h basta. Soltará bastante líquido: es normal, tíralo.",
         "Lavarlo con agua fría, secarlo muy bien con papel y, si quieres, cubrirlo con más eneldo picado.",
         "Cortarlo en láminas muy finas, en diagonal y sin la piel. Salsa: batir todo junto.",
-        "Se conserva 4-5 días en la nevera, bien envuelto. También se puede congelar en porciones."
+        "Se conserva 4-5 días en la nevera, bien envuelto. Lo que no vayáis a comer, congelado en porciones ya cortadas."
       ],
-      "truco": "Para preparar el miércoles por la noche y comerlo el viernes o el sábado. Para los niños, en tostas con queso crema."
+      "truco": "Con 900 g hay para un aperitivo grande y para varias tostas. Para los niños, en tostas con queso crema."
     },
     {
       "etiqueta": "⭐ Caldo de pescado (fumet)",
