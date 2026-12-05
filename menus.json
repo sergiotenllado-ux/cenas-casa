@@ -761,7 +761,9 @@
         },
         {
           "seccion": "🧻 Otros",
-          "items": []
+          "items": [
+            "Cerveza"
+          ]
         }
       ],
       "revisa": "Aceite de oliva virgen extra (~300 ml), sal, azúcar, pimienta, laurel, vino tinto (opcional), caldo de pollo o agua, papel de horno."
