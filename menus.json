@@ -518,12 +518,12 @@
             "Ver la lista de la compra: sección «🎉 Fin de semana»"
           ],
           "pasos": [
-            "VIERNES por la noche: pasar del congelador a la nevera ~1,2 kg de alitas (caldo), ~1,3 kg de contramuslos (paella), ~1 kg de pechuga (fajitas del sábado), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
+            "VIERNES por la noche: pasar del congelador a la nevera ~1,3 kg de contramuslos (paella), ~1 kg de pechuga (fajitas del sábado), el kilo de langostinos y ~500 g de boquerones (aperitivo).",
             "SÁBADO por la mañana: compra. Boquerones: limpiar, blanquear en agua con hielo 1-2 h y marinar en vinagre (4-6 h con el de vino, 6-8 h con el de manzana) (receta en «Especiales»); por la noche, escurrir y aliñar.",
-            "SÁBADO al mediodía: caldo de pollo para la paella en la TM31 (2 tandas, receta en la paella). Guardarlo en la nevera.",
+            "SÁBADO: comprar 3 bricks de caldo de pollo (1 l) y comprobar que la bombona de butano tiene gas.",
             "SÁBADO por la tarde: tiramisú (necesita mínimo 6 h de nevera; mejor de un día para otro). Fajitas: por la mañana, el pollo con verduras y especias en la bandeja; 45 min antes de cenar, las salsas y el horno.",
             "DOMINGO por la mañana: salmorejo (2 h de nevera), huevos duros, salsa rosa y pelar los langostinos.",
-            "DOMINGO 1 h antes de comer: paellas (20 min de sofrito + 16-17 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
+            "DOMINGO 1 h antes de comer: paella en el paellero de butano (20 min de sofrito + 5 min de hervir el caldo + 16-17 min de arroz + 5 min de reposo). Mientras se hacen, el aperitivo."
           ],
           "truco": "Los niños pueden decorar sus pizzas el sábado y espolvorear el cacao del tiramisú."
         },
@@ -585,26 +585,39 @@
           "finde": 1,
           "fecha": "2026-12-06",
           "etiqueta": "Comida · paella",
-          "plato": "Paella de pollo y verduras para 9 (2 paelleras en la vitro)",
+          "plato": "Paella de pollo y verduras para 9 (una paellera en el paellero de butano)",
           "proteina": "Pollo",
-          "tiempo": "40 min activos · 1 h (más el caldo del sábado)",
-          "porque": "Paella de pollo y verduras, la que gusta a todos, con los contramuslos de casa y un caldo casero de alitas hecho en la TM31 y arroz Sendra, el valenciano de toda la vida: absorbe muy bien el sabor, pero chupa algo menos de caldo que el bomba y se pasa antes, así que hay que vigilar el tiempo. Para 9 personas, en 2 paelleras de 34-36 cm en 2 fuegos de la vitro (si tenéis paellero de gas, una sola de 55 cm con el doble de todo).",
+          "tiempo": "15 min de preparación · 50 min en el fuego · 5 min de reposo",
+          "porque": "Paella de pollo y verduras, la que gusta a todos, en una sola tirada para 9 en la calle, con el rosco de butano. Lleva los contramuslos de casa, caldo de pollo de brick y arroz Sendra: absorbe muy bien el sabor, pero se pasa antes que el bomba, así que hay que vigilar el tiempo. Paellera de 55 cm (si la tuya es de 50, con 700 g de arroz y 2,1 l de caldo).",
           "ingredientes": [
-            "Caldo (el sábado, 2 tandas en la TM31; cada tanda): ~600 g alitas (de casa), 1 puerro, 1 zanahoria, 1 hoja de laurel, 1.200 g agua, sal. Salen ~2,2 l en total.",
-            "Para CADA paellera (x2): 400 g arroz Sendra, 1 l caldo caliente (+100 ml más a mano por si hace falta), ~650 g contramuslos (de casa) troceados, 150 g judía verde plana, 100 g garrofón cocido (opcional), ½ pimiento rojo en tiras, 1 tomate maduro rallado, 2 dientes de ajo, 1 cdta pimentón dulce, unas hebras de azafrán o 1 sobre de colorante, 60 g aceite de oliva, sal",
-            "Limones para servir"
+            "800 g de arroz Sendra",
+            "2,4 l de caldo de pollo de brick + 300 ml de reserva (3 bricks de 1 l)",
+            "~1,3 kg de contramuslos de pollo (de casa), en trozos medianos",
+            "300 g de judía verde plana (ferraúra), en trozos",
+            "200 g de garrofón cocido (opcional)",
+            "1 pimiento rojo en tiras",
+            "2 tomates maduros y 4 dientes de ajo",
+            "2 cdtas de pimentón dulce",
+            "Unas hebras de azafrán o 2 sobres de colorante",
+            "120 ml de aceite de oliva y sal (el caldo de brick ya lleva sal: probar antes de añadir)",
+            "Una ramita de romero (opcional) y limones para servir",
+            "Bombona de butano con gas, rosco y paravientos (o colocar el paellero pegado a una pared)"
           ],
           "pasos": [
-            "CALDO (sábado): alitas, puerro y zanahoria troceados, laurel, sal y el agua en la TM31 (sin pasar de 1,5 l en total): 40 min / 100° / giro izquierda / vel cuchara. Colar y repetir la segunda tanda. Guardar en la nevera.",
-            "Domingo: calentar el caldo en una olla con el azafrán. Debe quedar algo salado, porque el arroz lo absorbe.",
-            "TM31: tomates y ajos 5 s / vel 5 (rallado). Reservar.",
-            "En cada paellera, fuego 7-8: el aceite y el pollo salado, 10-12 min hasta que esté bien dorado. Añadir la judía, el garrofón y el pimiento, 5 min.",
-            "Añadir el tomate rallado con ajo, 3 min. Apartar del fuego, añadir el pimentón (que no se queme) y enseguida el caldo. Hervir 5 min y probar de sal.",
-            "Echar el arroz repartido por toda la paellera y moverlo una sola vez para extenderlo. A partir de aquí NO se remueve.",
-            "Fuego fuerte (8-9) 7 min, después medio (5-6) 9 min: el Sendra está en unos 16-17 min, algo menos que el bomba. A los 14 min, probar un grano: si queda duro y ya no hay caldo, echar un poco del caldo de reserva por los bordes. Si un fuego calienta menos, cambiar las paelleras de fuego a mitad. El último minuto a fuego fuerte para el socarrat (se oye crepitar).",
-            "Apagar, tapar con un paño limpio y reposar 5 min. Servir con limón."
+            "Antes de empezar: el paellero en un sitio sin corriente y bien nivelado (si la paellera está torcida, el arroz se queda seco por un lado y caldoso por otro). Comprobar que la bombona tiene gas y que la goma no está agrietada.",
+            "Cocina: calentar el caldo con el azafrán en una olla en la vitro, sin que hierva fuerte. Llevarlo caliente cuando toque.",
+            "TM31: tomates en cuartos y ajos 5 s / vel 5 (rallado). Reservar.",
+            "Paellero con todos los aros encendidos a fuego medio-alto: el aceite y un poco de sal. Cuando esté caliente, el pollo salado repartido por toda la paellera. Dorarlo 12-15 min, dándole vueltas, hasta que esté bien tostado (de eso depende el sabor).",
+            "Añadir la judía, el garrofón y el pimiento: 5 min, removiendo.",
+            "Apartar todo a los bordes y poner el tomate con ajo en el centro: 3-4 min. Bajar el fuego, añadir el pimentón, remover 10 s (que no se queme) y echar enseguida los 2,4 l de caldo caliente. El nivel debe llegar a los remaches de las asas.",
+            "Fuego fuerte, hervir 5 min. Probar: debe quedar algo salado, porque el arroz absorbe la sal. Con caldo de brick normalmente no hace falta añadir.",
+            "Echar el arroz en forma de cruz, repartirlo por toda la paellera con la espumadera y no volver a removerlo. Poner la ramita de romero si se usa.",
+            "Todos los aros al máximo 8 min: tiene que hervir en toda la paellera, también en los bordes. Si un lado hierve menos (por el viento), girar la paellera un cuarto de vuelta.",
+            "Bajar a fuego medio (o apagar el aro exterior si el rosco lo permite) otros 8 min. El Sendra está en unos 16-17 min. A los 14 min probar un grano: si queda duro y ya no hay caldo, echar un poco de la reserva solo por las zonas secas.",
+            "El último minuto, fuego fuerte para el socarrat: se oye crepitar y huele a tostado (no a quemado). Retirar la ramita de romero.",
+            "Apagar, tapar con un paño limpio (o papel de periódico) y dejar reposar 5 min. Servir con limón."
           ],
-          "truco": "Para los niños, la parte del centro, que queda más melosa, y el pollo sin hueso. La receta vale con 1 l de caldo de brick por paellera (también con el Sendra) si el sábado no da tiempo a hacer el caldo."
+          "truco": "Para los niños, la parte del centro, que queda más melosa, y el pollo sin hueso. Si sopla viento, el arroz tarda más: guíate por el grano, no por el reloj."
         },
         {
           "finde": 1,
@@ -737,23 +750,21 @@
             "Garrofón cocido 1 bote (opcional) · paella",
             "Pimiento rojo 1 · paella",
             "Tomates maduros 2 · paella",
-            "Puerros 2 · caldo",
             "Azafrán o colorante alimentario · paella",
             "Nata para montar 35% 200 ml · tiramisú",
-            "Cacao soluble (si no tenéis) · tiramisú de los niños"
+            "Cacao soluble (si no tenéis) · tiramisú de los niños",
+            "Caldo de pollo de brick 3 × 1 l · paella"
           ]
         },
         {
           "seccion": "🎉 Fin de semana: ya lo tienes en casa",
           "items": [
-            "Alitas ~1,2 kg · caldo de la paella (pasar a la nevera el viernes)",
             "Contramuslos ~1,3 kg · paella (pasar a la nevera el viernes)",
             "Pechuga ~1 kg · fajitas del sábado (pasar a la nevera el viernes)",
             "Langostinos cocidos 1 kg · aperitivo (pasar a la nevera el viernes)",
             "Boquerones ~500 g · aperitivo (pasar a la nevera el viernes)",
             "Mascarpone, bizcochos de soletilla, café, cacao y amaretto · tiramisú",
             "Huevos 7 (4 yemas tiramisú, 1 salsa rosa, 2 duros)",
-            "Zanahorias 2 · caldo",
             "Cebollas 2 · fajitas",
             "Azúcar, ajos, laurel, pimentón, aceite de oliva",
             "Vinagre de manzana (el de Mercadona) · boquerones: ~375 ml + 75 ml de agua, 6-8 h. Si preferís el de vino blanco, 1 botella: 300 ml + 150 ml de agua, 4-6 h"
@@ -773,7 +784,7 @@
           ]
         }
       ],
-      "revisa": "Aceite de oliva virgen extra (~300 ml), sal, azúcar, pimienta, laurel, vino tinto (opcional), caldo de pollo o agua, papel de horno."
+      "revisa": "Aceite de oliva virgen extra (~300 ml), sal, azúcar, pimienta, laurel, vino tinto (opcional), caldo de pollo o agua, papel de horno, bombona de butano con gas para el paellero."
     }
   ],
   "preparaciones": [
