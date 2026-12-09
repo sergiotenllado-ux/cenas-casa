@@ -785,6 +785,125 @@
         }
       ],
       "revisa": "Aceite de oliva virgen extra (~300 ml), sal, azúcar, pimienta, laurel, vino tinto (opcional), caldo de pollo o agua, papel de horno, bombona de butano con gas para el paellero."
+    },
+    {
+      "lunes": "2026-12-07",
+      "titulo": "Semana del 7 al 13 de diciembre",
+      "balance": "3 cenas (miércoles, jueves y domingo; lunes y martes ya pasados, viernes y sábado sin menú) · 1 pescado blanco (lubina de casa) · 1 pollo · 1 huevo · verdura en todas · 2 horno (X, D) · 2 freidora de aire (X, J) · sin pasta ni arroz · 0 fritos",
+      "postre": "Fruta de temporada (mandarina, naranja, kiwi, manzana) o yogur natural",
+      "dias": [
+        {
+          "fecha": "2026-12-09",
+          "plato": "Lubina al horno con refrito de ajo y limón + patatas, cebolla y pimiento en freidora",
+          "proteina": "Pescado blanco",
+          "tiempo": "15 min activos · 40 min total",
+          "porque": "Pescado blanco magro de casa, hecho al horno sin apenas grasa, con una guarnición de patata y verdura en la freidora: plato completo y ligero.",
+          "ingredientes": [
+            "~1,3 kg de lubina de casa (2 grandes o 3 medianas, limpias), descongelada",
+            "800 g de patatas (de casa)",
+            "1 cebolla (de casa) y 1 pimiento verde",
+            "Refrito: 4 dientes de ajo, 60 g de aceite de oliva, zumo de ½ limón (o 1 cda de vinagre), un puñado de perejil",
+            "Aceite, sal y ½ limón para servir"
+          ],
+          "pasos": [
+            "Descongelar: lo ideal, desde la mañana en la nevera. Si siguen congeladas, en una bolsa cerrada dentro de agua fría 1-2 h, cambiando el agua cada 30 min.",
+            "Freidora: patatas en rodajas finas (½ cm) o en gajos pequeños, con la cebolla y el pimiento en tiras, 1 cda de aceite y sal. 180° · 20-22 min, sacudiendo la cesta 2 veces. Si no caben holgadas, en 2 tandas.",
+            "Horno a 200° (calor arriba y abajo). Secar las lubinas, salarlas por dentro y por fuera y ponerlas en una bandeja con papel y un hilo de aceite.",
+            "Horno: lubinas enteras de 500-700 g, 18-22 min; si están abiertas a la espalda o en lomos, 12-15 min. Están cuando la carne se separa fácil de la espina.",
+            "Refrito (TM31): perejil 3 s / vel 7 y reservar. Ajo 3 s / vel 5, bajar lo de las paredes, añadir el aceite y 4 min / Varoma / vel 1 sin cubilete, hasta que el ajo esté dorado. Añadir el limón y el perejil 3 s / vel 2.",
+            "Sacar las lubinas, regarlas con el refrito y servir con las patatas y el ½ limón."
+          ],
+          "truco": "Al pequeño, sírvele lomos sin espina ya separados (con la lubina al horno salen muy fácil) y moja sus patatas en el jugo del refrito. Al de 9 se le puede enseñar a quitar la espina él solo."
+        },
+        {
+          "fecha": "2026-12-10",
+          "plato": "Alitas de pollo al limón en freidora + ensalada de col y zanahoria con salsa de yogur",
+          "proteina": "Pollo",
+          "tiempo": "15 min activos · 45 min total (más el marinado)",
+          "porque": "Las alitas de casa crujientes sin freír, con una ensalada fresca de col y zanahoria que hace la TM31 en segundos: verdura cruda, vitamina C y un plato que se come con las manos.",
+          "ingredientes": [
+            "~1,2 kg de alitas de pollo (de casa), descongeladas en la nevera desde el miércoles por la noche",
+            "Marinado: 2 dientes de ajo, zumo de 1 limón, 1 cda de miel, 1 cdta de pimentón dulce, 1 cdta de orégano, 2 cdas de aceite, sal",
+            "Ensalada: 300 g de col (¼ de repollo), 2 zanahorias (de casa), ¼ de cebolla",
+            "Salsa: 1 yogur griego, 1 cda de mayonesa, zumo de ½ limón, sal",
+            "Pan integral"
+          ],
+          "pasos": [
+            "Marinado (TM31): ajo 3 s / vel 7. Añadir el limón, la miel, el pimentón, el orégano, el aceite y la sal 5 s / vel 3. Mezclarlo con las alitas en un bol y dejar al menos 30 min en la nevera (o desde la mañana).",
+            "Freidora: alitas en una sola capa, sin amontonar, en 2 tandas de ~600 g. 180° · 22-25 min, girándolas a la mitad; los últimos 3 min a 200° para que queden crujientes. La primera tanda se mantiene caliente en el horno a 80°.",
+            "Ensalada (TM31, mientras se hacen las alitas): cebolla 3 s / vel 5. Añadir la col y las zanahorias en trozos 4 s / vel 4 (que quede picada, no triturada). A un bol.",
+            "Salsa: mezclar el yogur, la mayonesa, el limón y la sal y aliñar la ensalada justo antes de servir."
+          ],
+          "truco": "Para el pequeño, separar la alita en dos (la parte del muslito es más fácil) y ponerle la salsa de yogur aparte para mojar."
+        },
+        {
+          "fecha": "2026-12-13",
+          "plato": "Frittata al horno de patata, champiñones, espinacas y queso + ensalada de tomate",
+          "proteina": "Huevo",
+          "tiempo": "15 min activos · 40 min total",
+          "porque": "Cena de domingo ligera y sin estar pendiente de la sartén: huevo con mucha verdura (champiñones y espinacas) y algo de patata, todo en el horno. Se corta en porciones como una pizza.",
+          "ingredientes": [
+            "8 huevos",
+            "400 g de patatas (de casa) en dados pequeños",
+            "250 g de champiñones laminados",
+            "150 g de espinacas frescas (o 4 bolas ultracongeladas, bien escurridas)",
+            "½ cebolla (de casa)",
+            "50 g de parmesano (de casa) o queso rallado",
+            "100 ml de leche, aceite, sal",
+            "Ensalada: 3 tomates, lechuga, aceite y sal"
+          ],
+          "pasos": [
+            "Horno a 200°. Patata en dados con 1 cda de aceite y sal en una fuente de horno (unos 25×20 cm) con papel: 15 min, removiendo a la mitad.",
+            "TM31: cebolla 3 s / vel 5. Añadir 20 g de aceite: 4 min / Varoma / vel 1 sin cubilete. Añadir los champiñones: 6 min / Varoma / giro izquierda / vel cuchara. Añadir las espinacas: 2 min / Varoma / giro izquierda / vel cuchara. Pasar a un bol (si suelta mucho líquido, escurrir).",
+            "TM31 (sin lavar el vaso): los huevos, la leche, el queso y la sal 10 s / vel 3.",
+            "Sacar la fuente, repartir las verduras sobre la patata y echar el huevo por encima. Bajar el horno a 180° y hornear 18-20 min, hasta que esté cuajada en el centro (al pinchar con un palillo sale limpio). Los últimos 2 min con grill si se quiere dorada.",
+            "Reposar 5 min, cortar en porciones y servir con la ensalada."
+          ],
+          "truco": "Si a alguno no le gustan las espinacas, se pican más finas (2 s / vel 5 antes de añadirlas) y casi no se ven. Lo que sobre, frío, va bien para el táper del lunes."
+        }
+      ],
+      "compra": [
+        {
+          "seccion": "🥬 Frutería",
+          "items": [
+            "Pimiento verde 1 · miércoles",
+            "Perejil fresco 1 manojo · miércoles",
+            "Repollo pequeño (o ½) · jueves (usas ~300 g)",
+            "Champiñones laminados 1 bandeja de 250 g · domingo",
+            "Espinacas frescas 1 bolsa de 150-200 g · domingo",
+            "Tomates 3 y lechuga 1 · domingo (si no sobraron del finde)",
+            "Limones 2 (si no sobraron del finde) · miércoles y jueves",
+            "Fruta para postre: mandarinas 1 kg y kiwis"
+          ]
+        },
+        {
+          "seccion": "🥚 Huevos y lácteos",
+          "items": [
+            "Huevos 1 docena · domingo (usas 8)",
+            "Yogur griego 1 (si no sobró del finde) · jueves",
+            "Leche (si no hay) · domingo"
+          ]
+        },
+        {
+          "seccion": "🍞 Panadería",
+          "items": [
+            "Pan integral · jueves y domingo"
+          ]
+        },
+        {
+          "seccion": "🏠 Ya lo tienes en casa (no comprar)",
+          "items": [
+            "Lubinas ~1,3 kg · miércoles (congeladas: descongelar hoy)",
+            "Alitas de pollo ~1,2 kg · jueves (pasar a la nevera el miércoles por la noche)",
+            "Patatas ~1,2 kg · miércoles (800 g) y domingo (400 g)",
+            "Cebollas 2 · miércoles, jueves y domingo",
+            "Zanahorias 2 · jueves",
+            "Parmesano ~50 g · domingo",
+            "Miel, pimentón, orégano, ajos, mayonesa · jueves"
+          ]
+        }
+      ],
+      "revisa": "Aceite de oliva virgen extra, sal, ajos, mayonesa, miel, orégano, pimentón dulce, papel de horno."
     }
   ],
   "preparaciones": [
