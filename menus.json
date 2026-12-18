@@ -1059,7 +1059,7 @@
     {
       "lunes": "2026-12-28",
       "titulo": "Nochevieja y Año Nuevo (15 personas)",
-      "balance": "Cena de Nochevieja (31/12) y comida de Año Nuevo (1/1) para 13 adultos y 2 niños (9 y 5 años). Todo comprado nuevo (sin tirar de la despensa): entrantes de fiesta que gustan a todos, solomillo de cerdo ibérico al horno con salsa de Pedro Ximénez y cocido madrileño el día 1. Postre: turrones y mantecados (los compras tú). El resto de la semana, sin menú.",
+      "balance": "Cena de Nochevieja (31/12) y comida de Año Nuevo (1/1): 15 personas en Nochevieja (13 adultos y 2 niños) y 17 en el cocido (15 adultos y 2 niños de 9 y 5 años). Todo comprado nuevo (sin tirar de la despensa): entrantes de fiesta que gustan a todos, solomillo de cerdo ibérico al horno con salsa de Pedro Ximénez y cocido madrileño el día 1. Postre: turrones y mantecados (los compras tú). El resto de la semana, sin menú.",
       "postre": "Turrones y mantecados (los compras tú) · uvas de las campanadas",
       "dias": [
         {
@@ -1078,7 +1078,7 @@
             "JUEVES 31 por la mañana: salsa de Pedro Ximénez (se recalienta), uvas en vasitos de 12, patatas peladas y cortadas en agua, langostinos pelados.",
             "JUEVES 31 por la tarde: 19:30 montar los vasitos de cóctel y las tostas de salmón, y emplatar el jamón y el queso; 20:00 patatas al horno; 20:45 croquetas en la freidora; 21:00 sellar y hornear los solomillos; 21:30 a cenar. Entrantes a la mesa mientras se hace el solomillo.",
             "JUEVES 31 antes de las campanadas: poner los garbanzos en remojo (agua templada + 1 cda de sal) para el cocido. ¡Que no se olvide!",
-            "VIERNES 1: cocido a las 10:00 → a comer a las 14:30."
+            "VIERNES 1: cocido para 17 a las 09:30 → a comer a las 14:00."
           ],
           "truco": "Encarga los solomillos y la gallina con días de antelación: el 30 y el 31 las carnicerías van a tope."
         },
@@ -1134,36 +1134,38 @@
         {
           "fecha": "2027-01-01",
           "etiqueta": "Comida · cocido madrileño",
-          "plato": "Cocido madrileño para 15 (sopa de fideos, garbanzos con verdura y carnes)",
-          "proteina": "Ternera / pollo / cerdo",
-          "tiempo": "40 min activos · 4 h 30 min (con remojo de la noche anterior)",
-          "porque": "El plato perfecto para el día 1: reconfortante y en tres vuelcos (sopa, garbanzos con verdura, carnes). Todo comprado. Para 15 hacen falta 2 ollas grandes (de 10-12 l) o una de 20 l. La TM31 hace el refrito del repollo y el relleno.",
+          "plato": "Cocido madrileño para 17 (sopa de fideos, garbanzos con verdura y carnes)",
+          "proteina": "Ternera / gallina / cerdo",
+          "tiempo": "45 min activos · 4 h 30 min (con remojo de la noche anterior)",
+          "porque": "Cocido madrileño de los de siempre, en tres vuelcos, para 15 adultos y 2 niños (unas 16,5 raciones). Proporciones de la receta clásica (250 g de garbanzos y 300 g de morcillo para cada 4), algo más generosas por ser día de fiesta. Con tres trucos de casas famosas de Madrid: cocción muy lenta, como en La Bola; sopa densa y codillo, como en Malacatín; y repollo rehogado con pimentón de La Vera, como en Lhardy. Hacen falta 2 ollas grandes de 12-14 l.",
           "ingredientes": [
-            "1,2 kg de garbanzos (castellanos o de Fuentesaúco), en remojo desde la noche del 31",
-            "1,5 kg de morcillo de ternera",
-            "½ gallina troceada (~1,2 kg) + 4 muslos de pollo",
-            "300 g de tocino fresco o panceta, 300 g de punta de jamón",
-            "2 huesos de caña (de tuétano) y 1 hueso de jamón",
-            "4 chorizos para cocido (dulces) y 3 morcillas de cebolla, que se cuecen aparte",
-            "1 repollo grande (~2 kg), 4 dientes de ajo, 60 g de aceite, 1 cdta de pimentón dulce",
-            "1,5 kg de patatas medianas y 6 zanahorias",
-            "350 g de fideos finos",
-            "Relleno (opcional): 150 g de pan del día anterior, 3 huevos, 2 dientes de ajo, perejil, sal y aceite para dorarlo",
-            "Sal, y tomate frito para quien lo quiera en los garbanzos"
+            "1,3 kg de garbanzos (pico pardal o castellanos), en remojo desde la noche del 31",
+            "1,5 kg de morcillo de ternera (en 2 piezas)",
+            "1 gallina entera troceada (~2-2,5 kg)",
+            "1 codillo de cerdo fresco (opcional, el truco de Malacatín para un caldo más meloso)",
+            "400 g de tocino fresco o entreverado y 300 g de punta de jamón serrano",
+            "2 huesos de caña (de tuétano), 1 hueso de jamón y 1 hueso de espinazo (añejo, si lo tiene el carnicero)",
+            "5 chorizos para cocido (dulces) y 4 morcillas de cebolla, que se cuecen aparte con el repollo",
+            "2 repollos medianos (~2,5 kg), 5 dientes de ajo, 80 g de aceite de oliva y 1 cdta de pimentón de La Vera dulce",
+            "2 kg de patatas pequeñas (1 por persona) y 8 zanahorias",
+            "400 g de fideos finos",
+            "Relleno: 200 g de pan del día anterior, 4 huevos, 3 dientes de ajo, perejil, sal y aceite para dorarlo",
+            "Sal y unas hebras de azafrán (opcional, para dar color a la sopa)",
+            "Para acompañar: tomate frito, guindillas en vinagre, cebolleta y pan"
           ],
           "pasos": [
             "JUEVES 31 por la noche: los garbanzos en agua templada con 1 cda de sal, en remojo 12 h.",
-            "10:00 · Repartir las carnes y los huesos (morcillo, gallina, muslos, tocino, punta y huesos) entre las 2 ollas con 4,5 l de agua fría en cada una. Fuego fuerte (vitro 9) hasta que hierva y quitar la espuma durante 10 min.",
-            "Meter los garbanzos escurridos en 2 mallas (o redecillas), una en cada olla, cuando el agua esté hirviendo. Cuando vuelva a hervir, fuego bajo (3-4) para que hierva suave sin parar: 3 h. Si hace falta agua, siempre caliente (con agua fría los garbanzos se quedan duros). Salar a mitad de cocción.",
-            "RELLENO (opcional, TM31): pan 10 s / vel 10; añadir el ajo y el perejil 5 s / vel 7; añadir los huevos y la sal 15 s / vel 4. Formar 2 bollos, dorarlos en la sartén y meterlos en las ollas los últimos 20 min.",
-            "13:00 · Añadir las zanahorias. 13:30 · Añadir las patatas peladas y enteras (30 min).",
-            "13:30 · En otra olla: el repollo troceado con agua y sal, con los chorizos y las morcillas pinchadas (las morcillas, solo los últimos 15 min). 25-30 min. Escurrir el repollo.",
-            "REFRITO (TM31): ajo 3 s / vel 5. Añadir el aceite: 4 min / Varoma / vel 1 sin cubilete. Añadir el pimentón 5 s / vel 2 y echarlo por encima del repollo. Saltearlo 2 min en la vitro.",
-            "14:15 · SOPA: colar ~3 l de caldo a una olla, hervir y echar los fideos: 4-5 min.",
-            "Servir en tres vuelcos: 1) la sopa; 2) garbanzos, patata, zanahoria y repollo (con tomate frito para quien quiera); 3) las carnes troceadas, el chorizo, la morcilla y el relleno en una fuente.",
-            "Con olla exprés: carnes, huesos y garbanzos 45 min desde que sube la válvula; abrir, añadir patata y zanahoria y 8 min más."
+            "09:30 · Repartir las carnes y los huesos (morcillo, gallina, codillo, tocino, punta y huesos) entre las 2 ollas, con 5,5 l de agua fría en cada una. Fuego fuerte (vitro 9) hasta que hierva y quitar la espuma durante 10-15 min: así el caldo queda limpio.",
+            "Cuando esté hirviendo, meter los garbanzos escurridos en 2 mallas (o redecillas), una en cada olla. Cuando vuelva a hervir, fuego bajo (3-4) para que hierva muy suave sin parar: 3 h 30 min. Ese «chup-chup» lento es la clave del cocido. Si hace falta agua, siempre hirviendo (con agua fría los garbanzos se quedan duros). Salar a mitad de cocción.",
+            "RELLENO (TM31): pan 10 s / vel 10; añadir el ajo y el perejil 5 s / vel 7; añadir los huevos y la sal 15 s / vel 4. Formar 3 bollos alargados, dorarlos en la sartén y meterlos en las ollas los últimos 25 min.",
+            "12:30 · Añadir las zanahorias. 13:00 · Añadir las patatas peladas y enteras (30-35 min).",
+            "13:00 · En otra olla grande: el repollo troceado con agua y sal, con los chorizos y las morcillas pinchadas (las morcillas, solo los últimos 15 min, para que no se rompan). 25-30 min. Escurrir el repollo. Si el chorizo suelta mucha grasa, mejor así: no ensucia el caldo de la sopa.",
+            "REFRITO (TM31): ajo 3 s / vel 5. Añadir el aceite: 4 min / Varoma / vel 1 sin cubilete. Añadir el pimentón de La Vera 5 s / vel 2 y echarlo por encima del repollo. Saltearlo 2 min en la vitro.",
+            "13:45 · SOPA: colar ~4 l de caldo de las dos ollas a otra olla (sin desgrasar del todo: la sopa tiene que quedar con cuerpo), probar de sal, hervir y echar los fideos: 4-5 min.",
+            "Servir en tres vuelcos: 1) la sopa; 2) garbanzos, patata, zanahoria y repollo, con tomate frito, guindillas y cebolleta para quien quiera; 3) las carnes troceadas, el tocino, el chorizo, la morcilla y el relleno en una fuente.",
+            "Con olla exprés (en 2-3 tandas): carnes, huesos y garbanzos 45 min desde que sube la válvula; abrir, añadir patata y zanahoria y 8 min más."
           ],
-          "truco": "A los niños les encanta la sopa de fideos y los garbanzos con el pollo deshilachado. El chorizo de cocido es dulce, no pica. Lo que sobre se convierte en croquetas o ropa vieja."
+          "truco": "A los niños les encanta la sopa de fideos y los garbanzos con la gallina deshilachada. El chorizo de cocido es dulce, no pica. Lo que sobre se convierte en croquetas o ropa vieja, y el caldo se congela."
         }
       ],
       "compra": [
@@ -1172,13 +1174,13 @@
           "items": [
             "Solomillos de cerdo ibérico 6 (~2,7 kg) · cena 31",
             "Morcillo de ternera 1,5 kg · cocido",
-            "Gallina ½ troceada (~1,2 kg) · cocido",
-            "Muslos de pollo 4 · cocido",
-            "Tocino fresco o panceta 300 g · cocido",
-            "Punta de jamón 300 g · cocido",
-            "Huesos de caña 2 y hueso de jamón 1 · cocido",
-            "Chorizos para cocido 4 (dulces) · cocido",
-            "Morcillas de cebolla 3 · cocido"
+            "Gallina entera troceada (~2-2,5 kg) · cocido",
+            "Codillo de cerdo fresco 1 (opcional) · cocido",
+            "Tocino fresco o entreverado 400 g · cocido",
+            "Punta de jamón serrano 300 g · cocido",
+            "Huesos de caña 2, hueso de jamón 1 y hueso de espinazo 1 · cocido",
+            "Chorizos para cocido 5 (dulces) · cocido",
+            "Morcillas de cebolla 4 · cocido"
           ]
         },
         {
@@ -1202,31 +1204,32 @@
         {
           "seccion": "🥬 Frutería",
           "items": [
-            "Patatas 4 kg (2 bolsas de 2 kg) · panaderas 2,5 kg + cocido 1,5 kg",
+            "Patatas 4,5 kg · panaderas 2,5 kg + cocido 2 kg pequeñas",
             "Cebollas 1 malla de 2 kg · panaderas y salsa",
             "Lechuga iceberg 1 · cóctel",
             "Aguacates 2 (opcional) · cóctel",
             "Limón 1 · salsa rosa",
-            "Repollo grande 1 · cocido",
-            "Zanahorias 6 · cocido",
+            "Repollos medianos 2 (~2,5 kg) · cocido",
+            "Zanahorias 8 · cocido",
             "Ajos 1 cabeza",
             "Perejil fresco 1 manojo · relleno del cocido",
             "Eneldo fresco 1 manojo · tostas",
-            "Uvas sin pepitas ~1,8 kg (12 por persona) o 15 latas de uvas de las campanadas"
+            "Uvas sin pepitas ~1,8 kg (12 por persona) o 15 latas de uvas de las campanadas",
+            "Cebolletas 2 · cocido"
           ]
         },
         {
           "seccion": "🥚 Huevos y lácteos",
           "items": [
-            "Huevos 2 docenas · pastel 10 + salsa rosa 2 + relleno 3",
+            "Huevos 2 docenas · pastel 10 + salsa rosa 2 + relleno 4",
             "Nata para cocinar 300 ml · pastel"
           ]
         },
         {
           "seccion": "🥫 Despensa",
           "items": [
-            "Garbanzos castellanos 1,2 kg · cocido",
-            "Fideos finos 350 g · cocido",
+            "Garbanzos pico pardal o castellanos 1,3 kg · cocido",
+            "Fideos finos 400 g · cocido",
             "Tomate frito 2 bricks · pastel y cocido",
             "Pedro Ximénez 1 botella · salsa (usas 250 ml)",
             "Caldo de carne 1 brick de 1 l · salsa",
@@ -1236,14 +1239,16 @@
             "Mayonesa 1 bote · pastel",
             "Tostas o pan de cristal 4 paquetes y picos o regañás · entrantes",
             "Vasitos o copas para 15 · cóctel",
-            "Maicena (si no hay) · salsa"
+            "Maicena (si no hay) · salsa",
+            "Pimentón de La Vera dulce (si no hay) · repollo del cocido",
+            "Guindillas en vinagre 1 tarro · cocido"
           ]
         },
         {
           "seccion": "🍞 Panadería",
           "items": [
-            "Pan el 31 y el 1 (3 barras cada día)",
-            "Pan del día anterior 150 g · relleno del cocido"
+            "Pan: 3 barras el 31 y 4 el 1",
+            "Pan del día anterior 200 g · relleno del cocido"
           ]
         },
         {
@@ -1254,7 +1259,7 @@
           ]
         }
       ],
-      "revisa": "Aceite de oliva virgen extra (~1 l), sal, pimienta negra y blanca, pimentón dulce, tomillo, brandy (opcional), spray de aceite, papel de horno y de aluminio, film, 2 mallas para los garbanzos y 2 ollas grandes (o una de 20 l)."
+      "revisa": "Aceite de oliva virgen extra (~1 l), sal, pimienta negra y blanca, pimentón dulce, tomillo, brandy (opcional), spray de aceite, papel de horno y de aluminio, film, 2 mallas para los garbanzos y 2 ollas grandes de 12-14 l + 1 olla para el repollo."
     }
   ],
   "preparaciones": [
