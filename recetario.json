@@ -1,0 +1,1383 @@
+{
+  "nota": "Banco de cenas de recambio para el botón «Cambiar plato» de la web. Todas para 4 (2 adultos + niños de 9 y 4/5 años), con TM31, sin pasta ni arroz. grupo: pollo|huevo|pescado|carne|verdura · aparato: horno|freidora|tm31",
+  "recetas": [
+    {
+      "id": "pollo-limon-horno",
+      "etiqueta": "🔥 Horno · Pollo",
+      "grupo": "pollo",
+      "aparato": "horno",
+      "plato": "Muslos de pollo al limón y romero al horno con patatas y cebolla",
+      "proteina": "Pollo",
+      "tiempo": "10 min activos · 50 min total",
+      "porque": "Todo en una bandeja: pollo jugoso con patata y cebolla asadas y un aliño de limón y ajo hecho en la TM31.",
+      "ingredientes": [
+        "4 muslos de pollo (o 8 contramuslos)",
+        "600 g de patatas",
+        "2 cebollas",
+        "1 calabacín",
+        "Aliño: 2 dientes de ajo, zumo de 1 limón, 40 g de aceite, 1 cdta de romero, sal"
+      ],
+      "pasos": [
+        "Horno a 200° (calor arriba y abajo).",
+        "Aliño (TM31): ajo 3 s / vel 7; añadir el limón, el aceite, el romero y la sal 5 s / vel 3.",
+        "Patatas en rodajas de 1 cm, cebolla en gajos y calabacín en medias lunas en la bandeja con un poco de aceite y sal. Encima el pollo, regado con el aliño.",
+        "Horno 45-50 min, dando la vuelta al pollo a mitad, hasta que esté dorado y las patatas tiernas."
+      ],
+      "truco": "Para el pequeño, el pollo deshuesado y mezclado con las patatas que han cogido el jugo.",
+      "compra": [
+        "Muslos de pollo 4 (o contramuslos 8)",
+        "Patatas 600 g",
+        "Cebollas 2",
+        "Calabacín 1",
+        "Limón 1",
+        "Romero (si no hay)"
+      ]
+    },
+    {
+      "id": "nuggets-parmesano",
+      "etiqueta": "🌀 Freidora · Pollo",
+      "grupo": "pollo",
+      "aparato": "freidora",
+      "plato": "Nuggets caseros de pollo con parmesano en freidora + crema de guisantes",
+      "proteina": "Pollo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Los nuggets de siempre pero caseros y sin freír, con una crema verde suave llena de fibra.",
+      "ingredientes": [
+        "500 g de pechuga de pollo en dados",
+        "Rebozado: 60 g de pan rallado, 30 g de parmesano, 1 huevo, sal, spray de aceite",
+        "Crema: 400 g de guisantes congelados, 1 cebolla, 1 patata (150 g), 30 g de aceite, 500 g de agua, sal"
+      ],
+      "pasos": [
+        "Crema (TM31): cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir los guisantes, la patata en trozos, el agua y la sal: 20 min / 100° / vel 1. Triturar 1 min / vel 5-10 progresivo y pasar a una olla.",
+        "Rebozado (TM31, vaso seco): parmesano 10 s / vel 10; añadir el pan rallado 3 s / vel 4.",
+        "Pollo salado, por huevo batido y por el rebozado.",
+        "Freidora 190° · 10-12 min con spray de aceite, girando a la mitad, en 2 tandas."
+      ],
+      "truco": "Que mojen los nuggets en la crema como si fuera salsa.",
+      "compra": [
+        "Pechuga de pollo 500 g",
+        "Guisantes congelados 400 g",
+        "Parmesano 30 g",
+        "Cebolla 1",
+        "Patata 1"
+      ]
+    },
+    {
+      "id": "albondigas-pavo",
+      "etiqueta": "🍲 Thermomix · Pavo",
+      "grupo": "pollo",
+      "aparato": "tm31",
+      "plato": "Albóndigas de pavo al Varoma en salsa de tomate y zanahoria",
+      "proteina": "Pavo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Carne magra al vapor, sin freír, con una salsa de verdura triturada que los niños no detectan.",
+      "ingredientes": [
+        "500 g de pavo picado",
+        "1 huevo, 30 g de pan rallado, 1 diente de ajo, perejil, sal",
+        "Salsa: 1 cebolla, 2 zanahorias, 1 diente de ajo, 30 g de aceite, 400 g de tomate triturado, 100 g de agua, sal, una pizca de azúcar",
+        "Pan para mojar"
+      ],
+      "pasos": [
+        "Mezclar el pavo con el huevo, el pan rallado, el ajo y el perejil picados y la sal. Formar 20 albóndigas y ponerlas en el Varoma (recipiente y bandeja) untado con aceite.",
+        "Salsa (TM31): cebolla, zanahorias y ajo 5 s / vel 5. Añadir el aceite: 7 min / Varoma / vel 1 sin cubilete.",
+        "Añadir el tomate, el agua, la sal y el azúcar. Colocar el Varoma encima: 25 min / Varoma / vel 1.",
+        "Retirar el Varoma, triturar la salsa 30 s / vel 7 y mezclar con las albóndigas."
+      ],
+      "truco": "Albóndigas pequeñas para el pequeño; mojar pan en la salsa es la mejor parte.",
+      "compra": [
+        "Pavo picado 500 g",
+        "Tomate triturado 400 g",
+        "Zanahorias 2",
+        "Cebolla 1",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "brochetas-pollo",
+      "etiqueta": "🌀 Freidora · Pollo",
+      "grupo": "pollo",
+      "aparato": "freidora",
+      "plato": "Brochetas de pollo y verduras en freidora + salsa de yogur y patata asada",
+      "proteina": "Pollo",
+      "tiempo": "20 min activos · 40 min total",
+      "porque": "Pollo magro con pimiento y calabacín, divertido de comer, con una salsa fresca de yogur.",
+      "ingredientes": [
+        "500 g de pechuga de pollo en dados",
+        "1 pimiento rojo, 1 calabacín, 1 cebolla",
+        "Adobo: zumo de ½ limón, 2 cdas de aceite, 1 cdta de pimentón dulce, ½ cdta de orégano, sal",
+        "Salsa: 2 yogures naturales, ¼ de pepino, zumo de ½ limón, sal",
+        "4 patatas medianas",
+        "Palillos de brocheta"
+      ],
+      "pasos": [
+        "Patatas: pinchar, envolver en papel film apto o en un plato tapado y 8-10 min al microondas; terminar 8 min en la freidora a 200°.",
+        "Adobar el pollo 15 min y montar las brochetas alternando con las verduras en trozos.",
+        "Freidora 190° · 12-14 min, girando a la mitad, en 2 tandas.",
+        "Salsa (TM31): pepino 3 s / vel 5; añadir el yogur, el limón y la sal 5 s / vel 3."
+      ],
+      "truco": "Para el pequeño, el pollo fuera del palillo y la salsa para mojar.",
+      "compra": [
+        "Pechuga de pollo 500 g",
+        "Pimiento rojo 1",
+        "Calabacín 1",
+        "Yogures naturales 2",
+        "Pepino 1",
+        "Patatas 4",
+        "Palillos de brocheta"
+      ]
+    },
+    {
+      "id": "pechuga-rellena",
+      "etiqueta": "🔥 Horno · Pollo",
+      "grupo": "pollo",
+      "aparato": "horno",
+      "plato": "Pechugas rellenas de jamón y queso al horno con judías verdes",
+      "proteina": "Pollo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "El sabor de un san jacobo pero al horno, con verdura al vapor de la TM31.",
+      "ingredientes": [
+        "4 filetes gruesos de pechuga (o 8 finos)",
+        "4 lonchas de jamón york y 4 de queso",
+        "1 huevo y 60 g de pan rallado",
+        "400 g de judías verdes y 2 zanahorias",
+        "500 g de agua para el Varoma",
+        "Aceite y sal"
+      ],
+      "pasos": [
+        "Horno a 200°. Abrir los filetes en libro, rellenar con york y queso, cerrar con un palillo.",
+        "Pasar por huevo y pan rallado, a una bandeja con papel y un hilo de aceite. Horno 20-22 min, dándoles la vuelta a mitad.",
+        "Mientras (TM31): 500 g de agua en el vaso, judías y zanahoria en tiras en el Varoma con sal: 20 min / Varoma / vel 1.",
+        "Servir con la verdura aliñada con aceite."
+      ],
+      "truco": "Quitar el palillo antes de servir; el queso fundido convence a cualquiera.",
+      "compra": [
+        "Pechuga de pollo 4 filetes",
+        "Jamón york 4 lonchas",
+        "Queso en lonchas 4",
+        "Judías verdes 400 g",
+        "Zanahorias 2"
+      ]
+    },
+    {
+      "id": "pollo-curry-suave",
+      "etiqueta": "🍲 Thermomix · Pollo",
+      "grupo": "pollo",
+      "aparato": "tm31",
+      "plato": "Pollo al curry suave con verduras y patata (sin picante)",
+      "proteina": "Pollo",
+      "tiempo": "10 min activos · 35 min total",
+      "porque": "Guiso rápido y cremoso con leche de coco, mucha verdura y patata en lugar de arroz.",
+      "ingredientes": [
+        "500 g de pechuga o contramuslo en dados",
+        "1 cebolla, 1 zanahoria, 1 calabacín",
+        "400 g de patata en dados pequeños",
+        "200 ml de leche de coco + 150 g de agua",
+        "1 cdta de curry suave, ½ cdta de cúrcuma, 30 g de aceite, sal"
+      ],
+      "pasos": [
+        "TM31: cebolla y zanahoria 5 s / vel 5. Añadir el aceite: 6 min / Varoma / vel 1 sin cubilete.",
+        "Añadir el pollo, el curry y la cúrcuma: 4 min / Varoma / giro izquierda / vel cuchara.",
+        "Añadir la patata, el calabacín en dados, la leche de coco, el agua y la sal: 20 min / 100° / giro izquierda / vel cuchara.",
+        "Probar de sal y servir con pan."
+      ],
+      "truco": "El curry suave no pica; para el pequeño, más patata y salsa.",
+      "compra": [
+        "Pechuga o contramuslo de pollo 500 g",
+        "Leche de coco 1 lata pequeña",
+        "Calabacín 1",
+        "Zanahoria 1",
+        "Patatas 400 g",
+        "Curry suave (si no hay)"
+      ]
+    },
+    {
+      "id": "tortilla-calabacin",
+      "etiqueta": "🍳 Vitro · Huevo",
+      "grupo": "huevo",
+      "aparato": "tm31",
+      "plato": "Tortilla de patata y calabacín (pochados en la TM31) + ensalada de tomate",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Tortilla jugosa con verdura y sin fritura: la patata se pocha en la TM31 con poco aceite.",
+      "ingredientes": [
+        "6 huevos",
+        "400 g de patatas en láminas finas",
+        "1 calabacín en dados y ½ cebolla",
+        "60 g de aceite, sal",
+        "Ensalada: 3 tomates, aceite y sal"
+      ],
+      "pasos": [
+        "TM31: cebolla 3 s / vel 4. Añadir el aceite, la patata, el calabacín y la sal: 20 min / Varoma / giro izquierda / vel cuchara, sin cubilete, hasta que la patata esté tierna.",
+        "Batir los huevos en un bol con sal y mezclar con la verdura escurrida.",
+        "Vitro fuego 6: sartén antiadherente con un poco de aceite, 3-4 min, darle la vuelta con un plato y 2-3 min más.",
+        "Servir con la ensalada."
+      ],
+      "truco": "Poco cuajada para los mayores; la porción del pequeño, 1 min más en la sartén.",
+      "compra": [
+        "Huevos 6",
+        "Patatas 400 g",
+        "Calabacín 1",
+        "Cebolla 1",
+        "Tomates 3"
+      ]
+    },
+    {
+      "id": "huevos-pisto",
+      "etiqueta": "🔥 Horno · Huevo",
+      "grupo": "huevo",
+      "aparato": "horno",
+      "plato": "Pisto de verduras en la TM31 con huevos al horno",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 45 min total",
+      "porque": "Mucha verdura en forma de pisto suave y el huevo cuajado encima en el horno: plato único.",
+      "ingredientes": [
+        "1 cebolla, 1 pimiento rojo, 1 pimiento verde, 1 calabacín",
+        "400 g de tomate triturado",
+        "50 g de aceite, sal, una pizca de azúcar",
+        "6 huevos",
+        "Pan para mojar"
+      ],
+      "pasos": [
+        "TM31: cebolla y pimientos en trozos 4 s / vel 4. Añadir el aceite: 10 min / Varoma / vel 1 sin cubilete.",
+        "Añadir el calabacín en dados, el tomate, la sal y el azúcar: 20 min / Varoma / giro izquierda / vel cuchara, con el cestillo encima.",
+        "Horno a 200°. El pisto en una fuente, hacer 6 huecos y cascar un huevo en cada uno.",
+        "Horno 10-12 min, hasta que la clara esté cuajada."
+      ],
+      "truco": "Para el que no quiera ver verdura, triturar el pisto 10 s / vel 5 antes de hornear.",
+      "compra": [
+        "Huevos 6",
+        "Pimiento rojo 1",
+        "Pimiento verde 1",
+        "Calabacín 1",
+        "Cebolla 1",
+        "Tomate triturado 400 g"
+      ]
+    },
+    {
+      "id": "revuelto-champis",
+      "etiqueta": "🌀 Freidora · Huevo",
+      "grupo": "huevo",
+      "aparato": "freidora",
+      "plato": "Revuelto de champiñones y jamón + patatas en freidora + ensalada",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 30 min total",
+      "porque": "Cena rápida y completa: huevo con champiñón, patatas sin freír y ensalada.",
+      "ingredientes": [
+        "6 huevos",
+        "250 g de champiñones laminados",
+        "60 g de taquitos de jamón",
+        "1 diente de ajo, 20 g de aceite, sal",
+        "500 g de patatas en gajos",
+        "Ensalada: lechuga y tomate"
+      ],
+      "pasos": [
+        "Patatas en gajos con 1 cda de aceite y sal: freidora 190° · 20-22 min, sacudiendo 2 veces.",
+        "TM31: ajo 3 s / vel 5 + aceite 3 min / Varoma / vel 1. Añadir los champiñones y el jamón: 8 min / Varoma / giro izquierda / vel cuchara.",
+        "Pasar a una sartén en la vitro a fuego 5, añadir los huevos batidos con sal y remover hasta que cuajen jugosos.",
+        "Servir con las patatas y la ensalada."
+      ],
+      "truco": "El champiñón picado más fino (3 s / vel 4) para quien no lo quiera ver.",
+      "compra": [
+        "Huevos 6",
+        "Champiñones laminados 250 g",
+        "Taquitos de jamón 60 g",
+        "Patatas 500 g",
+        "Lechuga 1",
+        "Tomates 2"
+      ]
+    },
+    {
+      "id": "francesa-crema",
+      "etiqueta": "🍲 Thermomix · Huevo",
+      "grupo": "huevo",
+      "aparato": "tm31",
+      "plato": "Crema de calabacín y puerro + tortillas francesas rellenas de queso y york",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Cena muy ligera y rapidísima: crema de verdura y huevo, perfecta después de un día de comida fuerte.",
+      "ingredientes": [
+        "Crema: 600 g de calabacín, 1 puerro, 1 patata (150 g), 30 g de aceite, 500 g de agua, 1 quesito, sal",
+        "6 huevos, 4 lonchas de york y 4 de queso, aceite y sal"
+      ],
+      "pasos": [
+        "TM31: puerro 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el calabacín y la patata, el agua y la sal: 20 min / 100° / vel 1. Añadir el quesito y triturar 1 min / vel 5-10.",
+        "Tortillas: vitro fuego 6, sartén pequeña; por persona 1-2 huevos batidos, al cuajar poner york y queso y doblar."
+      ],
+      "truco": "La crema en taza y la tortilla cortada en tiras.",
+      "compra": [
+        "Calabacines 3",
+        "Puerro 1",
+        "Huevos 6",
+        "Jamón york 4 lonchas",
+        "Queso en lonchas 4",
+        "Quesitos"
+      ]
+    },
+    {
+      "id": "merluza-varoma",
+      "etiqueta": "🍲 Thermomix · Pescado",
+      "grupo": "pescado",
+      "aparato": "tm31",
+      "plato": "Merluza al Varoma con patata y judías verdes + salsa de limón",
+      "proteina": "Pescado blanco",
+      "tiempo": "10 min activos · 35 min total",
+      "porque": "Pescado blanco magro y verdura al vapor, todo a la vez en la TM31: muy digestivo.",
+      "ingredientes": [
+        "4 lomos de merluza sin espinas (~500 g; valen congelados)",
+        "500 g de patatas",
+        "300 g de judías verdes",
+        "700 g de agua, sal",
+        "Salsa: 40 g de aceite, zumo de ½ limón, perejil"
+      ],
+      "pasos": [
+        "Agua y sal en el vaso. Patatas en rodajas en el cestillo, dentro del vaso. Judías en el recipiente Varoma y la merluza salada en la bandeja.",
+        "Programar 30 min / Varoma / vel 1 (la merluza solo los últimos 12 min: poner la bandeja a mitad).",
+        "Salsa: mezclar aceite, limón y perejil picado y echar por encima."
+      ],
+      "truco": "Lomos sin espinas; para el pequeño, la merluza desmigada con la patata.",
+      "compra": [
+        "Merluza en lomos 500 g",
+        "Patatas 500 g",
+        "Judías verdes 300 g",
+        "Limón 1",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "salmon-papillote",
+      "etiqueta": "🔥 Horno · Pescado",
+      "grupo": "pescado",
+      "aparato": "horno",
+      "plato": "Salmón en papillote al horno con calabacín y zanahoria + patata",
+      "proteina": "Pescado azul",
+      "tiempo": "10 min activos · 30 min total",
+      "porque": "Pescado azul (omega-3) jugoso en su paquete con verdura, sin ensuciar nada.",
+      "ingredientes": [
+        "4 lomos de salmón sin espinas (~500 g)",
+        "1 calabacín y 2 zanahorias en tiras finas",
+        "4 patatas pequeñas",
+        "Aceite, sal, eneldo o perejil y 1 limón",
+        "Papel de horno o aluminio"
+      ],
+      "pasos": [
+        "Horno a 200°. Patatas en rodajas finas 5 min al microondas para adelantarlas.",
+        "Cuatro paquetes de papel: patata, verdura, el salmón con sal, aceite, eneldo y una rodaja de limón. Cerrar bien.",
+        "Horno 15-18 min.",
+        "Abrir en la mesa."
+      ],
+      "truco": "Cada uno abre su paquete; el del pequeño, con el salmón ya en trozos.",
+      "compra": [
+        "Salmón en lomos 500 g",
+        "Calabacín 1",
+        "Zanahorias 2",
+        "Patatas 4 pequeñas",
+        "Limón 1",
+        "Eneldo o perejil"
+      ]
+    },
+    {
+      "id": "merluza-empanada",
+      "etiqueta": "🌀 Freidora · Pescado",
+      "grupo": "pescado",
+      "aparato": "freidora",
+      "plato": "Lomos de merluza empanados en freidora + ensalada y salsa tártara suave",
+      "proteina": "Pescado blanco",
+      "tiempo": "15 min activos · 25 min total",
+      "porque": "El pescado empanado que gusta a los niños, pero casero y sin freír.",
+      "ingredientes": [
+        "500 g de lomos de merluza sin espinas",
+        "1 huevo, 80 g de pan rallado, sal, spray de aceite",
+        "Salsa: 3 cdas de mayonesa, 2 cdas de yogur, 1 pepinillo, zumo de limón",
+        "Ensalada: lechuga, tomate y maíz"
+      ],
+      "pasos": [
+        "Merluza en tiras gruesas, salar, pasar por huevo y pan rallado.",
+        "Freidora 200° · 8-10 min con spray de aceite, girando a la mitad, en 2 tandas.",
+        "Salsa (TM31): pepinillo 3 s / vel 5; añadir la mayonesa, el yogur y el limón 5 s / vel 3.",
+        "Servir con la ensalada."
+      ],
+      "truco": "Tiras tipo «palitos de pescado» para mojar en la salsa.",
+      "compra": [
+        "Merluza en lomos 500 g",
+        "Pan rallado (si no hay)",
+        "Yogur natural 1",
+        "Pepinillos",
+        "Lechuga 1",
+        "Tomates 2",
+        "Maíz dulce 1 lata"
+      ]
+    },
+    {
+      "id": "hamburguesa-salmon",
+      "etiqueta": "🌀 Freidora · Pescado",
+      "grupo": "pescado",
+      "aparato": "freidora",
+      "plato": "Hamburguesas de salmón en freidora + boniato y ensalada",
+      "proteina": "Pescado azul",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Una forma de que los niños coman pescado azul sin darse cuenta: hamburguesa casera picada en la TM31.",
+      "ingredientes": [
+        "500 g de salmón sin piel ni espinas",
+        "1 huevo, 40 g de pan rallado, ¼ de cebolleta, perejil, sal",
+        "2 boniatos",
+        "Ensalada: lechuga y tomate",
+        "Panecillos (opcional)"
+      ],
+      "pasos": [
+        "Boniato en gajos con aceite y sal: freidora 190° · 20 min, sacudiendo a mitad. Reservar.",
+        "TM31: cebolleta y perejil 3 s / vel 5. Añadir el salmón en trozos 4 s / vel 4 (que quede picado, no pasta). Añadir el huevo, el pan rallado y la sal: 10 s / giro izquierda / vel 3.",
+        "Formar 6-8 hamburguesas. Freidora 190° · 10 min, girando a mitad.",
+        "Servir con el boniato y la ensalada."
+      ],
+      "truco": "Mini hamburguesas en panecillos pequeños con un poco de mayonesa.",
+      "compra": [
+        "Salmón sin piel 500 g",
+        "Boniatos 2",
+        "Cebolleta 1",
+        "Lechuga 1",
+        "Tomates 2",
+        "Panecillos (opcional)"
+      ]
+    },
+    {
+      "id": "albondigas-merluza",
+      "etiqueta": "🍲 Thermomix · Pescado",
+      "grupo": "pescado",
+      "aparato": "tm31",
+      "plato": "Albóndigas de merluza en salsa verde con guisantes",
+      "proteina": "Pescado blanco",
+      "tiempo": "20 min activos · 40 min total",
+      "porque": "Pescado blanco en un formato que gusta a los niños, con salsa suave y verdura.",
+      "ingredientes": [
+        "500 g de merluza sin piel ni espinas (vale congelada)",
+        "1 huevo, 40 g de pan rallado, perejil, sal",
+        "Salsa: 1 cebolla, 2 dientes de ajo, 30 g de aceite, 1 cda de harina, 400 g de caldo de pescado o agua, perejil",
+        "150 g de guisantes",
+        "Pan para mojar"
+      ],
+      "pasos": [
+        "TM31: merluza 4 s / vel 4; añadir el huevo, el pan rallado, perejil y sal 10 s / giro izquierda / vel 3. Formar 20 albóndigas y ponerlas en el Varoma.",
+        "Vaso: cebolla y ajo 5 s / vel 5 + aceite 6 min / Varoma / vel 1. Añadir la harina 1 min / Varoma / vel 1. Añadir el caldo, el perejil y la sal 10 s / vel 7.",
+        "Añadir los guisantes, colocar el Varoma: 20 min / Varoma / vel 1.",
+        "Mezclar las albóndigas con la salsa."
+      ],
+      "truco": "Para el pequeño, albóndigas pequeñitas aplastadas con el tenedor.",
+      "compra": [
+        "Merluza 500 g",
+        "Guisantes 150 g",
+        "Caldo de pescado 1 brick (o agua)",
+        "Perejil",
+        "Cebolla 1"
+      ]
+    },
+    {
+      "id": "dorada-horno",
+      "etiqueta": "🔥 Horno · Pescado",
+      "grupo": "pescado",
+      "aparato": "horno",
+      "plato": "Doradas al horno sobre patatas panaderas con refrito de ajo",
+      "proteina": "Pescado blanco",
+      "tiempo": "15 min activos · 45 min total",
+      "porque": "Pescado entero al horno, sencillo y festivo, con patatas que cogen todo el sabor.",
+      "ingredientes": [
+        "2 doradas grandes o 3 medianas, limpias",
+        "700 g de patatas y 1 cebolla",
+        "Refrito: 4 dientes de ajo, 60 g de aceite, 1 cda de vinagre, perejil",
+        "Aceite, sal, 1 limón"
+      ],
+      "pasos": [
+        "Horno a 200°. Patatas en rodajas finas y cebolla en juliana con aceite y sal en la bandeja: 25 min.",
+        "Poner las doradas encima de las patatas, saladas, con rodajas de limón en cortes: 18-20 min más.",
+        "Refrito (TM31): perejil 3 s / vel 7 y reservar; ajo 3 s / vel 5 + aceite 4 min / Varoma / vel 1; añadir el vinagre y el perejil 3 s / vel 2.",
+        "Regar las doradas con el refrito al servir."
+      ],
+      "truco": "Lomos limpios de espinas para los niños: la dorada al horno se separa fácil.",
+      "compra": [
+        "Doradas 2 grandes o 3 medianas",
+        "Patatas 700 g",
+        "Cebolla 1",
+        "Limón 1",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "mini-hamburguesas",
+      "etiqueta": "🔥 Horno · Carne",
+      "grupo": "carne",
+      "aparato": "horno",
+      "plato": "Mini hamburguesas caseras al horno con boniato asado + ensalada",
+      "proteina": "Ternera/cerdo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Cena divertida pero casera: hamburguesas hechas en la TM31 y boniato asado en vez de patatas fritas.",
+      "ingredientes": [
+        "500 g de carne picada mixta",
+        "1 huevo, 30 g de pan rallado, ¼ de cebolla, 1 diente de ajo, perejil, sal",
+        "2 boniatos (~800 g)",
+        "Queso en lonchas (opcional) y panecillos mini",
+        "Ensalada: lechuga y tomate"
+      ],
+      "pasos": [
+        "Horno 200°. Boniato en gajos con aceite y sal: 30 min, girando a mitad.",
+        "TM31: cebolla, ajo y perejil 4 s / vel 5. Añadir la carne, el huevo, el pan rallado y la sal: 20 s / giro izquierda / vel 3.",
+        "Formar 12 mini hamburguesas y hornearlas los últimos 12-15 min, girando a mitad. Queso el último minuto.",
+        "Servir con el boniato y la ensalada."
+      ],
+      "truco": "Cada uno monta la suya.",
+      "compra": [
+        "Carne picada mixta 500 g",
+        "Boniatos 2",
+        "Panecillos mini (opcional)",
+        "Lechuga 1",
+        "Tomates 2"
+      ]
+    },
+    {
+      "id": "lomo-pimientos",
+      "etiqueta": "🌀 Freidora · Cerdo",
+      "grupo": "carne",
+      "aparato": "freidora",
+      "plato": "Filetes de lomo con pimientos y cebolla en freidora + puré de patata",
+      "proteina": "Cerdo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Carne magra con verdura asada y un puré casero de la TM31.",
+      "ingredientes": [
+        "600 g de lomo de cerdo fresco en filetes",
+        "1 pimiento rojo, 1 verde, 1 cebolla",
+        "Adobo: aceite, ajo en polvo, orégano, sal",
+        "Puré: 600 g de patatas, 300 g de leche, 200 g de agua, 20 g de mantequilla, sal"
+      ],
+      "pasos": [
+        "Puré (TM31, con mariposa): patata en trozos, leche, agua y sal 25 min / 100° / vel 1. Añadir la mantequilla 20 s / vel 3.",
+        "Freidora: verduras en tiras con aceite y sal, 180° · 10 min.",
+        "Filetes adobados encima: 180° · 8-10 min, girando a mitad."
+      ],
+      "truco": "Filete en tiras mezclado con el puré para el pequeño.",
+      "compra": [
+        "Lomo de cerdo en filetes 600 g",
+        "Pimiento rojo 1",
+        "Pimiento verde 1",
+        "Cebolla 1",
+        "Patatas 600 g",
+        "Leche"
+      ]
+    },
+    {
+      "id": "pastel-carne",
+      "etiqueta": "🔥 Horno · Carne",
+      "grupo": "carne",
+      "aparato": "horno",
+      "plato": "Pastel de carne y verduras con puré gratinado",
+      "proteina": "Ternera",
+      "tiempo": "20 min activos · 50 min total",
+      "porque": "Plato único y reconfortante: carne con verdura picada debajo y puré gratinado encima.",
+      "ingredientes": [
+        "400 g de carne picada de ternera",
+        "1 cebolla, 2 zanahorias, 1 calabacín",
+        "200 g de tomate triturado, 30 g de aceite, sal",
+        "Puré: 700 g de patatas, 300 g de leche, 200 g de agua, 20 g de mantequilla, sal",
+        "50 g de queso rallado"
+      ],
+      "pasos": [
+        "Puré (TM31, con mariposa): patata, leche, agua y sal 25 min / 100° / vel 1; mantequilla 20 s / vel 3. Reservar.",
+        "Vaso limpio: cebolla, zanahoria y calabacín 5 s / vel 5. Aceite: 8 min / Varoma / vel 1. Añadir la carne y la sal 8 min / Varoma / giro izquierda / vel cuchara. Añadir el tomate 5 min / Varoma / giro izquierda / vel cuchara.",
+        "Fuente de horno: la carne abajo, el puré encima y el queso.",
+        "Horno 200° con grill, 12-15 min hasta que se dore."
+      ],
+      "truco": "La verdura picada fina no se ve; si sobra, se congela en porciones.",
+      "compra": [
+        "Carne picada de ternera 400 g",
+        "Zanahorias 2",
+        "Calabacín 1",
+        "Cebolla 1",
+        "Tomate triturado 200 g",
+        "Patatas 700 g",
+        "Queso rallado 50 g"
+      ]
+    },
+    {
+      "id": "pinchos-morunos",
+      "etiqueta": "🌀 Freidora · Cerdo",
+      "grupo": "carne",
+      "aparato": "freidora",
+      "plato": "Pinchos de cerdo suaves en freidora + pisto rápido de la TM31",
+      "proteina": "Cerdo",
+      "tiempo": "20 min activos · 40 min total",
+      "porque": "Carne en brocheta que encanta a los niños, con media cena de verdura en forma de pisto.",
+      "ingredientes": [
+        "500 g de cinta de lomo o solomillo de cerdo en dados",
+        "Adobo: 1 cdta de pimentón dulce, ½ cdta de comino, ½ cdta de orégano, 2 cdas de aceite, sal",
+        "Pisto: 1 cebolla, 1 pimiento rojo, 1 pimiento verde, 1 calabacín, 300 g de tomate triturado, 40 g de aceite, sal",
+        "Palillos de brocheta y pan"
+      ],
+      "pasos": [
+        "Adobar la carne 15 min y montar los pinchos.",
+        "Pisto (TM31): cebolla y pimientos 4 s / vel 4 + aceite 8 min / Varoma / vel 1. Añadir el calabacín en dados, el tomate y la sal: 18 min / Varoma / giro izquierda / vel cuchara.",
+        "Freidora 190° · 10-12 min, girando a la mitad, en 2 tandas."
+      ],
+      "truco": "Sin picante: el pimentón dulce da color y sabor.",
+      "compra": [
+        "Lomo o solomillo de cerdo 500 g",
+        "Pimiento rojo 1",
+        "Pimiento verde 1",
+        "Calabacín 1",
+        "Cebolla 1",
+        "Tomate triturado 300 g",
+        "Palillos de brocheta"
+      ]
+    },
+    {
+      "id": "crema-quesadillas",
+      "etiqueta": "🌀 Freidora · Verdura",
+      "grupo": "verdura",
+      "aparato": "freidora",
+      "plato": "Crema de calabaza y zanahoria + quesadillas de york y queso en freidora",
+      "proteina": "York/queso",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Cena suave para un día de comida fuerte: crema naranja y quesadillas crujientes sin aceite.",
+      "ingredientes": [
+        "Crema: 700 g de calabaza, 2 zanahorias, 1 cebolla, 1 patata (150 g), 30 g de aceite, 600 g de agua, sal",
+        "Quesadillas: 6 tortillas de trigo, 6 lonchas de york, 150 g de queso rallado"
+      ],
+      "pasos": [
+        "TM31: cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir calabaza, zanahoria, patata, agua y sal: 25 min / 100° / vel 1. Triturar 1 min / vel 5-10.",
+        "Quesadillas: tortilla, york y queso, doblar. Freidora 200° · 5-6 min, girando a mitad.",
+        "Cortar en triángulos."
+      ],
+      "truco": "Los triángulos de quesadilla para mojar en la crema.",
+      "compra": [
+        "Calabaza 700 g",
+        "Zanahorias 2",
+        "Cebolla 1",
+        "Tortillas de trigo 6",
+        "Jamón york 6 lonchas",
+        "Queso rallado 150 g"
+      ]
+    },
+    {
+      "id": "hamburguesas-garbanzo",
+      "etiqueta": "🔥 Horno · Legumbre",
+      "grupo": "verdura",
+      "aparato": "horno",
+      "plato": "Hamburguesas de garbanzos y zanahoria al horno + salsa de yogur y ensalada",
+      "proteina": "Legumbre/huevo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Legumbre en formato ligero de cena, con verdura y una salsa fresca.",
+      "ingredientes": [
+        "1 bote de garbanzos cocidos (400 g escurridos)",
+        "1 zanahoria, ¼ de cebolla, 1 diente de ajo, perejil",
+        "1 huevo, 50 g de pan rallado, ½ cdta de comino, sal",
+        "Salsa: 1 yogur, limón, sal",
+        "Ensalada: lechuga, tomate y pepino"
+      ],
+      "pasos": [
+        "Horno a 200°.",
+        "TM31: zanahoria, cebolla, ajo y perejil 5 s / vel 5. Añadir los garbanzos lavados y escurridos, el huevo, el pan rallado, el comino y la sal: 10 s / vel 4 (que quede con textura).",
+        "Formar 8 hamburguesas en una bandeja con papel, pincelar con aceite. Horno 20-22 min, girándolas a mitad.",
+        "Salsa: yogur, limón y sal. Servir con la ensalada."
+      ],
+      "truco": "Con un poco de queso por encima el último minuto, triunfan.",
+      "compra": [
+        "Garbanzos cocidos 1 bote",
+        "Zanahoria 1",
+        "Yogur natural 1",
+        "Lechuga 1",
+        "Tomates 2",
+        "Pepino 1"
+      ]
+    },
+    {
+      "id": "crema-puerros-sandwich",
+      "etiqueta": "🌀 Freidora · Verdura",
+      "grupo": "verdura",
+      "aparato": "freidora",
+      "plato": "Crema de puerros caliente + sándwiches mixtos en freidora",
+      "proteina": "York/queso",
+      "tiempo": "10 min activos · 30 min total",
+      "porque": "La cena más rápida para un día de prisas: crema de verdura y sándwich crujiente sin sartén.",
+      "ingredientes": [
+        "Crema: 3 puerros, 2 patatas (300 g), 30 g de aceite, 600 g de agua, 100 g de leche, sal",
+        "8 rebanadas de pan de molde integral, 4 lonchas de york y 4 de queso, un poco de mantequilla"
+      ],
+      "pasos": [
+        "TM31: puerros en trozos 5 s / vel 5 + aceite 6 min / Varoma / vel 1. Añadir las patatas, el agua y la sal: 20 min / 100° / vel 1. Añadir la leche y triturar 1 min / vel 5-10.",
+        "Sándwiches con york y queso, untados por fuera con muy poca mantequilla. Freidora 190° · 6-7 min, girando a mitad."
+      ],
+      "truco": "Sándwich cortado en triángulos para mojar en la crema.",
+      "compra": [
+        "Puerros 3",
+        "Patatas 2",
+        "Pan de molde integral",
+        "Jamón york 4 lonchas",
+        "Queso en lonchas 4"
+      ]
+    },
+    {
+      "id": "empanada-atun",
+      "etiqueta": "🔥 Horno · Pescado",
+      "grupo": "pescado",
+      "aparato": "horno",
+      "plato": "Empanada de atún y pimiento al horno (masa en la TM31) + ensalada",
+      "proteina": "Atún (conserva)",
+      "tiempo": "25 min activos · 1 h 15 min total",
+      "porque": "Empanada casera que gusta a todos, con atún (pescado azul) y sofrito de verdura.",
+      "ingredientes": [
+        "Masa: 100 g de agua templada, 100 g de vino blanco o agua, 100 g de aceite, 15 g de levadura fresca, 500 g de harina, 1 cdta de sal, 1 cdta de pimentón",
+        "Relleno: 2 cebollas, 2 pimientos rojos, 2 dientes de ajo, 60 g de aceite, 150 g de tomate frito, 3 latas de atún",
+        "1 huevo para pintar",
+        "Ensalada"
+      ],
+      "pasos": [
+        "Masa (TM31): líquidos y levadura 2 min / 37° / vel 2; harina, sal y pimentón 15 s / vel 6 y 2 min / espiga. Reposar 30 min.",
+        "Relleno: verduras 4 s / vel 4 + aceite 15 min / Varoma / giro izquierda / vel cuchara; tomate 3 min. Templar y mezclar con el atún.",
+        "Estirar 2 láminas, rellenar, cerrar, pintar con huevo. Horno 180° · 30-35 min."
+      ],
+      "truco": "Que los niños decoren la tapa con tiras de masa.",
+      "compra": [
+        "Harina 500 g",
+        "Levadura fresca 1 pastilla",
+        "Atún en aceite 3 latas",
+        "Pimientos rojos 2",
+        "Cebollas 2",
+        "Tomate frito"
+      ]
+    },
+    {
+      "id": "sopa-cocido-ligera",
+      "etiqueta": "🍲 Thermomix · Verdura",
+      "grupo": "verdura",
+      "aparato": "tm31",
+      "plato": "Sopa de verduras con huevo duro y taquitos de jamón + tostas de tomate",
+      "proteina": "Huevo/jamón",
+      "tiempo": "10 min activos · 30 min total",
+      "porque": "Cena de cuchara ligera y caliente para los días de frío, con verdura, huevo y algo de jamón.",
+      "ingredientes": [
+        "1 puerro, 2 zanahorias, 1 calabacín, 1 rama de apio (opcional)",
+        "1 l de caldo de pollo (brick) o agua con sal",
+        "3 huevos",
+        "60 g de taquitos de jamón",
+        "Pan y 2 tomates maduros para las tostas"
+      ],
+      "pasos": [
+        "TM31: puerro y zanahoria 4 s / vel 4. Añadir 20 g de aceite: 5 min / Varoma / vel 1.",
+        "Añadir el calabacín en dados y el caldo; poner los huevos en el cestillo, dentro del vaso: 18 min / 100° / giro izquierda / vel cuchara.",
+        "Pelar y picar los huevos y añadirlos con el jamón a los platos.",
+        "Tostas: pan tostado con tomate rallado y aceite."
+      ],
+      "truco": "Una tosta grande para mojar y la sopa templada para el pequeño.",
+      "compra": [
+        "Puerro 1",
+        "Zanahorias 2",
+        "Calabacín 1",
+        "Caldo de pollo 1 l",
+        "Huevos 3",
+        "Taquitos de jamón 60 g",
+        "Tomates 2"
+      ]
+    },
+    {
+      "id": "pollo-ajillo-freidora",
+      "etiqueta": "🌀 Freidora · Pollo",
+      "grupo": "pollo",
+      "aparato": "freidora",
+      "plato": "Pollo al ajillo en freidora + ensalada templada de patata y judías",
+      "proteina": "Pollo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "El clásico pollo al ajillo sin freír, con una ensalada templada de patata y judía verde hecha al Varoma.",
+      "ingredientes": [
+        "600 g de contramuslo deshuesado en trozos",
+        "4 dientes de ajo, 30 g de aceite, 50 ml de vino blanco (opcional), perejil, sal",
+        "400 g de patatas y 250 g de judías verdes",
+        "500 g de agua para el Varoma"
+      ],
+      "pasos": [
+        "TM31: 500 g de agua en el vaso; patata en dados y judías en el Varoma con sal: 20 min / Varoma / vel 1. Aliñar con aceite y sal.",
+        "Vaso seco: ajo y perejil 3 s / vel 5; añadir el aceite y el vino 5 s / vel 3. Mezclar con el pollo salado.",
+        "Freidora 190° · 15-18 min, removiendo 2 veces, hasta que esté dorado."
+      ],
+      "truco": "Sin vino para los niños: con el aceite de ajo solo ya está buenísimo.",
+      "compra": [
+        "Contramuslos de pollo 600 g",
+        "Patatas 400 g",
+        "Judías verdes 250 g",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "pavo-champinones",
+      "etiqueta": "🍲 Thermomix · Pavo",
+      "grupo": "pollo",
+      "aparato": "tm31",
+      "plato": "Pavo en salsa de champiñones con puré de patata",
+      "proteina": "Pavo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Carne blanca muy magra en una salsa suave y cremosa, con puré casero.",
+      "ingredientes": [
+        "500 g de pechuga de pavo en dados",
+        "250 g de champiñones laminados, 1 cebolla, 30 g de aceite, 100 g de leche evaporada o nata ligera, 100 g de agua, sal",
+        "Puré: 600 g de patatas, 300 g de leche, 200 g de agua, 20 g de mantequilla, sal"
+      ],
+      "pasos": [
+        "Puré (TM31, mariposa): patata, leche, agua y sal 25 min / 100° / vel 1; mantequilla 20 s / vel 3. Reservar tapado.",
+        "Vaso limpio: cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir el pavo y los champiñones: 8 min / Varoma / giro izquierda / vel cuchara.",
+        "Añadir la leche evaporada, el agua y la sal: 6 min / 100° / giro izquierda / vel cuchara."
+      ],
+      "truco": "La salsa por encima del puré: se lo comen todo.",
+      "compra": [
+        "Pechuga de pavo 500 g",
+        "Champiñones laminados 250 g",
+        "Leche evaporada o nata ligera",
+        "Patatas 600 g",
+        "Cebolla 1"
+      ]
+    },
+    {
+      "id": "fajitas-horno",
+      "etiqueta": "🔥 Horno · Pollo",
+      "grupo": "pollo",
+      "aparato": "horno",
+      "plato": "Fajitas de pollo al horno con guacamole y pico de gallo",
+      "proteina": "Pollo",
+      "tiempo": "20 min activos · 40 min total",
+      "porque": "Cena vistosa y ligera: pollo y pimientos al horno y salsas frescas de la TM31; cada uno monta las suyas.",
+      "ingredientes": [
+        "500 g de pechuga en tiras",
+        "2 pimientos (rojo y verde) y 1 cebolla en tiras",
+        "Especias: 1 cdta de pimentón dulce, ½ de comino, ½ de ajo en polvo, sal, 2 cdas de aceite, zumo de ½ lima",
+        "8 tortillas de trigo",
+        "Guacamole: 2 aguacates, ¼ de cebolla, 1 tomate, lima, sal",
+        "Pico de gallo: 2 tomates, ¼ de cebolla, lima, sal",
+        "Queso rallado (opcional)"
+      ],
+      "pasos": [
+        "Horno 220°. Pollo y verduras con las especias en una bandeja con papel: 15-18 min, removiendo a mitad.",
+        "Pico de gallo (TM31): cebolla 3 s / vel 4; tomates 2 s / vel 4. Lima y sal.",
+        "Guacamole (sin lavar): cebolla y tomate 3 s / vel 4; aguacate, lima y sal 4 s / vel 4.",
+        "Calentar las tortillas en sartén 20 s por lado y montar en la mesa."
+      ],
+      "truco": "Sin picante; los niños, con pollo, queso y guacamole.",
+      "compra": [
+        "Pechuga de pollo 500 g",
+        "Pimientos 2",
+        "Tortillas de trigo 8",
+        "Aguacates 2",
+        "Tomates 3",
+        "Limas 2"
+      ]
+    },
+    {
+      "id": "pollo-teriyaki-brocoli",
+      "etiqueta": "🍲 Thermomix · Pollo",
+      "grupo": "pollo",
+      "aparato": "tm31",
+      "plato": "Pollo glaseado con miel y soja con brócoli y zanahoria al Varoma",
+      "proteina": "Pollo",
+      "tiempo": "15 min activos · 30 min total",
+      "porque": "Pollo con un glaseado dulce que encanta a los niños y verdura al vapor, todo a la vez en la TM31.",
+      "ingredientes": [
+        "500 g de pechuga en dados",
+        "Salsa: 3 cdas de salsa de soja baja en sal, 1 cda de miel, 1 diente de ajo, 1 cdta de maicena, 100 g de agua",
+        "1 brócoli en ramilletes y 2 zanahorias en rodajas",
+        "500 g de agua, 20 g de aceite",
+        "Semillas de sésamo (opcional) y patata cocida o pan"
+      ],
+      "pasos": [
+        "TM31: 500 g de agua en el vaso; brócoli y zanahoria en el Varoma: 18 min / Varoma / vel 1. Reservar.",
+        "Vaso vacío y seco: ajo 3 s / vel 5 + aceite 2 min / Varoma / vel 1. Añadir el pollo: 6 min / Varoma / giro izquierda / vel cuchara.",
+        "Añadir la soja, la miel, la maicena disuelta en el agua: 4 min / 100° / giro izquierda / vel cuchara, hasta que espese.",
+        "Servir con la verdura y sésamo por encima."
+      ],
+      "truco": "El brócoli mojado en la salsa dulce entra mucho mejor.",
+      "compra": [
+        "Pechuga de pollo 500 g",
+        "Brócoli 1",
+        "Zanahorias 2",
+        "Salsa de soja baja en sal (si no hay)"
+      ]
+    },
+    {
+      "id": "contramuslos-mostaza",
+      "etiqueta": "🌀 Freidora · Pollo",
+      "grupo": "pollo",
+      "aparato": "freidora",
+      "plato": "Contramuslos a la mostaza y miel en freidora + crema de calabacín y puerro",
+      "proteina": "Pollo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Pollo jugoso y dorado sin freír y una crema de verdura suave.",
+      "ingredientes": [
+        "700 g de contramuslos",
+        "Marinada: 2 cdas de mostaza, 1 cda de miel, 1 cda de aceite, ½ cdta de pimentón, sal",
+        "Crema: 600 g de calabacín, 1 puerro, 1 patata (150 g), 30 g de aceite, 500 g de agua, 1 quesito, sal"
+      ],
+      "pasos": [
+        "Marinar el pollo 15 min.",
+        "Crema (TM31): puerro 5 s / vel 5 + aceite 5 min / Varoma / vel 1; calabacín, patata, agua y sal 20 min / 100° / vel 1; quesito y triturar 1 min / vel 5-10.",
+        "Freidora 190° · 18-22 min, girando a la mitad."
+      ],
+      "truco": "Pollo en tiras para mojar en mostaza y miel.",
+      "compra": [
+        "Contramuslos de pollo 700 g",
+        "Calabacines 3",
+        "Puerro 1",
+        "Quesitos",
+        "Mostaza (si no hay)"
+      ]
+    },
+    {
+      "id": "huevos-rellenos-crema",
+      "etiqueta": "🍲 Thermomix · Huevo",
+      "grupo": "huevo",
+      "aparato": "tm31",
+      "plato": "Huevos rellenos de atún + crema de zanahoria y naranja",
+      "proteina": "Huevo/atún",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Cena fría-caliente muy de niños: huevos rellenos (los huevos se cuecen en la propia TM31) y una crema dulce de zanahoria.",
+      "ingredientes": [
+        "6 huevos",
+        "2 latas de atún, 3 cdas de mayonesa, 2 cdas de tomate frito",
+        "Crema: 600 g de zanahorias, 1 cebolla, 1 patata, zumo de 1 naranja, 30 g de aceite, 600 g de agua, sal",
+        "Lechuga para servir"
+      ],
+      "pasos": [
+        "Crema (TM31): cebolla 5 s / vel 5 + aceite 5 min / Varoma / vel 1. Añadir zanahoria, patata, agua y sal; poner los huevos en el Varoma: 25 min / Varoma / vel 1.",
+        "Huevos a agua fría. Añadir a la crema el zumo de naranja y triturar 1 min / vel 5-10.",
+        "Pelar los huevos, partir por la mitad, mezclar las yemas con el atún, la mayonesa y el tomate, y rellenar."
+      ],
+      "truco": "Que los niños rellenen sus huevos con una cucharilla.",
+      "compra": [
+        "Huevos 6",
+        "Atún 2 latas",
+        "Zanahorias 600 g",
+        "Naranja 1",
+        "Mayonesa"
+      ]
+    },
+    {
+      "id": "frittata-horno",
+      "etiqueta": "🔥 Horno · Huevo",
+      "grupo": "huevo",
+      "aparato": "horno",
+      "plato": "Frittata al horno de patata, champiñones, espinacas y queso + ensalada",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Huevo con mucha verdura sin estar pendiente de la sartén; se corta en porciones como una pizza.",
+      "ingredientes": [
+        "8 huevos",
+        "400 g de patatas en dados",
+        "250 g de champiñones, 150 g de espinacas, ½ cebolla",
+        "50 g de queso rallado, 100 ml de leche, aceite, sal",
+        "Ensalada de tomate"
+      ],
+      "pasos": [
+        "Horno 200°. Patata en dados con aceite y sal en una fuente con papel: 15 min.",
+        "TM31: cebolla 3 s / vel 5 + 20 g de aceite 4 min / Varoma / vel 1; champiñones 6 min / Varoma / giro izquierda / vel cuchara; espinacas 2 min igual.",
+        "Huevos, leche, queso y sal 10 s / vel 3.",
+        "Verdura sobre la patata, el huevo por encima. Horno 180° · 18-20 min."
+      ],
+      "truco": "Espinacas picadas finas para que no se noten.",
+      "compra": [
+        "Huevos 8",
+        "Champiñones 250 g",
+        "Espinacas 150 g",
+        "Patatas 400 g",
+        "Queso rallado 50 g",
+        "Tomates 3"
+      ]
+    },
+    {
+      "id": "huevos-rotos",
+      "etiqueta": "🌀 Freidora · Huevo",
+      "grupo": "huevo",
+      "aparato": "freidora",
+      "plato": "Huevos rotos con jamón y pimientos en freidora + ensalada",
+      "proteina": "Huevo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Un clásico en versión ligera: patatas y pimientos en la freidora y solo los huevos en la sartén.",
+      "ingredientes": [
+        "800 g de patatas",
+        "1 pimiento verde y 1 rojo",
+        "6 huevos",
+        "100 g de jamón serrano",
+        "Aceite y sal",
+        "Ensalada: lechuga y tomate"
+      ],
+      "pasos": [
+        "Patatas en bastones finos con pimientos en tiras, 1 cda de aceite y sal: freidora 190° · 22-25 min, sacudiendo 3 veces.",
+        "Los últimos 2 min, el jamón por encima.",
+        "Huevos fritos o a la plancha en la vitro a fuego 7.",
+        "Huevos encima y romperlos en la mesa."
+      ],
+      "truco": "Romper los huevos en la mesa es lo que más les gusta.",
+      "compra": [
+        "Patatas 800 g",
+        "Pimientos 2",
+        "Huevos 6",
+        "Jamón serrano 100 g",
+        "Lechuga 1",
+        "Tomates 2"
+      ]
+    },
+    {
+      "id": "crepes-espinacas",
+      "etiqueta": "🔥 Horno · Huevo",
+      "grupo": "huevo",
+      "aparato": "horno",
+      "plato": "Crepes de espinacas y jamón york gratinados",
+      "proteina": "Huevo/york",
+      "tiempo": "20 min activos · 40 min total",
+      "porque": "Masa y bechamel en la TM31, relleno de espinacas y york, y gratinado al horno.",
+      "ingredientes": [
+        "Crepes: 250 g de leche, 2 huevos, 125 g de harina, 20 g de mantequilla, sal",
+        "Relleno: 300 g de espinacas, 150 g de york en taquitos",
+        "Bechamel: 500 g de leche, 40 g de harina, 40 g de mantequilla, sal, nuez moscada",
+        "60 g de queso rallado"
+      ],
+      "pasos": [
+        "Masa (TM31) 15 s / vel 5; reposar 15 min.",
+        "Espinacas 3 min / Varoma / giro izquierda / vel cuchara; escurrir.",
+        "Bechamel 7 min / 90° / vel 4.",
+        "8 crepes en sartén a fuego 6.",
+        "Rellenar con espinacas, york y media bechamel; enrollar, cubrir con el resto y el queso. Horno 200° con grill 10-12 min."
+      ],
+      "truco": "Espinacas picadas 2 s / vel 5 si cuesta que las coman.",
+      "compra": [
+        "Leche 1 l",
+        "Huevos 2",
+        "Harina",
+        "Mantequilla",
+        "Espinacas 300 g",
+        "York en taquitos 150 g",
+        "Queso rallado 60 g"
+      ]
+    },
+    {
+      "id": "bonito-bilbaina",
+      "etiqueta": "🔥 Horno · Pescado",
+      "grupo": "pescado",
+      "aparato": "horno",
+      "plato": "Bonito a la bilbaína al horno con patatas al Varoma + ensalada",
+      "proteina": "Pescado azul",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Pescado azul jugoso al horno con el refrito de ajo y vinagre de la TM31.",
+      "ingredientes": [
+        "~700 g de bonito en rodajas o lomos",
+        "600 g de patatas",
+        "Refrito: 4 ajos, 60 g de aceite, 2 cdas de vinagre, perejil",
+        "Guindilla para adultos (aparte)",
+        "Ensalada de tomate y cebolla"
+      ],
+      "pasos": [
+        "TM31: 500 g de agua; patatas en rodajas en el Varoma con sal: 25 min / Varoma / vel 1.",
+        "Horno 220°: bonito salado 8-10 min (que quede jugoso).",
+        "Refrito: perejil 3 s / vel 7 y reservar; ajo 3 s / vel 5 + aceite 4 min / Varoma / vel 1; vinagre y perejil 3 s / vel 2.",
+        "Bonito sobre las patatas con el refrito."
+      ],
+      "truco": "Sin piel ni espina y sin guindilla para los niños.",
+      "compra": [
+        "Bonito 700 g",
+        "Patatas 600 g",
+        "Tomates 3",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "lubina-horno",
+      "etiqueta": "🔥 Horno · Pescado",
+      "grupo": "pescado",
+      "aparato": "horno",
+      "plato": "Lubina al horno con refrito de ajo y limón + patatas y pimiento en freidora",
+      "proteina": "Pescado blanco",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "Pescado blanco al horno sin apenas grasa y guarnición de patata y verdura en la freidora.",
+      "ingredientes": [
+        "~1,3 kg de lubina (2 grandes o 3 medianas, limpias)",
+        "800 g de patatas, 1 cebolla, 1 pimiento verde",
+        "Refrito: 4 ajos, 60 g de aceite, zumo de ½ limón, perejil"
+      ],
+      "pasos": [
+        "Freidora: patatas en rodajas finas con cebolla y pimiento, aceite y sal, 180° · 20-22 min, sacudiendo.",
+        "Horno 200°: lubinas enteras 18-22 min (abiertas, 12-15).",
+        "Refrito: perejil 3 s / vel 7; ajo 3 s / vel 5 + aceite 4 min / Varoma / vel 1; limón y perejil 3 s / vel 2.",
+        "Regar el pescado con el refrito."
+      ],
+      "truco": "Lomos ya sin espina para el pequeño.",
+      "compra": [
+        "Lubinas 1,3 kg",
+        "Patatas 800 g",
+        "Pimiento verde 1",
+        "Cebolla 1",
+        "Limón 1",
+        "Perejil"
+      ]
+    },
+    {
+      "id": "pescadilla-tomate",
+      "etiqueta": "🍲 Thermomix · Pescado",
+      "grupo": "pescado",
+      "aparato": "tm31",
+      "plato": "Pescadilla al Varoma en salsa de tomate y pimiento con patata",
+      "proteina": "Pescado blanco",
+      "tiempo": "10 min activos · 35 min total",
+      "porque": "Pescado blanco al vapor con una salsa suave de verdura que hace la TM31 al mismo tiempo.",
+      "ingredientes": [
+        "500 g de lomos de pescadilla o merluza sin espinas (valen congelados)",
+        "Salsa: 1 cebolla, 1 pimiento rojo, 1 ajo, 30 g de aceite, 400 g de tomate triturado, sal, pizca de azúcar",
+        "400 g de patatas en dados"
+      ],
+      "pasos": [
+        "TM31: cebolla, pimiento y ajo 4 s / vel 5 + aceite 7 min / Varoma / vel 1.",
+        "Añadir el tomate, la sal y el azúcar; la patata en el cestillo dentro del vaso; el pescado salado en el Varoma: 22 min / Varoma / vel 1.",
+        "Triturar la salsa 20 s / vel 6 si se quiere fina y servir el pescado y la patata con la salsa."
+      ],
+      "truco": "Pescado desmigado con la salsa y la patata, tipo «guiso».",
+      "compra": [
+        "Pescadilla o merluza 500 g",
+        "Pimiento rojo 1",
+        "Cebolla 1",
+        "Tomate triturado 400 g",
+        "Patatas 400 g"
+      ]
+    },
+    {
+      "id": "calamares-freidora",
+      "etiqueta": "🌀 Freidora · Pescado",
+      "grupo": "pescado",
+      "aparato": "freidora",
+      "plato": "Calamares rebozados en freidora + ensalada y alioli suave de yogur",
+      "proteina": "Marisco",
+      "tiempo": "15 min activos · 30 min total",
+      "porque": "Los calamares que tanto gustan, pero sin freír: rebozado crujiente en la freidora.",
+      "ingredientes": [
+        "500 g de anillas de calamar (valen congeladas, bien secas)",
+        "Rebozado: 2 huevos, 60 g de harina, 80 g de pan rallado o panko, sal, spray de aceite",
+        "Salsa: 2 yogures, 1 diente de ajo pequeño, limón, sal",
+        "Ensalada: lechuga, tomate y maíz",
+        "1 limón"
+      ],
+      "pasos": [
+        "Secar muy bien las anillas, salar, pasar por harina, huevo y pan rallado.",
+        "Freidora 200° · 8-10 min con spray de aceite, sacudiendo a mitad, en 2 tandas.",
+        "Salsa (TM31): ajo 3 s / vel 7; yogur, limón y sal 5 s / vel 3.",
+        "Servir con limón y la ensalada."
+      ],
+      "truco": "Ajo muy poco en la salsa para los niños.",
+      "compra": [
+        "Anillas de calamar 500 g",
+        "Pan rallado o panko",
+        "Yogures 2",
+        "Lechuga 1",
+        "Tomates 2",
+        "Maíz 1 lata",
+        "Limón 1"
+      ]
+    },
+    {
+      "id": "albondigas-ternera",
+      "etiqueta": "🍲 Thermomix · Carne",
+      "grupo": "carne",
+      "aparato": "tm31",
+      "plato": "Albóndigas de ternera en salsa de verduras al Varoma + patatas",
+      "proteina": "Ternera",
+      "tiempo": "20 min activos · 45 min total",
+      "porque": "Albóndigas tiernas al vapor, sin freír, en salsa con verdura triturada.",
+      "ingredientes": [
+        "500 g de carne picada de ternera",
+        "1 huevo, 40 g de pan rallado, 1 ajo, perejil, sal",
+        "Salsa: 1 cebolla, 1 zanahoria, 1 pimiento rojo, 30 g de aceite, 300 g de tomate triturado, 150 g de caldo o agua, sal",
+        "400 g de patatas en dados"
+      ],
+      "pasos": [
+        "Mezclar la carne con huevo, pan rallado, ajo, perejil y sal. 20 albóndigas en el Varoma untado de aceite.",
+        "TM31: cebolla, zanahoria y pimiento 5 s / vel 5 + aceite 7 min / Varoma / vel 1.",
+        "Añadir el tomate, el caldo y la sal; la patata en el cestillo; colocar el Varoma: 25 min / Varoma / vel 1.",
+        "Triturar la salsa 30 s / vel 7 y juntar todo."
+      ],
+      "truco": "Pan para mojar en la salsa.",
+      "compra": [
+        "Carne picada de ternera 500 g",
+        "Zanahoria 1",
+        "Pimiento rojo 1",
+        "Tomate triturado 300 g",
+        "Patatas 400 g"
+      ]
+    },
+    {
+      "id": "costillas-glaseadas",
+      "etiqueta": "🔥 Horno · Cerdo",
+      "grupo": "carne",
+      "aparato": "horno",
+      "plato": "Costillas de cerdo glaseadas al horno con zanahoria y pimiento asados",
+      "proteina": "Cerdo",
+      "tiempo": "15 min activos · 1 h 15 min total",
+      "porque": "Costillas tiernas con un glaseado de miel y verduras asadas: cena de fin de semana.",
+      "ingredientes": [
+        "1-1,2 kg de costilla de cerdo",
+        "Glaseado: 3 cdas de tomate frito, 2 cdas de miel, 1 cda de salsa de soja, 1 cdta de pimentón, 1 ajo",
+        "3 zanahorias y 1 pimiento rojo",
+        "Aceite y sal"
+      ],
+      "pasos": [
+        "Horno 160°: costillas saladas y tapadas con aluminio 45 min.",
+        "Glaseado (TM31): ajo 3 s / vel 7; resto 5 s / vel 3.",
+        "Destapar, pincelar con el glaseado, añadir la verdura alrededor. Horno 200° · 20 min, pincelando a mitad."
+      ],
+      "truco": "Costilla deshuesada para el pequeño.",
+      "compra": [
+        "Costilla de cerdo 1,2 kg",
+        "Zanahorias 3",
+        "Pimiento rojo 1",
+        "Miel (si no hay)"
+      ]
+    },
+    {
+      "id": "ternera-guisada",
+      "etiqueta": "🍲 Thermomix · Carne",
+      "grupo": "carne",
+      "aparato": "tm31",
+      "plato": "Ternera guisada con patatas, zanahoria y guisantes",
+      "proteina": "Ternera",
+      "tiempo": "15 min activos · 1 h total",
+      "porque": "Guiso de cuchara completo en la TM31, con la salsa triturada para que los niños no vean la verdura.",
+      "ingredientes": [
+        "500 g de ternera para guisar en dados pequeños",
+        "1 cebolla, 1 pimiento, 2 zanahorias, 1 ajo, 40 g de aceite",
+        "100 g de tomate triturado, 50 ml de vino tinto (opcional), 300 g de caldo o agua, laurel, sal",
+        "400 g de patatas en dados, 100 g de guisantes"
+      ],
+      "pasos": [
+        "TM31: cebolla, pimiento, 1 zanahoria y ajo 5 s / vel 5 + aceite 8 min / Varoma / vel 1. Añadir el tomate 3 min / Varoma / vel 1 y triturar 20 s / vel 7.",
+        "Añadir la carne, el vino y el laurel: 5 min / Varoma / giro izquierda / vel cuchara.",
+        "Añadir el caldo y la sal: 30 min / 100° / giro izquierda / vel cuchara.",
+        "Añadir la patata, la otra zanahoria en rodajas y los guisantes: 20 min / 100° / giro izquierda / vel cuchara (no pasar de 2 l en total)."
+      ],
+      "truco": "Carne en trozos pequeños y mucho pan para la salsa.",
+      "compra": [
+        "Ternera para guisar 500 g",
+        "Patatas 400 g",
+        "Zanahorias 2",
+        "Guisantes 100 g",
+        "Pimiento 1",
+        "Caldo 1 brick"
+      ]
+    },
+    {
+      "id": "solomillo-champinones",
+      "etiqueta": "🌀 Freidora · Cerdo",
+      "grupo": "carne",
+      "aparato": "freidora",
+      "plato": "Solomillo de cerdo con salsa de champiñones + patatas en freidora",
+      "proteina": "Cerdo",
+      "tiempo": "15 min activos · 35 min total",
+      "porque": "Carne magra y tierna con una salsa cremosa suave y patatas sin freír.",
+      "ingredientes": [
+        "1 solomillo de cerdo (~500 g) en medallones",
+        "Salsa: 250 g de champiñones, ½ cebolla, 20 g de aceite, 150 ml de nata ligera o leche evaporada, sal",
+        "600 g de patatas en gajos",
+        "Ensalada"
+      ],
+      "pasos": [
+        "Patatas en gajos con aceite y sal: freidora 190° · 20 min. Reservar y meter los medallones salados: 190° · 8-10 min, girando.",
+        "Salsa (TM31): cebolla 3 s / vel 5 + aceite 4 min / Varoma / vel 1; champiñones 6 min / Varoma / giro izquierda / vel cuchara; nata y sal 3 min / 90° / giro izquierda / vel cuchara.",
+        "Medallones con la salsa y las patatas."
+      ],
+      "truco": "La salsa aparte para los que no quieran champiñón; se puede triturar 10 s / vel 7.",
+      "compra": [
+        "Solomillo de cerdo 1",
+        "Champiñones 250 g",
+        "Nata ligera o leche evaporada",
+        "Patatas 600 g"
+      ]
+    },
+    {
+      "id": "crema-lentejas-rojas",
+      "etiqueta": "🍲 Thermomix · Legumbre",
+      "grupo": "verdura",
+      "aparato": "tm31",
+      "plato": "Crema de lentejas rojas y zanahoria + tostas de queso fundido",
+      "proteina": "Legumbre/queso",
+      "tiempo": "10 min activos · 30 min total",
+      "porque": "Legumbre en formato ligero de cena: las lentejas rojas se deshacen en una crema suave y nutritiva.",
+      "ingredientes": [
+        "200 g de lentejas rojas (no necesitan remojo)",
+        "2 zanahorias, 1 cebolla, 1 patata pequeña, 1 ajo, 30 g de aceite",
+        "800 g de agua, ½ cdta de comino suave, sal",
+        "Tostas: pan y 4 lonchas de queso"
+      ],
+      "pasos": [
+        "TM31: cebolla, zanahoria y ajo 5 s / vel 5 + aceite 5 min / Varoma / vel 1.",
+        "Añadir las lentejas lavadas, la patata, el agua, el comino y la sal: 20 min / 100° / vel 1.",
+        "Triturar 1 min / vel 5-10 progresivo.",
+        "Tostas: pan con queso, 4 min en la freidora a 200° o en el horno con grill."
+      ],
+      "truco": "Las tostas en tiras para mojar en la crema.",
+      "compra": [
+        "Lentejas rojas 200 g",
+        "Zanahorias 2",
+        "Cebolla 1",
+        "Pan",
+        "Queso en lonchas 4"
+      ]
+    },
+    {
+      "id": "calabacines-rellenos",
+      "etiqueta": "🔥 Horno · Carne",
+      "grupo": "carne",
+      "aparato": "horno",
+      "plato": "Calabacines rellenos de carne y tomate gratinados",
+      "proteina": "Ternera/cerdo",
+      "tiempo": "20 min activos · 45 min total",
+      "porque": "Verdura y carne en un solo plato, gratinado, que se come hasta la «barquita».",
+      "ingredientes": [
+        "3 calabacines medianos",
+        "300 g de carne picada mixta",
+        "½ cebolla, 1 ajo, 150 g de tomate triturado, 20 g de aceite, sal",
+        "Bechamel ligera: 250 g de leche, 20 g de harina, 20 g de mantequilla, sal",
+        "50 g de queso rallado"
+      ],
+      "pasos": [
+        "Horno 200°. Partir los calabacines a lo largo, vaciarlos con una cuchara (reservar la pulpa) y hornear las barcas 10 min.",
+        "TM31: cebolla, ajo y pulpa 4 s / vel 5 + aceite 6 min / Varoma / vel 1. Añadir la carne y la sal 8 min / Varoma / giro izquierda / vel cuchara; tomate 4 min igual. Reservar.",
+        "Bechamel (vaso limpio) 6 min / 90° / vel 4.",
+        "Rellenar, cubrir con bechamel y queso. Horno con grill 12-15 min."
+      ],
+      "truco": "Media barquita para el pequeño, con mucho queso gratinado.",
+      "compra": [
+        "Calabacines 3",
+        "Carne picada mixta 300 g",
+        "Tomate triturado 150 g",
+        "Leche",
+        "Queso rallado 50 g"
+      ]
+    },
+    {
+      "id": "coliflor-gratinada",
+      "etiqueta": "🔥 Horno · Verdura",
+      "grupo": "verdura",
+      "aparato": "horno",
+      "plato": "Coliflor gratinada con bechamel y jamón + huevo duro",
+      "proteina": "Huevo/jamón",
+      "tiempo": "15 min activos · 40 min total",
+      "porque": "La forma más fácil de que coman coliflor: al vapor en la TM31 y gratinada con bechamel y jamón.",
+      "ingredientes": [
+        "1 coliflor en ramilletes (~800 g)",
+        "Bechamel: 500 g de leche, 40 g de harina, 40 g de mantequilla, sal, nuez moscada",
+        "100 g de taquitos de jamón",
+        "4 huevos",
+        "60 g de queso rallado",
+        "500 g de agua"
+      ],
+      "pasos": [
+        "TM31: 500 g de agua; coliflor en el Varoma y los huevos en el cestillo dentro del vaso: 20 min / Varoma / vel 1.",
+        "Vaso limpio: bechamel 7 min / 90° / vel 4; añadir el jamón 5 s / giro izquierda / vel 2.",
+        "Coliflor en una fuente, huevo duro en cuartos, bechamel por encima y queso. Horno 200° con grill 10-12 min."
+      ],
+      "truco": "Bien gratinada por encima: la coliflor casi ni se nota.",
+      "compra": [
+        "Coliflor 1",
+        "Leche 500 ml",
+        "Taquitos de jamón 100 g",
+        "Huevos 4",
+        "Queso rallado 60 g"
+      ]
+    }
+  ]
+}

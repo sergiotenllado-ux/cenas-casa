@@ -53,6 +53,11 @@ details[open] summary .more{display:none}
 .del{border:0;background:transparent;color:var(--muted);font-size:1.05rem;cursor:pointer;padding:0 6px;line-height:1}
 .btn{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;padding:8px 12px;border-radius:10px;cursor:pointer}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+.btn.sel{background:var(--accent-soft);color:var(--accent);border-color:var(--accent);font-weight:600}
+.btn.small{padding:5px 10px;font-size:.88rem}
+.btn:disabled{opacity:.5}
+.cambiado{font-size:.8rem;color:var(--accent);font-weight:600}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
 footer{max-width:760px;margin:0 auto;padding:8px 16px 32px;color:var(--muted);font-size:.8rem}
 </style>
@@ -94,9 +99,20 @@ function pickWeek(){
   return i;
 }
 
-function receta(d,open){
+// ---- Cambiar plato: recetas de recambio en recetario.json ----
+let recetario=null, picker=null, filtro="todos";
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim();
+const cambiable=d=>!!d.fecha&&!d.etiqueta&&!d.finde&&d.fecha>=today;
+function botonCambio(w,d){
+  if(!w||!cambiable(d)) return "";
+  if(!store.get("gh-token")) return `<p class="meta" style="margin-top:12px">🔄 Para poder cambiar este plato, activa la lista compartida en la pestaña «Compra».</p>`;
+  const k=esc(w.lunes+"|"+d.fecha);
+  return `<div class="row" style="margin-top:12px"><button class="btn" data-cambiar="${k}">🔄 Cambiar plato</button>${d.original?`<button class="btn" data-deshacer="${k}">↩️ Volver al original</button>`:""}</div>`;
+}
+function receta(d,open,w){
   return `<details ${open?"open":""}><summary>
     <div class="day">${d.fecha?esc(nice(d.fecha))+(d.fecha===today?" · hoy":"")+(d.etiqueta?" · "+esc(d.etiqueta):""):esc(d.etiqueta||"Receta extra")}</div>
+    ${d.original?`<div class="cambiado">🔄 Cambiado (antes: ${esc(d.original.plato)})</div>`:""}
     <h2>${esc(d.plato)}</h2>
     <span class="tag">${esc(d.proteina)}</span><span class="meta">⏱ ${esc(d.tiempo)}</span>
     <div><span class="more">Ver receta ▾</span></div>
@@ -105,7 +121,91 @@ function receta(d,open){
     <h3>Ingredientes</h3><ul>${d.ingredientes.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
     <h3>Elaboración</h3><ol>${d.pasos.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>
     ${d.truco?`<div class="tip">👧 <b>Truco niños:</b> ${esc(d.truco)}</div>`:""}
-  </details>`;
+  </details>${botonCambio(w,d)}`;
+}
+
+const diaDe=(w,fecha)=>w&&w.dias.find(x=>x.fecha===fecha&&!x.etiqueta&&!x.finde);
+const quitarSeccionCambio=(w,f)=>{w.compra=w.compra.filter(s=>!(s.cambio===f))};
+function usadosCerca(fecha){
+  const f=parse(fecha).getTime(), set=new Set();
+  data.semanas.forEach(s=>s.dias.forEach(x=>{
+    if(!x.fecha) return;
+    if(Math.abs(parse(x.fecha).getTime()-f)/864e5<=14){ set.add(norm(x.plato)); if(x.original) set.add(norm(x.original.plato)); }
+  }));
+  return set;
+}
+async function cargarRecetario(){
+  if(recetario) return recetario;
+  const r=await fetch("recetario.json?v="+Date.now(),{cache:"no-store"});
+  if(!r.ok) throw new Error("HTTP "+r.status);
+  recetario=(await r.json()).recetas; return recetario;
+}
+const FILTROS=[["todos","Todas"],["horno","🔥 Horno"],["freidora","🌀 Freidora"],["tm31","🍲 Thermomix"],["pescado","🐟 Pescado"],["pollo","🍗 Pollo"],["huevo","🥚 Huevo"],["carne","🥩 Carne"],["verdura","🥦 Verdura y legumbre"]];
+async function renderPicker(){
+  const app=$("#app");
+  app.innerHTML='<div class="empty">Cargando recetas…</div>';
+  const volver=()=>{picker=null;render();window.scrollTo(0,0)};
+  let rs;
+  try{rs=await cargarRecetario()}catch(e){
+    app.innerHTML=`<div class="card"><p>No se pudo cargar el recetario (${esc(e.message)}).</p><button class="btn" id="pvolver">← Volver</button></div>`;
+    $("#pvolver").onclick=volver; return;
+  }
+  if(!picker) return;
+  const usados=usadosCerca(picker.fecha);
+  const lista=rs.filter(r=>!usados.has(norm(r.plato))&&(filtro==="todos"||r.aparato===filtro||r.grupo===filtro));
+  app.innerHTML=`<div class="card"><button class="btn small" id="pvolver">← Volver</button>
+      <h2 style="margin-top:10px">Cambiar la cena del ${esc(nice(picker.fecha))}</h2>
+      <div class="meta">Ahora: <b>${esc(picker.plato)}</b>. Elige otra (no salen las cenas de los 14 días de antes y después). Lo que necesites se añade a la lista de la compra.</div>
+      <div class="row">${FILTROS.map(([k,t])=>`<button class="btn small ${filtro===k?"sel":""}" data-fil="${k}">${t}</button>`).join("")}</div>
+      <div class="meta" id="pmsg">${lista.length} recetas</div></div>`+
+    (lista.length?lista.map(r=>`<div class="card">${receta(r,false)}
+      <div class="meta" style="margin-top:8px">🛒 ${esc(r.compra.join(" · "))}</div>
+      <div class="row" style="margin-top:10px"><button class="btn primary" data-elegir="${esc(r.id)}">✅ Elegir esta</button></div></div>`).join("")
+      :`<div class="empty">No hay recetas con ese filtro.</div>`);
+  $("#pvolver").onclick=volver;
+  app.querySelectorAll("[data-fil]").forEach(b=>b.onclick=()=>{filtro=b.dataset.fil;renderPicker()});
+  app.querySelectorAll("[data-elegir]").forEach(b=>b.onclick=()=>elegir(b.dataset.elegir));
+}
+async function elegir(id){
+  const r=recetario.find(x=>x.id===id); if(!r||!picker) return;
+  const msg=t=>{const m=$("#pmsg"); if(m){m.textContent=t; m.scrollIntoView({block:"center"})}};
+  document.querySelectorAll("#app button").forEach(b=>b.disabled=true);
+  msg("Guardando el cambio para toda la familia…");
+  const {lunes,fecha}=picker;
+  try{
+    await ghCambiar(lunes,w=>{
+      const d=diaDe(w,fecha); if(!d) throw new Error("ese día ya no está en el menú");
+      if(!d.original) d.original={plato:d.plato,proteina:d.proteina,tiempo:d.tiempo,porque:d.porque,ingredientes:d.ingredientes,pasos:d.pasos,truco:d.truco};
+      Object.assign(d,{plato:r.plato,proteina:r.proteina,tiempo:r.tiempo,porque:r.porque,ingredientes:r.ingredientes,pasos:r.pasos,truco:r.truco});
+      quitarSeccionCambio(w,fecha);
+      w.compra.push({seccion:`🔄 Cambio del ${nice(fecha)}: ${r.plato}`,cambio:fecha,
+        items:[...r.compra,`Lo que era solo para «${d.original.plato}» ya no hace falta`]});
+    },"Cambio de plato "+fecha+": "+r.plato);
+    picker=null; render(); window.scrollTo(0,0);
+    const a=document.createElement("div"); a.className="card"; a.innerHTML="✅ Plato cambiado. La familia lo verá al recargar la web (1-2 min). Lo que hace falta está en «Compra».";
+    $("#app").prepend(a);
+  }catch(e){
+    document.querySelectorAll("#app button").forEach(b=>b.disabled=false);
+    msg("❌ No se pudo cambiar: "+e.message);
+  }
+}
+async function deshacer(lunes,fecha,boton){
+  if(!confirm("¿Volver al plato original de ese día?")) return;
+  boton.disabled=true; boton.textContent="Guardando…";
+  try{
+    await ghCambiar(lunes,w=>{
+      const d=diaDe(w,fecha); if(!d||!d.original) return;
+      Object.assign(d,d.original); delete d.original; quitarSeccionCambio(w,fecha);
+    },"Deshacer cambio de plato "+fecha);
+    render();
+  }catch(e){ boton.disabled=false; boton.textContent="↩️ Volver al original"; alert("No se pudo deshacer: "+e.message); }
+}
+function enlazarCambios(){
+  $("#app").querySelectorAll("[data-cambiar]").forEach(b=>b.onclick=()=>{
+    const [l,f]=b.dataset.cambiar.split("|"); const d=diaDe(data.semanas.find(s=>s.lunes===l),f); if(!d) return;
+    picker={lunes:l,fecha:f,plato:d.plato}; filtro="todos"; render(); window.scrollTo(0,0);
+  });
+  $("#app").querySelectorAll("[data-deshacer]").forEach(b=>b.onclick=()=>{const [l,f]=b.dataset.deshacer.split("|"); deshacer(l,f,b)});
 }
 
 function weekSelector(){
@@ -146,20 +246,23 @@ async function ghCambiar(lunes,cambio,mensaje){
 
 function render(){
   document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
+  if(picker){ renderPicker(); return; }
   const w=data.semanas[semIdx], app=$("#app");
   if(tab==="hoy"){
     const hoy=w.dias.filter(x=>x.fecha===today);
     if(hoy.length){
-      app.innerHTML=hoy.map((d,i)=>`<div class="card today">${receta(d,i===0)}</div>`).join("")+
+      app.innerHTML=hoy.map((d,i)=>`<div class="card today">${receta(d,i===0,w)}</div>`).join("")+
         `<div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
     }else{
       const next=w.dias.find(x=>x.fecha>today);
-      app.innerHTML=`<div class="card"><p>No hay cena planificada para hoy.</p>${next?`<p class="meta">Próxima cena planificada:</p>${receta(next,false)}`:`<p class="meta">Pídele a Claude el menú de la semana que viene.</p>`}</div>`;
+      app.innerHTML=`<div class="card"><p>No hay cena planificada para hoy.</p>${next?`<p class="meta">Próxima cena planificada:</p>${receta(next,false,w)}`:`<p class="meta">Pídele a Claude el menú de la semana que viene.</p>`}</div>`;
     }
+    enlazarCambios();
   }else if(tab==="semana"){
     app.innerHTML=weekSelector()+`<div class="card"><b>${esc(w.titulo)}</b><div class="meta">⚖️ ${esc(w.balance)}</div></div>`+
-      w.dias.map(d=>`<div class="card ${d.fecha===today?"today":""}">${receta(d,false)}</div>`).join("")+
+      w.dias.map(d=>`<div class="card ${d.fecha===today?"today":""}">${receta(d,false,w)}</div>`).join("")+
       `<div class="card"><b>🍎 Postre:</b> ${esc(w.postre)}</div>`;
+    enlazarCambios();
   }else if(tab==="prep"){
     const ps=data.preparaciones||[];
     app.innerHTML=`<div class="card"><b>⭐ Preparaciones especiales</b><div class="meta">Conservas, marinados y aperitivos para hacer cuando os apetezca. No dependen del menú de la semana.</div></div>`+
@@ -222,7 +325,7 @@ function render(){
   const sel=$("#sem"); if(sel) sel.onchange=()=>{semIdx=+sel.value;render()};
 }
 
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;store.set("tab",tab);render();window.scrollTo(0,0)});
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{picker=null;tab=b.dataset.tab;store.set("tab",tab);render();window.scrollTo(0,0)});
 
 fetch("menus.json?v="+Date.now()).then(r=>r.json()).then(j=>{
   data=j; $("#familia").textContent=j.familia||"";
