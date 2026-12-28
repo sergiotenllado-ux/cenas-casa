@@ -1393,7 +1393,7 @@
           "seccion": "🥫 Despensa",
           "items": [
             "Garbanzos pico pardal o castellanos 1,3 kg · cocido",
-            "Fideos finos 400 g · cocido",
+            "Fideos cabello de ángel 400 g · cocido",
             "Tomate frito 2 bricks · pastel y cocido",
             "Pedro Ximénez 1 botella · salsa (usas 250 ml)",
             "Caldo de carne 1 brick de 1 l · salsa",
@@ -1428,9 +1428,9 @@
             "Vino tinto crianza (Rioja o Ribera) 5 botellas · cena",
             "Vino blanco (verdejo o albariño) 3 botellas · entrantes de marisco",
             "Cerveza 24 latas o tercios + 6 sin alcohol",
-            "Refrescos: Coca-Cola 2 × 2 l, Coca-Cola Zero 1 × 2 l, naranja y limón 1 × 2 l de cada",
+            "Refrescos: Coca-Cola 2 × 2 l, Coca-Cola Zero 1 × 2 l, Fanta naranja 1 × 2 l y Fanta limón 1 × 2 l",
             "Tónica 12 latas y limón 1 · copas",
-            "Ginebra 1 botella y ron o whisky 1 botella · copas (lo que soláis tomar)",
+            "Ron 1 botella, whisky Cutty Sark 1 botella y ginebra 1 botella (opcional) · copas",
             "Agua 6 × 1,5 l y agua con gas 2 × 1 l",
             "Niños: sidra sin alcohol o «champín» 2 botellas para el brindis y 6 zumos o batidos individuales",
             "Hielo 3 bolsas de 2 kg · copas y para enfriar el cava en un cubo"
@@ -1442,7 +1442,7 @@
             "Patatas fritas de churrería 2 bolsas grandes",
             "Aceitunas gordales o rellenas de anchoa 2 tarros grandes",
             "Frutos secos variados 500 g + almendras marcona fritas 200 g + pistachos 200 g",
-            "Gildas ya hechas 1 tarro, o para montarlas: guindillas en vinagre 1 tarro + anchoas 1 lata (las aceitunas, de las de arriba)",
+            "Encurtidos para banderillas: pepinillos, cebolletas, guindillas en vinagre y aceitunas (1 tarro de cada) + anchoas 1 lata",
             "Conservas: mejillones en escabeche 2 latas, berberechos 1 lata y ventresca de bonito 1 lata",
             "Hummus 1 tarrina grande + zanahorias 3 y 1 pepino para bastones",
             "Picos, regañás y grissini 1 paquete de cada",
@@ -1468,6 +1468,19 @@
             "Refrescos 4 × 2 l y agua 6 × 1,5 l",
             "Niños: 4 zumos o batidos",
             "Hielo 1 bolsa de 2 kg"
+          ]
+        },
+        {
+          "seccion": "🧻 Otros",
+          "items": [
+            "Mantequilla",
+            "Foie gras (o 1 hígado de pato crudo para hacerlo en casa: receta en «Especiales»)",
+            "Algún paté (pato, campaña o ibérico)",
+            "Patatas para tortilla de patatas (~1 kg)",
+            "Aquarius",
+            "Pastillas para el lavavajillas",
+            "Crema de orujo 1 botella",
+            "Orujo de hierbas 1 botella"
           ]
         }
       ],
