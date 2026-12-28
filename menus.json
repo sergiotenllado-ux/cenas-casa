@@ -1201,10 +1201,28 @@
     },
     {
       "lunes": "2026-12-28",
-      "titulo": "Nochevieja y Año Nuevo (15 personas)",
-      "balance": "Cena de Nochevieja (31/12) y comida de Año Nuevo (1/1): 15 personas en Nochevieja (13 adultos y 2 niños) y 17 en el cocido (15 adultos y 2 niños de 9 y 5 años). Todo comprado nuevo (sin tirar de la despensa): entrantes de fiesta que gustan a todos, solomillo de cerdo ibérico al horno con salsa de Pedro Ximénez y cocido madrileño el día 1. Postre: turrones y mantecados (los compras tú). El resto de la semana, sin menú.",
+      "titulo": "Semana del 28 dic al 3 ene · Nochevieja y Año Nuevo",
+      "balance": "Cenas de diario ligeras (lunes 28, martes 29, miércoles 30 y domingo 3): 1 york/queso · 1 pollo (alitas de casa) · 1 huevo · 1 sobras del cocido · verdura en todas · 2 horno (M, X) · 2 freidora (L, D) · sin pasta ni arroz. Fiestas: Nochevieja (31/12) para 15 (13 adultos y 2 niños) y cocido de Año Nuevo (1/1) para 17. Postre: turrones y mantecados.",
       "postre": "Turrones y mantecados (los compras tú) · uvas de las campanadas",
       "dias": [
+        {
+          "fecha": "2026-12-28",
+          "plato": "Crema de puerros caliente + sándwiches mixtos en freidora",
+          "proteina": "York/queso",
+          "tiempo": "10 min activos · 30 min total",
+          "porque": "Cena rapidísima y ligera para empezar la semana de fiestas: crema de verdura suave y un sándwich crujiente sin sartén.",
+          "ingredientes": [
+            "Crema: 3 puerros, 2 patatas (300 g), 30 g de aceite, 600 g de agua, 100 g de leche, sal",
+            "8 rebanadas de pan de molde integral, 4 lonchas de jamón york y 4 de queso, un poco de mantequilla"
+          ],
+          "pasos": [
+            "TM31: puerros en trozos (la parte blanca y la verde clara, bien lavados) 5 s / vel 5. Añadir el aceite: 6 min / Varoma / vel 1 sin cubilete.",
+            "Añadir las patatas en trozos, el agua y la sal: 20 min / 100° / vel 1. Añadir la leche y triturar 1 min / vel 5-10 progresivo.",
+            "Sándwiches con york y queso, untados por fuera con muy poca mantequilla. Freidora 190° · 6-7 min, girándolos a la mitad (2 tandas).",
+            "Cortar en triángulos y servir con la crema en taza."
+          ],
+          "truco": "El sándwich en triángulos para mojar en la crema."
+        },
         {
           "fecha": "2026-12-29",
           "etiqueta": "📋 Plan Nochevieja y Año Nuevo",
@@ -1224,6 +1242,47 @@
             "VIERNES 1: cocido para 17 a las 09:30 → a comer a las 14:00."
           ],
           "truco": "Encarga los solomillos y la gallina con días de antelación: el 30 y el 31 las carnicerías van a tope."
+        },
+        {
+          "fecha": "2026-12-29",
+          "plato": "Alitas al horno con miel y limón + verduras y patatas asadas",
+          "proteina": "Pollo",
+          "tiempo": "15 min activos · 50 min total",
+          "porque": "Las alitas que quedan en casa, en una sola bandeja con verduras asadas y patata: todo al horno y sin freír.",
+          "ingredientes": [
+            "~800 g de alitas de pollo (de casa), descongeladas en la nevera desde el lunes",
+            "Glaseado: 2 dientes de ajo, zumo de 1 limón, 1 cda de miel, 1 cda de aceite, ½ cdta de pimentón dulce, sal",
+            "400 g de patatas, 1 calabacín, 1 pimiento rojo, 2 zanahorias y 1 cebolla",
+            "Aceite y sal"
+          ],
+          "pasos": [
+            "Horno a 200° con ventilador.",
+            "Glaseado (TM31): ajo 3 s / vel 7; añadir el limón, la miel, el aceite, el pimentón y la sal 5 s / vel 3. Mezclarlo con las alitas.",
+            "Bandeja 1: patata en gajos finos y la verdura en trozos, con aceite y sal. Bandeja 2: las alitas en una sola capa.",
+            "Horno las dos bandejas 35-40 min, dando la vuelta a las alitas y removiendo la verdura a la mitad. Los últimos 3 min con grill para que se doren."
+          ],
+          "truco": "Para el pequeño, la alita separada en dos y la carne quitada del hueso. Las zanahorias asadas les saben dulces."
+        },
+        {
+          "fecha": "2026-12-30",
+          "plato": "Pisto de verduras en la TM31 con huevos al horno",
+          "proteina": "Huevo",
+          "tiempo": "15 min activos · 45 min total",
+          "porque": "Cena ligera la víspera de Nochevieja: mucha verdura en forma de pisto suave y el huevo cuajado encima en el horno. Plato único.",
+          "ingredientes": [
+            "1 cebolla, 1 pimiento rojo, 1 pimiento verde, 1 calabacín",
+            "400 g de tomate triturado",
+            "50 g de aceite, sal y una pizca de azúcar",
+            "6 huevos",
+            "Pan para mojar"
+          ],
+          "pasos": [
+            "TM31: cebolla y pimientos en trozos 4 s / vel 4. Añadir el aceite: 10 min / Varoma / vel 1 sin cubilete.",
+            "Añadir el calabacín en dados, el tomate, la sal y el azúcar: 20 min / Varoma / giro izquierda / vel cuchara, con el cestillo encima del vaso para que no salpique.",
+            "Horno a 200°. Pasar el pisto a una fuente, hacer 6 huecos y cascar un huevo en cada uno.",
+            "Horno 10-12 min, hasta que la clara esté cuajada y la yema aún jugosa."
+          ],
+          "truco": "Si alguno no quiere ver la verdura, triturar el pisto 10 s / vel 5 antes de hornear. Mojar pan en la yema es lo mejor."
         },
         {
           "fecha": "2026-12-31",
@@ -1330,9 +1389,61 @@
             "Con olla exprés (en 2-3 tandas): carnes, huesos y garbanzos 45 min desde que sube la válvula; abrir, añadir patata y zanahoria y 8 min más."
           ],
           "truco": "A los niños les encanta la sopa de fideos y los garbanzos con la gallina deshilachada. El chorizo de cocido es dulce, no pica. Lo que sobre se convierte en croquetas o ropa vieja, y el caldo se congela."
+        },
+        {
+          "fecha": "2027-01-03",
+          "plato": "Sopa con el caldo del cocido + croquetas de cocido en freidora + ensalada",
+          "proteina": "Carne del cocido",
+          "tiempo": "25 min activos · 3 h 30 min (con el enfriado de la masa)",
+          "porque": "Aprovechar lo que sobre del cocido de Año Nuevo, como se ha hecho siempre: una sopa con el caldo y croquetas caseras hechas en la freidora en vez de fritas.",
+          "ingredientes": [
+            "Caldo del cocido que sobre (~1,5 l; congelado o en la nevera) y 120 g de fideos cabello de ángel",
+            "Croquetas (unas 30): ~300 g de carne sobrante del cocido (gallina, morcillo, jamón y algo de tocino), ½ cebolla, 90 g de mantequilla, 90 g de harina, 750 g de leche, sal y nuez moscada",
+            "Rebozado: 2 huevos y 150 g de pan rallado, spray de aceite",
+            "Ensalada: lechuga y tomate",
+            "Si no sobra cocido: 300 g de pollo asado comprado y 1,5 l de caldo de brick"
+          ],
+          "pasos": [
+            "MASA (por la mañana o a mediodía): carne sin huesos ni pieles 5 s / vel 5 y reservar.",
+            "TM31: cebolla 4 s / vel 5. Añadir la mantequilla: 4 min / Varoma / vel 1. Añadir la harina: 2 min / 100° / vel 2. Añadir la leche, la sal y la nuez moscada: 10 min / 90° / vel 4. Añadir la carne: 2 min / 90° / giro izquierda / vel 2.",
+            "Extender la masa en una fuente untada de mantequilla, tapar con film pegado a la masa y nevera al menos 3 h.",
+            "CENA: formar las croquetas, pasarlas por huevo batido y pan rallado. Freidora 200° · 10-12 min con spray de aceite, girándolas a la mitad, en 2-3 tandas sin amontonar.",
+            "SOPA: calentar el caldo en una olla y cuando hierva echar los fideos: 3 min.",
+            "Servir la sopa, las croquetas y la ensalada."
+          ],
+          "truco": "Que los niños ayuden a dar forma y rebozar las croquetas. Las que sobren se congelan crudas (ya rebozadas) y van directas a la freidora otro día: 14 min."
         }
       ],
       "compra": [
+        {
+          "seccion": "🥗 Cenas de diario (lunes, martes, miércoles y domingo)",
+          "items": [
+            "Puerros 3 · lunes",
+            "Patatas 700 g · lunes 300 g, martes 400 g",
+            "Pan de molde integral · lunes",
+            "Jamón york 4 lonchas y queso en lonchas 4 · lunes",
+            "Calabacines 2 · martes y miércoles",
+            "Pimientos rojos 2 y pimiento verde 1 · martes y miércoles",
+            "Zanahorias 2 · martes",
+            "Cebollas 3 · martes, miércoles y domingo",
+            "Limón 1 · martes",
+            "Tomate triturado 400 g · miércoles",
+            "Huevos 1 docena · miércoles 6, domingo 2",
+            "Leche 1 l · lunes y domingo",
+            "Mantequilla (ya en 🧻 Otros) · lunes y domingo",
+            "Pan rallado 150 g y nuez moscada (si no hay) · domingo",
+            "Lechuga 1 y tomates 2 · domingo",
+            "Fruta para postre: mandarinas, kiwis, piña"
+          ]
+        },
+        {
+          "seccion": "🏠 Ya lo tienes en casa (cenas de diario)",
+          "items": [
+            "Alitas de pollo ~800 g · martes (pasar a la nevera hoy lunes)",
+            "Caldo y carne que sobren del cocido · domingo",
+            "Miel, pimentón, ajos, aceite, sal"
+          ]
+        },
         {
           "seccion": "🥩 Carnicería (encargar con antelación)",
           "items": [
