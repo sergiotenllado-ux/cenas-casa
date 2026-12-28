@@ -1227,6 +1227,27 @@
         },
         {
           "fecha": "2026-12-31",
+          "etiqueta": "Picoteo y bebida · montaje rápido",
+          "plato": "Picoteo comprado para antes de cenar y después de las uvas",
+          "proteina": "—",
+          "tiempo": "20 min en total",
+          "porque": "Todo comprado: solo hay que abrir, emplatar y montar un par de cosas. Se saca a las 20:30 para picar mientras se termina la cena, y lo que sobre vuelve a la mesa después de las uvas con los turrones.",
+          "ingredientes": [
+            "Todo está en la lista de la compra: «🥂 Bebida Nochevieja», «🫒 Para picar» y «🎉 Menaje y cotillón»"
+          ],
+          "pasos": [
+            "DÍA 30: cava, vino blanco, cerveza y refrescos a la nevera (o a un sitio fresco). El hielo, al congelador.",
+            "DÍA 31, 20:00: cubo o barreño con hielo y agua fría para el cava y el blanco (con agua se enfría mucho más rápido que solo con hielo). El tinto, fuera de la nevera.",
+            "GILDAS (5 min, si no las compras hechas): en un palillo, una guindilla doblada, una anchoa enrollada y una aceituna. Salen 15-20.",
+            "TABLA DE CONSERVAS: abrir las latas de mejillones, berberechos y ventresca y servirlas en su lata sobre una tabla, con palillos y unas patatas fritas alrededor.",
+            "HUMMUS CON BASTONES: pelar las zanahorias y cortarlas con el pepino en bastones. El hummus en un cuenco con un chorrito de aceite y pimentón por encima.",
+            "Aceitunas, frutos secos y patatas en cuencos repartidos por la mesa y el salón.",
+            "DESPUÉS DE LAS UVAS: cava para los mayores y sidra sin alcohol para los niños; turrones, polvorones, bombones y lo que quede de picoteo. Copas con tónica y hielo para el que quiera."
+          ],
+          "truco": "Los niños, con su copa de «champín» para el brindis como los mayores, y su cotillón. Patatas y aceitunas en cuencos bajos, a su altura."
+        },
+        {
+          "fecha": "2026-12-31",
           "etiqueta": "Entrantes · 15 personas",
           "plato": "Tabla ibérica, cóctel de langostinos en vasitos, tostas de salmón ahumado, pastel de cabracho y croquetas de jamón",
           "proteina": "Marisco / pescado / jamón",
@@ -1397,8 +1418,56 @@
         {
           "seccion": "🎉 Lo tuyo",
           "items": [
-            "Turrones y mantecados · postre",
-            "Cava o sidra y bebida para 15"
+            "Turrones y mantecados · postre"
+          ]
+        },
+        {
+          "seccion": "🥂 Bebida Nochevieja (13 adultos + 2 niños)",
+          "items": [
+            "Cava brut 8 botellas · brindis y después de las uvas (meter en la nevera el día 30)",
+            "Vino tinto crianza (Rioja o Ribera) 5 botellas · cena",
+            "Vino blanco (verdejo o albariño) 3 botellas · entrantes de marisco",
+            "Cerveza 24 latas o tercios + 6 sin alcohol",
+            "Refrescos: Coca-Cola 2 × 2 l, Coca-Cola Zero 1 × 2 l, naranja y limón 1 × 2 l de cada",
+            "Tónica 12 latas y limón 1 · copas",
+            "Ginebra 1 botella y ron o whisky 1 botella · copas (lo que soláis tomar)",
+            "Agua 6 × 1,5 l y agua con gas 2 × 1 l",
+            "Niños: sidra sin alcohol o «champín» 2 botellas para el brindis y 6 zumos o batidos individuales",
+            "Hielo 3 bolsas de 2 kg · copas y para enfriar el cava en un cubo"
+          ]
+        },
+        {
+          "seccion": "🫒 Para picar Nochevieja (comprado, sin cocinar)",
+          "items": [
+            "Patatas fritas de churrería 2 bolsas grandes",
+            "Aceitunas gordales o rellenas de anchoa 2 tarros grandes",
+            "Frutos secos variados 500 g + almendras marcona fritas 200 g + pistachos 200 g",
+            "Gildas ya hechas 1 tarro, o para montarlas: guindillas en vinagre 1 tarro + anchoas 1 lata (las aceitunas, de las de arriba)",
+            "Conservas: mejillones en escabeche 2 latas, berberechos 1 lata y ventresca de bonito 1 lata",
+            "Hummus 1 tarrina grande + zanahorias 3 y 1 pepino para bastones",
+            "Picos, regañás y grissini 1 paquete de cada",
+            "Para después de las uvas: bombones 1 caja y polvorones o mantecados (además de tus turrones)"
+          ]
+        },
+        {
+          "seccion": "🎉 Menaje y cotillón",
+          "items": [
+            "Copas de cava (o desechables) para 15 y vasos para refrescos",
+            "Servilletas, palillos y platitos para el picoteo",
+            "Bolsas de basura grandes",
+            "Cotillón: gorros, matasuegras y confeti (los niños lo agradecerán)",
+            "Cubo o barreño para el cava con hielo"
+          ]
+        },
+        {
+          "seccion": "🍷 Año Nuevo, cocido (17 personas): bebida y aperitivo",
+          "items": [
+            "Vermut rojo 2 botellas + aceitunas y patatas que sobren · aperitivo antes del cocido",
+            "Vino tinto joven 5 botellas + gaseosa 3 botellas (el vino con gaseosa de toda la vida para el cocido)",
+            "Cerveza 24 latas o tercios",
+            "Refrescos 4 × 2 l y agua 6 × 1,5 l",
+            "Niños: 4 zumos o batidos",
+            "Hielo 1 bolsa de 2 kg"
           ]
         }
       ],
