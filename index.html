@@ -248,8 +248,8 @@ async function ghCambiar(lunes,cambio,mensaje){
 const pendientes=new Map(); // lunes+"\n"+id → true/false, aún sin confirmar en GitHub
 let colaSync=Promise.resolve(), verHechos=false;
 function compradosDe(w,marks){
-  if(!store.get("gh-token")) return new Set(Object.keys(marks).filter(k=>marks[k]));
-  const s=new Set(w.comprado||[]);
+  const s=new Set(w.comprado||[]); // lo comprado por la familia se ve en todos los móviles, con o sin llave
+  if(!store.get("gh-token")){ Object.keys(marks).forEach(k=>{if(marks[k]) s.add(k)}); return s; }
   pendientes.forEach((on,k)=>{const i=k.indexOf("\n"); if(k.slice(0,i)===w.lunes){const id=k.slice(i+1); on?s.add(id):s.delete(id)}});
   return s;
 }
@@ -368,10 +368,35 @@ function render(){
 
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{picker=null;tab=b.dataset.tab;store.set("tab",tab);render();window.scrollTo(0,0)});
 
-fetch("menus.json?v="+Date.now()).then(r=>r.json()).then(j=>{
-  data=j; $("#familia").textContent=j.familia||"";
+// Con llave se lee directamente de GitHub (al instante); sin llave, de la web publicada (1-2 min de retraso).
+async function cargarDatos(){
+  const tk=store.get("gh-token");
+  if(tk){ try{ return (await ghLeer(tk)).json; }catch(e){} }
+  const r=await fetch("menus.json?v="+Date.now(),{cache:"no-store"}); if(!r.ok) throw new Error("HTTP "+r.status);
+  return r.json();
+}
+let refrescando=false, ultimoTexto="";
+async function refrescar(){
+  if(refrescando||!data||picker||document.hidden) return;
+  const a=document.activeElement; if(a&&a.tagName==="INPUT"&&a.type==="text"&&a.value) return; // no molestar mientras se escribe
+  refrescando=true;
+  try{
+    const j=await cargarDatos(), txt=JSON.stringify(j);
+    if(txt!==ultimoTexto&&!picker){
+      ultimoTexto=txt; const lunes=data.semanas[semIdx]&&data.semanas[semIdx].lunes;
+      j.semanas.sort((x,y)=>x.lunes.localeCompare(y.lunes)); data=j;
+      const i=data.semanas.findIndex(s=>s.lunes===lunes); semIdx=i>=0?i:pickWeek();
+      const y=window.scrollY; render(); window.scrollTo(0,y);
+    }
+  }catch(e){} finally{ refrescando=false; }
+}
+cargarDatos().then(j=>{
+  data=j; ultimoTexto=JSON.stringify(j); $("#familia").textContent=j.familia||"";
   data.semanas.sort((a,b)=>a.lunes.localeCompare(b.lunes));
   semIdx=pickWeek(); render();
+  setInterval(refrescar,30000);
+  document.addEventListener("visibilitychange",()=>{ if(!document.hidden) refrescar(); });
+  window.addEventListener("focus",refrescar);
 }).catch(()=>{$("#app").innerHTML='<div class="empty">No se pudo cargar el menú.</div>'});
 </script>
 </body>
